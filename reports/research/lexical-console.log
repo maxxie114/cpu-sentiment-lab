@@ -1,0 +1,21 @@
+vectorize word tfidf
+vectorized word tfidf 180000 8349313 31.21
+fit word-tfidf-c2 0.9125242091672047 2.138882104000004
+fit word-tfidf-c8 0.9160748870238864 2.6629897539987724
+vectorize word nb
+vectorized word nb 180000 8349313 31.43
+fit word-nb-c2 0.920271142672692 2.657427183999971
+fit word-nb-c8 0.9254357650096837 3.3701646940007777
+vectorize word nbneg
+vectorized word nbneg 180000 8279120 33.52
+fit word-nbneg-c2 0.9244673983214977 2.1327380650000123
+fit word-nbneg-c8 0.9299548095545513 2.7045925470010843
+vectorize char tfidf
+vectorized char tfidf 140000 33970273 35.31
+fit char-tfidf-c2 0.8973531310522918 7.631451139999626
+fit char-tfidf-c8 0.9012265978050356 11.749407524999697
+vectorize char nb
+vectorized char nb 140000 33970273 35.68
+fit char-nb-c2 0.9002582311168495 8.926126586000464
+fit char-nb-c8 0.9018721755971595 17.116836131001037
+DEV BEST {"name": "lexical-blend-char-0.00", "char_fraction": 0.0, "word": "word-nbneg-c8", "char": "char-nb-c8", "dev": {"n": 3098, "correct": 2881, "accuracy": 0.9299548095545513, "loss": 0.19760253682231393, "wilson_95": [0.9204246826800448, 0.9384199469103249], "confusion": [[1398, 120], [97, 1483]]}}

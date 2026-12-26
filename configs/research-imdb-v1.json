@@ -1,0 +1,15 @@
+{
+  "study": "research-imdb-v1",
+  "base_commit": "e3c4d26f695edaf608ece7d00592f04f665a7ef0",
+  "split_salt": "imdb-exact-review-groups:v1:20261226",
+  "dev_buckets": 1250,
+  "buckets": 10000,
+  "threads": 1,
+  "word_features": 180000,
+  "char_features": 140000,
+  "fit_c": [2.0, 8.0],
+  "word_views": ["tfidf", "nb", "nbneg"],
+  "char_views": ["tfidf", "nb"],
+  "joint_char_scale": [0.0, 0.35, 0.65],
+  "bootstrap_seed": 20261226
+}

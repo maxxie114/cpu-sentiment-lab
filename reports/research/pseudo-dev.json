@@ -1,0 +1,122 @@
+{
+  "accepted": 11000,
+  "augmentation_weight": 0.4,
+  "base": {
+    "C": 8.0,
+    "dev": {
+      "accuracy": 0.9299548095545513,
+      "confusion": [
+        [
+          1398,
+          120
+        ],
+        [
+          97,
+          1483
+        ]
+      ],
+      "correct": 2881,
+      "loss": 0.19760253682231393,
+      "n": 3098,
+      "wilson_95": [
+        0.9204246826800448,
+        0.9384199469103249
+      ]
+    },
+    "feature": "word",
+    "fit_seconds": 2.7045925470010843,
+    "iterations": 7,
+    "mode": "nbneg",
+    "name": "word-nbneg-c8",
+    "view": "nbneg"
+  },
+  "elapsed_seconds": 59.16357633200096,
+  "lock": {
+    "config": "31ea4a8aaa72bbb25ffcb2038b112943cc527b8386b83043c92eabe60207ac84",
+    "pool": "74d14fbfcbb39fb7d299c38ca9f0ae6d231bf97108da85d620027ba437b6d52e",
+    "source": "57c9f1f1795c40335369eafabd9dbc73bbe1e2667ba86848843a0a1639de3606",
+    "split": "8f79bc0dc10f7744b6fc2a7603860c904f200f9cfeb7169d9e5ac00f453529dd",
+    "teacher": "4c96c5f4701f2cde5f22f3ce71f10169174bae9631ce1fe13b816dda55eb7c89"
+  },
+  "margin_worst": 4.367811723125472,
+  "pool_rows": 49151,
+  "runs": [
+    {
+      "C": 8.0,
+      "dev": {
+        "accuracy": 0.9293092317624274,
+        "confusion": [
+          [
+            1397,
+            121
+          ],
+          [
+            98,
+            1482
+          ]
+        ],
+        "correct": 2879,
+        "loss": 0.19570038948821725,
+        "n": 3098,
+        "wilson_95": [
+          0.9197418544879769,
+          0.9378132186015066
+        ]
+      },
+      "feature": "word",
+      "fit_seconds": 4.732699631000287,
+      "iterations": 8,
+      "mode": "nbneg",
+      "name": "train-replay",
+      "view": "nbneg"
+    },
+    {
+      "C": 8.0,
+      "dev": {
+        "accuracy": 0.9293092317624274,
+        "confusion": [
+          [
+            1395,
+            123
+          ],
+          [
+            96,
+            1484
+          ]
+        ],
+        "correct": 2879,
+        "loss": 0.19722954478597618,
+        "n": 3098,
+        "wilson_95": [
+          0.9197418544879769,
+          0.9378132186015066
+        ]
+      },
+      "feature": "word",
+      "fit_seconds": 4.994115853000039,
+      "iterations": 8,
+      "mode": "nbneg",
+      "name": "unlabeled-pseudo",
+      "view": "nbneg"
+    }
+  ],
+  "split": {
+    "conflicting_groups": 0,
+    "dev": 3098,
+    "dev_class_counts": [
+      1518,
+      1580
+    ],
+    "dev_row_indices_sha256": "edd66bd1f7e93defdc2cc4f094d1c5d730c6d4dc58c9833ed29c8049aeeb1149",
+    "duplicate_groups": 94,
+    "n": 25000,
+    "train": 21902,
+    "train_class_counts": [
+      10982,
+      10920
+    ],
+    "train_row_indices_sha256": "5b089e194dd68912aa1e8fe35bc544b6feac0e463fb6898d21adf6254b9fd57e",
+    "unique_groups": 24902
+  },
+  "test_opened": false
+}

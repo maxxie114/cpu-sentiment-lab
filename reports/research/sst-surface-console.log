@@ -1,0 +1,10 @@
+SST surface audit {'polar_rows': 6047, 'text_changed': 5999, 'tokens_changed': 663} baseline 0.8165137614678899
+dropout-control 1 0.9282407407407407 52.63
+dropout-control 2 0.9282407407407407 52.44
+SST surface audit {'polar_rows': 6047, 'text_changed': 5999, 'tokens_changed': 663} baseline 0.8165137614678899
+dropout-control 3 0.9189814814814815 49.56
+dropout-control SST dev 0.8176605504587156
+paired-detokenization 1 0.9259259259259259 48.2
+paired-detokenization 2 0.9282407407407407 49.24
+paired-detokenization 3 0.9189814814814815 51.36
+paired-detokenization SST dev 0.8107798165137615

@@ -1,0 +1,348 @@
+{
+  "lock": {
+    "arch": "05d7a847e8403369d2d751fbffe8c7762917f83674d7191b8103c5a3f8370362",
+    "lexical_report": "0154124f623b113e2cd3d3e5c2a3e006316d42d8408bb0c1e5ac3f852f72ca47",
+    "neural_lock": "d9e882393891cff11190b4502d7f84ddfc7f48dad1cd31f2f9db4afb4ee1be0a",
+    "protocol": "1626f5a07416238e3a2608e6a46b3bdb42bba30c7f9aa0a7393af1e9dfb4b77d",
+    "source": "c2e3a8c077d91a72def0becef7a7e5753ac92d8a8e1f6d4ecc4437e5f071863d",
+    "split": "8f79bc0dc10f7744b6fc2a7603860c904f200f9cfeb7169d9e5ac00f453529dd"
+  },
+  "runs": [
+    {
+      "best": {
+        "dev": {
+          "accuracy": 0.920593931568754,
+          "confusion": [
+            [
+              1384,
+              134
+            ],
+            [
+              112,
+              1468
+            ]
+          ],
+          "correct": 2852,
+          "loss": 0.20781800150871277,
+          "n": 3098,
+          "wilson_95": [
+            0.9105438180111364,
+            0.92960224231638
+          ]
+        },
+        "epoch": 1,
+        "file": "epoch-1.safetensors"
+      },
+      "charged_checkpoint_wall_seconds": 8.101559595999788,
+      "history": [
+        {
+          "dev": {
+            "accuracy": 0.920593931568754,
+            "confusion": [
+              [
+                1384,
+                134
+              ],
+              [
+                112,
+                1468
+              ]
+            ],
+            "correct": 2852,
+            "loss": 0.20781800150871277,
+            "n": 3098,
+            "wilson_95": [
+              0.9105438180111364,
+              0.92960224231638
+            ]
+          },
+          "epoch": 1
+        },
+        {
+          "dev": {
+            "accuracy": 0.9138153647514525,
+            "confusion": [
+              [
+                1375,
+                143
+              ],
+              [
+                124,
+                1456
+              ]
+            ],
+            "correct": 2831,
+            "loss": 0.28703826665878296,
+            "n": 3098,
+            "wilson_95": [
+              0.9034133574740741,
+              0.9231923595941345
+            ]
+          },
+          "epoch": 2
+        },
+        {
+          "dev": {
+            "accuracy": 0.9141381536475145,
+            "confusion": [
+              [
+                1374,
+                144
+              ],
+              [
+                122,
+                1458
+              ]
+            ],
+            "correct": 2832,
+            "loss": 0.3574952483177185,
+            "n": 3098,
+            "wilson_95": [
+              0.9037524745194021,
+              0.9234980207992498
+            ]
+          },
+          "epoch": 3
+        }
+      ],
+      "model_sha256": "f198badd3fa69c16bd4daeb726cf9feea1c516be845ec4ad79650a0084e1fd2d",
+      "name": "sparse-reduced-lr",
+      "spec": {
+        "arch": {
+          "batch": 128,
+          "channel_dim": 48,
+          "checkpoint_every_batches": 32,
+          "dropout": 0.22,
+          "epochs": 5,
+          "lexical_dim": 24,
+          "lexical_features": 80000,
+          "lexical_lr": 0.16,
+          "modes": [
+            "sparse",
+            "hybrid"
+          ],
+          "neural_lr": 0.002,
+          "seeds": [
+            20261226
+          ],
+          "sequence_limit": 320,
+          "tokens": 24000
+        },
+        "features": 80000,
+        "mode": "sparse",
+        "seed": 20261227,
+        "vocab": 24003
+      }
+    },
+    {
+      "best": {
+        "dev": {
+          "accuracy": 0.922207876049064,
+          "confusion": [
+            [
+              1391,
+              127
+            ],
+            [
+              114,
+              1466
+            ]
+          ],
+          "correct": 2857,
+          "loss": 0.21222160756587982,
+          "n": 3098,
+          "wilson_95": [
+            0.9122444602995684,
+            0.9311254912801642
+          ]
+        },
+        "epoch": 2,
+        "file": "epoch-2.safetensors"
+      },
+      "charged_checkpoint_wall_seconds": 12.244413482001619,
+      "history": [
+        {
+          "dev": {
+            "accuracy": 0.920916720464816,
+            "confusion": [
+              [
+                1383,
+                135
+              ],
+              [
+                110,
+                1470
+              ]
+            ],
+            "correct": 2853,
+            "loss": 0.214656800031662,
+            "n": 3098,
+            "wilson_95": [
+              0.9108838531996684,
+              0.9299069853782911
+            ]
+          },
+          "epoch": 1
+        },
+        {
+          "dev": {
+            "accuracy": 0.922207876049064,
+            "confusion": [
+              [
+                1391,
+                127
+              ],
+              [
+                114,
+                1466
+              ]
+            ],
+            "correct": 2857,
+            "loss": 0.21222160756587982,
+            "n": 3098,
+            "wilson_95": [
+              0.9122444602995684,
+              0.9311254912801642
+            ]
+          },
+          "epoch": 2
+        },
+        {
+          "dev": {
+            "accuracy": 0.9215622982569399,
+            "confusion": [
+              [
+                1384,
+                134
+              ],
+              [
+                109,
+                1471
+              ]
+            ],
+            "correct": 2855,
+            "loss": 0.21155034005641937,
+            "n": 3098,
+            "wilson_95": [
+              0.9115640629570084,
+              0.9305163321218374
+            ]
+          },
+          "epoch": 3
+        }
+      ],
+      "model_sha256": "30ef9ae491384697828db7c2a3a69f41b4a478543fe2301badafe0f87bbf0aef",
+      "name": "sparse-oof-kd",
+      "spec": {
+        "arch": {
+          "batch": 128,
+          "channel_dim": 48,
+          "checkpoint_every_batches": 32,
+          "dropout": 0.22,
+          "epochs": 5,
+          "lexical_dim": 24,
+          "lexical_features": 80000,
+          "lexical_lr": 0.16,
+          "modes": [
+            "sparse",
+            "hybrid"
+          ],
+          "neural_lr": 0.002,
+          "seeds": [
+            20261226
+          ],
+          "sequence_limit": 320,
+          "tokens": 24000
+        },
+        "features": 80000,
+        "mode": "sparse",
+        "seed": 20261227,
+        "vocab": 24003
+      }
+    }
+  ],
+  "teacher": {
+    "folds": [
+      {
+        "fold": 0,
+        "metrics": {
+          "accuracy": 0.92157659488013,
+          "confusion": [
+            [
+              3383,
+              286
+            ],
+            [
+              293,
+              3421
+            ]
+          ],
+          "correct": 6804,
+          "loss": 0.2114669965861228,
+          "n": 7383,
+          "wilson_95": [
+            0.9152226576874429,
+            0.927492041921115
+          ]
+        },
+        "rows": 7383
+      },
+      {
+        "fold": 1,
+        "metrics": {
+          "accuracy": 0.9135446685878963,
+          "confusion": [
+            [
+              3346,
+              343
+            ],
+            [
+              287,
+              3311
+            ]
+          ],
+          "correct": 6657,
+          "loss": 0.2212237931679169,
+          "n": 7287,
+          "wilson_95": [
+            0.9068720751500577,
+            0.9197814623510178
+          ]
+        },
+        "rows": 7287
+      },
+      {
+        "fold": 2,
+        "metrics": {
+          "accuracy": 0.9215984513274337,
+          "confusion": [
+            [
+              3311,
+              313
+            ],
+            [
+              254,
+              3354
+            ]
+          ],
+          "correct": 6665,
+          "loss": 0.21791098928144986,
+          "n": 7232,
+          "wilson_95": [
+            0.915176953601265,
+            0.9275722851327615
+          ]
+        },
+        "rows": 7232
+      }
+    ],
+    "lock": {
+      "model": "word-nbneg-c8",
+      "teacher_vocab_sha256": "6fb7158d1376e9d26fd37de6e6297df818af053d9b52536a9e2436b6501b334c"
+    },
+    "original_dev_targets": false,
+    "seconds": 6.186256300001332,
+    "target_sha256": "6d0754db79cfa547155d1d86fac6e5261798183b7ad37e3167192d61922bf3b0"
+  },
+  "test_opened": false
+}

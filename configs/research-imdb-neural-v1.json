@@ -1,0 +1,15 @@
+{
+  "epochs": 5,
+  "seeds": [20261226],
+  "batch": 128,
+  "checkpoint_every_batches": 32,
+  "lexical_features": 80000,
+  "tokens": 24000,
+  "sequence_limit": 320,
+  "channel_dim": 48,
+  "lexical_dim": 24,
+  "lexical_lr": 0.16,
+  "neural_lr": 0.002,
+  "dropout": 0.22,
+  "modes": ["sparse", "hybrid"]
+}

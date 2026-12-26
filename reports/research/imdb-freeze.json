@@ -1,0 +1,130 @@
+{
+  "eval_config_sha256": "205dd7f7df683aa0fc0afb5a85992976b6e57f09ac089d9ec41d3268a18852e3",
+  "frozen_at_utc": "2026-12-26T23:19:50.451777+00:00",
+  "input_sha256": {
+    "local_selected_pseudo_keys": "2440cc3ee8f72d777d9035ee893c887cfa40c86d51a288a9be9493971efa22b9",
+    "official_test": "b52e26e2f872d282ffac460bf9770b25ac6f102cda0e6ca7158df98c94e8b3da",
+    "train": "db47d16b5c297cc0dd625e519c81319c24c9149e70e8496de5475f6fa928342c"
+  },
+  "models": {
+    "classical": {
+      "candidate": {
+        "C": 8.0,
+        "dev": {
+          "accuracy": 0.9299548095545513,
+          "confusion": [
+            [
+              1398,
+              120
+            ],
+            [
+              97,
+              1483
+            ]
+          ],
+          "correct": 2881,
+          "loss": 0.19760253682231393,
+          "n": 3098,
+          "wilson_95": [
+            0.9204246826800448,
+            0.9384199469103249
+          ]
+        },
+        "feature": "word",
+        "fit_seconds": 2.7045925470010843,
+        "iterations": 7,
+        "mode": "nbneg",
+        "name": "word-nbneg-c8",
+        "origin": "lexical",
+        "view": "nbneg"
+      },
+      "sha256": {
+        "model.json": "b58a349c8ce7d00a1bd1db1a438ca2a35e5ec15e05e2fedcb725d66ada0eef02",
+        "vocab.json": "6fb7158d1376e9d26fd37de6e6297df818af053d9b52536a9e2436b6501b334c",
+        "weights.npz": "617f096428624a61ac392829d70f47fadece51569827ca0150bffc8a16fc2c8b"
+      }
+    },
+    "neural": {
+      "candidate": {
+        "dev": {
+          "accuracy": 0.922207876049064,
+          "confusion": [
+            [
+              1391,
+              127
+            ],
+            [
+              114,
+              1466
+            ]
+          ],
+          "correct": 2857,
+          "loss": 0.21222160756587982,
+          "n": 3098,
+          "wilson_95": [
+            0.9122444602995684,
+            0.9311254912801642
+          ]
+        },
+        "epoch": 2,
+        "file": "epoch-2.safetensors",
+        "model_sha256": "30ef9ae491384697828db7c2a3a69f41b4a478543fe2301badafe0f87bbf0aef",
+        "name": "sparse-oof-kd",
+        "origin": "oof",
+        "spec": {
+          "arch": {
+            "batch": 128,
+            "channel_dim": 48,
+            "checkpoint_every_batches": 32,
+            "dropout": 0.22,
+            "epochs": 5,
+            "lexical_dim": 24,
+            "lexical_features": 80000,
+            "lexical_lr": 0.16,
+            "modes": [
+              "sparse",
+              "hybrid"
+            ],
+            "neural_lr": 0.002,
+            "seeds": [
+              20261226
+            ],
+            "sequence_limit": 320,
+            "tokens": 24000
+          },
+          "features": 80000,
+          "mode": "sparse",
+          "seed": 20261227,
+          "vocab": 24003
+        }
+      },
+      "sha256": {
+        "model.json": "0e990abc198602b3cec662c3e2969328bd4e351ac3b5b976d57b4badd72f8d5b",
+        "model.safetensors": "30ef9ae491384697828db7c2a3a69f41b4a478543fe2301badafe0f87bbf0aef",
+        "sparse-scale.npz": "368fc0abfa22c7aceb54545b4aeb27ec02bfc3988d4e52d48aef82c4a6e26622",
+        "sparse-vocab.json": "1026619a302f2389c45e89dd5a71eab0969b2490975c22c0b8ae7766bec8863a",
+        "vocab.json": "fa4523a3ed6ee01d35937fea3a4946de55ec172fcb55ac4c4d7986f04a17dbf7"
+      }
+    }
+  },
+  "reports_sha256": {
+    "lexical/lexical-report.json": "0154124f623b113e2cd3d3e5c2a3e006316d42d8408bb0c1e5ac3f852f72ca47",
+    "neural/neural-report.json": "ad2120d79de43fb33347dfd951045029e3773604afdac1bcbc115f27bb282073",
+    "oof/report.json": "b91a359fc1abbea1cd9d71bb283b83c756f065b07de616161f9d40a8e710f3ed",
+    "pseudo/report.json": "a2d6c202451cd1fcef5e6f3522bb0fd0cf58fdcf314a82d3fbccdb3ba5b80280",
+    "sst-ordinal/report.json": "da2759499b097bf6dc6fbb7d88142a3c64b368f8c78623fe2f5da80684483307",
+    "sst-surface/report.json": "60c5e24ec0c4e17327d3b2a5062770f605371cd6c47a3939f54cb1b22f794781"
+  },
+  "revision": "e6281661ce1c48d982bc483cf8a173c1bbeb5d31",
+  "scope": "official full IMDb review test only; original SST historical test not opened",
+  "source_sha256": {
+    "research_evaluate.py": "3015722e9ffcd8e189e04eea4c674a544b37765038f5df3214d6f17d25b1de85",
+    "research_hybrid.py": "dae04036b0823bd1022c2da992700b111fca5a0fab987abae2cd8a8517ae5a3c",
+    "research_imdb.py": "5b54164d080d90e469a5f781a56839d44e4fda976f1621d76d13765235a51274",
+    "research_neural_oof.py": "c2e3a8c077d91a72def0becef7a7e5753ac92d8a8e1f6d4ecc4437e5f071863d",
+    "research_ordinal.py": "5da0f88f314b37c9664faa014174034418fd38d9b5cb35956f4579e58d126323",
+    "research_pseudo.py": "57c9f1f1795c40335369eafabd9dbc73bbe1e2667ba86848843a0a1639de3606",
+    "research_surface.py": "261cd6825f347b53a198ee48432ba12fa4c5897c781703a3b7a431f6bf674f24"
+  },
+  "split_config_sha256": "8f79bc0dc10f7744b6fc2a7603860c904f200f9cfeb7169d9e5ac00f453529dd"
+}

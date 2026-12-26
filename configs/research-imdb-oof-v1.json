@@ -1,0 +1,12 @@
+{
+  "folds": 3,
+  "fold_salt": "imdb-training-only-cross-fit:v1",
+  "seed": 20261227,
+  "epochs": 3,
+  "lexical_lr": 0.065,
+  "neural_lr": 0.001,
+  "temperature": 2.0,
+  "kd_weight": 0.55,
+  "margin_clip": 7.0,
+  "arms": ["sparse-reduced-lr", "sparse-oof-kd"]
+}

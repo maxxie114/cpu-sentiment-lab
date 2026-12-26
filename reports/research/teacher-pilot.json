@@ -1,0 +1,269 @@
+{
+  "alternate_model_load_score_seconds": 33.07543952500055,
+  "best_dev_blend": {
+    "accuracy": 0.9094036697247706,
+    "alt_fraction": 0.5,
+    "confusion": [
+      [
+        384,
+        44
+      ],
+      [
+        35,
+        409
+      ]
+    ],
+    "correct": 793,
+    "loss": 0.2526698291356197,
+    "n": 872,
+    "wilson_95": [
+      0.8885135515265544,
+      0.9267023505269675
+    ]
+  },
+  "dev": {
+    "alternate": {
+      "accuracy": 0.7694954128440367,
+      "confusion": [
+        [
+          383,
+          45
+        ],
+        [
+          156,
+          288
+        ]
+      ],
+      "correct": 671,
+      "loss": 0.5212453075218946,
+      "n": 872,
+      "wilson_95": [
+        0.7403959078911713,
+        0.7962308063457408
+      ]
+    },
+    "alternate_only_correct": 41,
+    "blends": [
+      {
+        "accuracy": 0.9048165137614679,
+        "alt_fraction": 0.15,
+        "confusion": [
+          [
+            379,
+            49
+          ],
+          [
+            34,
+            410
+          ]
+        ],
+        "correct": 789,
+        "loss": 0.3281245256166418,
+        "n": 872,
+        "wilson_95": [
+          0.88352409097089,
+          0.9225577393509398
+        ]
+      },
+      {
+        "accuracy": 0.9036697247706422,
+        "alt_fraction": 0.3,
+        "confusion": [
+          [
+            379,
+            49
+          ],
+          [
+            35,
+            409
+          ]
+        ],
+        "correct": 788,
+        "loss": 0.286621231829786,
+        "n": 872,
+        "wilson_95": [
+          0.8822788785553639,
+          0.9215194338335428
+        ]
+      },
+      {
+        "accuracy": 0.9094036697247706,
+        "alt_fraction": 0.5,
+        "confusion": [
+          [
+            384,
+            44
+          ],
+          [
+            35,
+            409
+          ]
+        ],
+        "correct": 793,
+        "loss": 0.2526698291356197,
+        "n": 872,
+        "wilson_95": [
+          0.8885135515265544,
+          0.9267023505269675
+        ]
+      }
+    ],
+    "primary": {
+      "accuracy": 0.9094036697247706,
+      "confusion": [
+        [
+          381,
+          47
+        ],
+        [
+          32,
+          412
+        ]
+      ],
+      "correct": 793,
+      "loss": 0.39357076966362753,
+      "n": 872,
+      "wilson_95": [
+        0.8885135515265544,
+        0.9267023505269675
+      ]
+    },
+    "primary_only_correct": 163,
+    "raw_prediction_disagreements": 204
+  },
+  "elapsed_seconds": 66.20083742099996,
+  "eligible_for_further_training": false,
+  "internal": {
+    "alternate": {
+      "accuracy": 0.7777777777777778,
+      "confusion": [
+        [
+          399,
+          33
+        ],
+        [
+          159,
+          273
+        ]
+      ],
+      "correct": 672,
+      "loss": 0.4923632258087983,
+      "n": 864,
+      "wilson_95": [
+        0.748860516082727,
+        0.8042358093296523
+      ]
+    },
+    "alternate_only_correct": 4,
+    "blends": [
+      {
+        "accuracy": 0.9907407407407407,
+        "alt_fraction": 0.15,
+        "confusion": [
+          [
+            430,
+            2
+          ],
+          [
+            6,
+            426
+          ]
+        ],
+        "correct": 856,
+        "loss": 0.02842857466290567,
+        "n": 864,
+        "wilson_95": [
+          0.9818359151377037,
+          0.9953009264241665
+        ]
+      },
+      {
+        "accuracy": 0.9907407407407407,
+        "alt_fraction": 0.3,
+        "confusion": [
+          [
+            430,
+            2
+          ],
+          [
+            6,
+            426
+          ]
+        ],
+        "correct": 856,
+        "loss": 0.03253109412239778,
+        "n": 864,
+        "wilson_95": [
+          0.9818359151377037,
+          0.9953009264241665
+        ]
+      },
+      {
+        "accuracy": 0.9930555555555556,
+        "alt_fraction": 0.5,
+        "confusion": [
+          [
+            431,
+            1
+          ],
+          [
+            5,
+            427
+          ]
+        ],
+        "correct": 858,
+        "loss": 0.05656460236328981,
+        "n": 864,
+        "wilson_95": [
+          0.9849324080593068,
+          0.9968135695476666
+        ]
+      }
+    ],
+    "primary": {
+      "accuracy": 0.9907407407407407,
+      "confusion": [
+        [
+          430,
+          2
+        ],
+        [
+          6,
+          426
+        ]
+      ],
+      "correct": 856,
+      "loss": 0.02682237855722431,
+      "n": 864,
+      "wilson_95": [
+        0.9818359151377037,
+        0.9953009264241665
+      ]
+    },
+    "primary_only_correct": 188,
+    "raw_prediction_disagreements": 192
+  },
+  "lock": {
+    "alternate_assets": {
+      "config.json": "b649476bde7034c591335ad39d3fae87aa00415802c333912c10806de0d67588",
+      "model.safetensors": "3ab3cecb8605da0a240e5b4e18d969704d44e27c6ea48533ef6693d31dbb926a",
+      "special_tokens_map.json": "b6d346be366a7d1d48332dbc9fdf3bf8960b5d879522b7799ddba59e76237ee3",
+      "tokenizer.json": "bf1b59b7b11c95f194f51708d918eea378e09d05f84c0e1656dc5180e8117088",
+      "tokenizer_config.json": "228e2c7cc6d20d298f7a3d69b89103f6dcb0b533c0b1146a6e6b6e7bb511ae35",
+      "vocab.txt": "fe0fda7c425b48c516fc8f160d594c8022a0808447475c1a7c6d6479763f310c"
+    },
+    "original_teacher": {
+      "README.md": "75f17282923fea5b541df92640e2d8646c4ff5e8e3e16ed0a7e4e50ee7588851",
+      "config.json": "582122c8f414793d131e10022ce9ba04e3811a9da6389137ee2f18665b4f4d15",
+      "model.safetensors": "7c3919835e442510166d267fe7cbe847e0c51cd26d9ba07b89a57b952b49b8aa",
+      "tokenizer_config.json": "5ab9097b4149371c5fd52b2d6e26cb6f9c07c0d19fcfdda895b1adad6b57c3e0",
+      "vocab.txt": "07eced375cec144d27c900241f3e339478dec958f92fddbc551f295c992038a3"
+    },
+    "prior_protocol": "c4fd68f81261b63fddae1508b1dc8bf489c6048ee181af3fa1798377b54ecfff",
+    "protocol": "041ed2cc5e2245a4cfbdf4314e0ec95c87ab43cb8a002a3f05999d74f61f4ea3",
+    "source": "27c5e69718f34f2c7d6795de50c9f43c70797848ed19cb22bf75767515bec8b8",
+    "time_utc": "2026-12-26T23:20:52Z"
+  },
+  "original_test_opened": false,
+  "primary_score_seconds": 29.512290040000153
+}

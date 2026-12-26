@@ -1,0 +1,426 @@
+{
+  "audit": {
+    "conflicting_groups": 0,
+    "dev": 3098,
+    "dev_class_counts": [
+      1518,
+      1580
+    ],
+    "dev_row_indices_sha256": "edd66bd1f7e93defdc2cc4f094d1c5d730c6d4dc58c9833ed29c8049aeeb1149",
+    "duplicate_groups": 94,
+    "n": 25000,
+    "train": 21902,
+    "train_class_counts": [
+      10982,
+      10920
+    ],
+    "train_row_indices_sha256": "5b089e194dd68912aa1e8fe35bc544b6feac0e463fb6898d21adf6254b9fd57e",
+    "unique_groups": 24902
+  },
+  "best": {
+    "char": "char-nb-c8",
+    "char_fraction": 0.0,
+    "dev": {
+      "accuracy": 0.9299548095545513,
+      "confusion": [
+        [
+          1398,
+          120
+        ],
+        [
+          97,
+          1483
+        ]
+      ],
+      "correct": 2881,
+      "loss": 0.19760253682231393,
+      "n": 3098,
+      "wilson_95": [
+        0.9204246826800448,
+        0.9384199469103249
+      ]
+    },
+    "name": "lexical-blend-char-0.00",
+    "word": "word-nbneg-c8"
+  },
+  "blends": [
+    {
+      "char": "char-nb-c8",
+      "char_fraction": 0.0,
+      "dev": {
+        "accuracy": 0.9299548095545513,
+        "confusion": [
+          [
+            1398,
+            120
+          ],
+          [
+            97,
+            1483
+          ]
+        ],
+        "correct": 2881,
+        "loss": 0.19760253682231393,
+        "n": 3098,
+        "wilson_95": [
+          0.9204246826800448,
+          0.9384199469103249
+        ]
+      },
+      "name": "lexical-blend-char-0.00",
+      "word": "word-nbneg-c8"
+    },
+    {
+      "char": "char-nb-c8",
+      "char_fraction": 0.35,
+      "dev": {
+        "accuracy": 0.9286636539703034,
+        "confusion": [
+          [
+            1388,
+            130
+          ],
+          [
+            91,
+            1489
+          ]
+        ],
+        "correct": 2877,
+        "loss": 0.20165850002472313,
+        "n": 3098,
+        "wilson_95": [
+          0.91905924267309,
+          0.9372062739155068
+        ]
+      },
+      "name": "lexical-blend-char-0.35",
+      "word": "word-nbneg-c8"
+    },
+    {
+      "char": "char-nb-c8",
+      "char_fraction": 0.65,
+      "dev": {
+        "accuracy": 0.9186571981923822,
+        "confusion": [
+          [
+            1374,
+            144
+          ],
+          [
+            108,
+            1472
+          ]
+        ],
+        "correct": 2846,
+        "loss": 0.2183069198414381,
+        "n": 3098,
+        "wilson_95": [
+          0.9085045665008299,
+          0.9277728243240272
+        ]
+      },
+      "name": "lexical-blend-char-0.65",
+      "word": "word-nbneg-c8"
+    }
+  ],
+  "lock": {
+    "config": "8f79bc0dc10f7744b6fc2a7603860c904f200f9cfeb7169d9e5ac00f453529dd",
+    "module": "5b54164d080d90e469a5f781a56839d44e4fda976f1621d76d13765235a51274",
+    "revision": "e6281661ce1c48d982bc483cf8a173c1bbeb5d31",
+    "train": "db47d16b5c297cc0dd625e519c81319c24c9149e70e8496de5475f6fa928342c"
+  },
+  "runs": [
+    {
+      "C": 2.0,
+      "dev": {
+        "accuracy": 0.9125242091672047,
+        "confusion": [
+          [
+            1364,
+            154
+          ],
+          [
+            117,
+            1463
+          ]
+        ],
+        "correct": 2827,
+        "loss": 0.2880297149848887,
+        "n": 3098,
+        "wilson_95": [
+          0.9020572997955402,
+          0.9219693042708957
+        ]
+      },
+      "feature": "word",
+      "fit_seconds": 2.138882104000004,
+      "iterations": 7,
+      "mode": "tfidf",
+      "name": "word-tfidf-c2",
+      "view": "tfidf"
+    },
+    {
+      "C": 8.0,
+      "dev": {
+        "accuracy": 0.9160748870238864,
+        "confusion": [
+          [
+            1364,
+            154
+          ],
+          [
+            106,
+            1474
+          ]
+        ],
+        "correct": 2838,
+        "loss": 0.23695979129227526,
+        "n": 3098,
+        "wilson_95": [
+          0.9057880551004348,
+          0.9253311097208764
+        ]
+      },
+      "feature": "word",
+      "fit_seconds": 2.6629897539987724,
+      "iterations": 7,
+      "mode": "tfidf",
+      "name": "word-tfidf-c8",
+      "view": "tfidf"
+    },
+    {
+      "C": 2.0,
+      "dev": {
+        "accuracy": 0.920271142672692,
+        "confusion": [
+          [
+            1375,
+            143
+          ],
+          [
+            104,
+            1476
+          ]
+        ],
+        "correct": 2851,
+        "loss": 0.23031949184985012,
+        "n": 3098,
+        "wilson_95": [
+          0.9102038289389679,
+          0.9292974531381052
+        ]
+      },
+      "feature": "word",
+      "fit_seconds": 2.657427183999971,
+      "iterations": 7,
+      "mode": "nb",
+      "name": "word-nb-c2",
+      "view": "nb"
+    },
+    {
+      "C": 8.0,
+      "dev": {
+        "accuracy": 0.9254357650096837,
+        "confusion": [
+          [
+            1389,
+            129
+          ],
+          [
+            102,
+            1478
+          ]
+        ],
+        "correct": 2867,
+        "loss": 0.2007094820628131,
+        "n": 3098,
+        "wilson_95": [
+          0.9156493369566739,
+          0.9341683971274909
+        ]
+      },
+      "feature": "word",
+      "fit_seconds": 3.3701646940007777,
+      "iterations": 8,
+      "mode": "nb",
+      "name": "word-nb-c8",
+      "view": "nb"
+    },
+    {
+      "C": 2.0,
+      "dev": {
+        "accuracy": 0.9244673983214977,
+        "confusion": [
+          [
+            1385,
+            133
+          ],
+          [
+            101,
+            1479
+          ]
+        ],
+        "correct": 2864,
+        "loss": 0.2263476656167461,
+        "n": 3098,
+        "wilson_95": [
+          0.9146273594044463,
+          0.9332560399283887
+        ]
+      },
+      "feature": "word",
+      "fit_seconds": 2.1327380650000123,
+      "iterations": 7,
+      "mode": "nbneg",
+      "name": "word-nbneg-c2",
+      "view": "nbneg"
+    },
+    {
+      "C": 8.0,
+      "dev": {
+        "accuracy": 0.9299548095545513,
+        "confusion": [
+          [
+            1398,
+            120
+          ],
+          [
+            97,
+            1483
+          ]
+        ],
+        "correct": 2881,
+        "loss": 0.19760253682231393,
+        "n": 3098,
+        "wilson_95": [
+          0.9204246826800448,
+          0.9384199469103249
+        ]
+      },
+      "feature": "word",
+      "fit_seconds": 2.7045925470010843,
+      "iterations": 7,
+      "mode": "nbneg",
+      "name": "word-nbneg-c8",
+      "view": "nbneg"
+    },
+    {
+      "C": 2.0,
+      "dev": {
+        "accuracy": 0.8973531310522918,
+        "confusion": [
+          [
+            1332,
+            186
+          ],
+          [
+            132,
+            1448
+          ]
+        ],
+        "correct": 2780,
+        "loss": 0.28364781465291256,
+        "n": 3098,
+        "wilson_95": [
+          0.8861689550812305,
+          0.9075530712143739
+        ]
+      },
+      "feature": "char",
+      "fit_seconds": 7.631451139999626,
+      "iterations": 6,
+      "mode": "tfidf",
+      "name": "char-tfidf-c2",
+      "view": "char"
+    },
+    {
+      "C": 8.0,
+      "dev": {
+        "accuracy": 0.9012265978050356,
+        "confusion": [
+          [
+            1343,
+            175
+          ],
+          [
+            131,
+            1449
+          ]
+        ],
+        "correct": 2792,
+        "loss": 0.26201997237634267,
+        "n": 3098,
+        "wilson_95": [
+          0.8902180765093326,
+          0.9112412887915906
+        ]
+      },
+      "feature": "char",
+      "fit_seconds": 11.749407524999697,
+      "iterations": 7,
+      "mode": "tfidf",
+      "name": "char-tfidf-c8",
+      "view": "char"
+    },
+    {
+      "C": 2.0,
+      "dev": {
+        "accuracy": 0.9002582311168495,
+        "confusion": [
+          [
+            1338,
+            180
+          ],
+          [
+            129,
+            1451
+          ]
+        ],
+        "correct": 2789,
+        "loss": 0.2621359846142821,
+        "n": 3098,
+        "wilson_95": [
+          0.8892053421691669,
+          0.9103196883804264
+        ]
+      },
+      "feature": "char",
+      "fit_seconds": 8.926126586000464,
+      "iterations": 7,
+      "mode": "nb",
+      "name": "char-nb-c2",
+      "view": "char"
+    },
+    {
+      "C": 8.0,
+      "dev": {
+        "accuracy": 0.9018721755971595,
+        "confusion": [
+          [
+            1340,
+            178
+          ],
+          [
+            126,
+            1454
+          ]
+        ],
+        "correct": 2794,
+        "loss": 0.2535955357876608,
+        "n": 3098,
+        "wilson_95": [
+          0.8908934042761572,
+          0.9118555175256524
+        ]
+      },
+      "feature": "char",
+      "fit_seconds": 17.116836131001037,
+      "iterations": 8,
+      "mode": "nb",
+      "name": "char-nb-c8",
+      "view": "char"
+    }
+  ],
+  "test_opened": false,
+  "this_invocation_seconds": 234.82510385999922
+}

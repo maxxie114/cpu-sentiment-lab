@@ -6,6 +6,14 @@ The offline chat CLI classifies English movie-review sentences as positive or ne
 
 [Results and run records](reports/RESULTS.md) · [Data card](docs/DATA_CARD.md) · [Model card](docs/MODEL_CARD.md) · [Pre-test protocol](reports/protocol.md)
 
+## v0.6.0 research cycle: separate IMDb, SST and Yelp results
+
+On the newly opened official IMDb **review** test, the frozen train-only classical model scored **91.97% (22,993/25,000)** and the randomly initialized sparse neural model scored **91.76% (22,941/25,000)**. Neither is a Transformer or an SST result. The grouped paired 95% bootstrap interval for neural minus classical was **−0.43 to +0.01 pp**.
+
+The SST **sentence Transformer** continuation nominated on SST development scored **81.77% (713/872)** versus **81.65% (712/872)** for its starting checkpoint. On the separate UCI **Yelp sentence** evaluation, the continuation scored **81.3%** versus **82.6%** for the incumbent. The original SST test was not reopened and the incumbent remains recommended. None of these runs reached 100%.
+
+[Research results](reports/research/RESULTS.md) · [Protocols](docs/research/PROTOCOL.md) · [Model card](docs/research/MODEL_CARD.md)
+
 ## CPU representation distillation: 82.76% on the previously used test
 
 A standalone 9.61M-parameter student initialized from random weights was trained with projected DistilBERT features and logits. A pre-test rule selected the IMDb continuation at **81.65% SST dev** (712/872). It scored **82.76%** (1,507/1,821) when the original, previously used test was opened once; the 90% target was not reached. The matched seed-17 arms scored **81.71%** with features, **80.56%** with cross-entropy and **79.85%** with logits only. The IID paired bootstrap interval for the feature-versus-CE difference of **+1.15 percentage points** was **−0.55 to +2.80 pp**. IMDb and matched SST replay differed by two correct predictions on SST dev; only the preselected IMDb continuation, not SST replay, was tested. These results are secondary, not a fresh independent evaluation.

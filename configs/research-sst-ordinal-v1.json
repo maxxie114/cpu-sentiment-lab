@@ -1,0 +1,13 @@
+{
+  "base_freeze_sha256": "a07112b0f444fdcc755087dd57245c823b509d6cd175a345a24f045679410ee7",
+  "seed": 31415,
+  "epochs": 4,
+  "batch": 96,
+  "learning_rate": 0.00015,
+  "weight_decay": 0.02,
+  "anchor_weight": 0.30,
+  "anchor_temperature": 2.0,
+  "ordinal_weight": 0.45,
+  "arms": ["binary-replay", "anchored-replay", "ordinal-polar", "ordinal-all"],
+  "internal_check": "report only; actual SST dev evaluated only on fixed final epoch"
+}

@@ -1,0 +1,18 @@
+Traceback (most recent call last):
+  File "/usr/lib64/python3.9/runpy.py", line 197, in _run_module_as_main
+    return _run_code(code, main_globals, None,
+  File "/usr/lib64/python3.9/runpy.py", line 87, in _run_code
+    exec(code, run_globals)
+  File "/agent/workspace/research-lab/src/cpu_sentiment/research_ordinal.py", line 145, in <module>
+    if __name__=='__main__':main()
+  File "/agent/workspace/research-lab/src/cpu_sentiment/research_ordinal.py", line 142, in main
+    run(p.parse_args())
+  File "/agent/workspace/research-lab/src/cpu_sentiment/research_ordinal.py", line 130, in run
+    put_json(lp,lock); model,tok,_=load_bundle(base); tr,iv,dv,n,audit=corpus(a.data,tok,prior)
+  File "/agent/workspace/research-lab/src/cpu_sentiment/research_ordinal.py", line 63, in corpus
+    seq=teacher_tokens(tok,[t for _,t,_ in fit+neutral],prior['max_length'])
+  File "/agent/workspace/research-lab/src/cpu_sentiment/kd_cache.py", line 68, in teacher_tokens
+    return tok([r.text for r in rows], truncation=True, max_length=max_len, padding=False,
+  File "/agent/workspace/research-lab/src/cpu_sentiment/kd_cache.py", line 68, in <listcomp>
+    return tok([r.text for r in rows], truncation=True, max_length=max_len, padding=False,
+AttributeError: 'str' object has no attribute 'text'
