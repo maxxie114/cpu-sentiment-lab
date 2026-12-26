@@ -4,6 +4,14 @@ Three ways to classify an English movie-review sentence as positive or negative 
 
 [Results and run records](reports/RESULTS.md) · [Data card](docs/DATA_CARD.md) · [Model card](docs/MODEL_CARD.md) · [Pre-test protocol](reports/protocol.md)
 
+## Knowledge distillation: higher dev, no test gain
+
+Starting with random weights, the 1.31M-parameter student learned from a pretrained DistilBERT SST-2 teacher. KD raised three-seed mean dev accuracy to **82.15%**, versus **81.61%** for matched cross-entropy. On the previously used 1,821-row test, the frozen KD student scored **79.96%**, versus **80.29%** for matched CE (paired difference **−0.33 percentage points**, 95% paired bootstrap **−1.87 to +1.21 pp**). The teacher scored **90.94% dev** and **92.26% test**. This run does not establish a test gain from distillation.
+
+The [v0.3.0 supervised checkpoint](https://github.com/maxxie114/cpu-sentiment-lab/releases/tag/v0.3.0) remains recommended over this experimental distilled student. [Download both distillation-study students](https://github.com/maxxie114/cpu-sentiment-lab/releases/tag/v0.4.0).
+
+[Full results and validation curves](reports/kd/RESULTS.md) · [Protocol and commands](docs/kd/PROTOCOL.md) · [Model card](docs/kd/MODEL_CARD.md) · [Run the bundle offline](docs/kd/RELEASE.md)
+
 ## Scratch Transformer now exceeds 80%
 
 The new **1.31M-parameter model trained from random initialization** scores **80.29%** (1,462/1,821) on a secondary evaluation of the previously used test set, up from 78.64%. Three seeds average **81.61% dev accuracy** (0.54 percentage-point sample SD); the frozen median seed scores 81.42% dev. No pretrained weights, teacher labels, or inference API were used.

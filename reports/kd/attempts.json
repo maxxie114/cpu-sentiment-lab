@@ -1,0 +1,602 @@
+[
+  {
+    "alpha": 0,
+    "bundle": "runs/ce-s17/consolidate",
+    "dev": {
+      "accuracy": 0.8142201834862385,
+      "confusion_matrix": [
+        [
+          335,
+          93
+        ],
+        [
+          69,
+          375
+        ]
+      ],
+      "correct": 710,
+      "error_slices": {
+        "length:13-24": {
+          "errors": 74,
+          "n": 394
+        },
+        "length:25+": {
+          "errors": 70,
+          "n": 293
+        },
+        "length:<=12": {
+          "errors": 18,
+          "n": 185
+        },
+        "oov:no": {
+          "errors": 57,
+          "n": 349
+        },
+        "oov:yes": {
+          "errors": 105,
+          "n": 523
+        }
+      },
+      "loss": 0.5447205666008346,
+      "macro_f1": 0.8138284412955465,
+      "n": 872,
+      "wilson_95": [
+        0.7870475550009611,
+        0.8386364594756689
+      ]
+    },
+    "epoch": 3,
+    "name": "ce-s17",
+    "objective": 0.13725426628584111,
+    "parameters": 1307138,
+    "phase": "consolidate",
+    "rows": 6911,
+    "seed": 17,
+    "status": "complete",
+    "temperature": 1,
+    "train_accuracy": 0.983070467370858,
+    "training_seconds": 104.23650513500002,
+    "updates": 3783,
+    "wall_seconds": 106.69556079999995
+  },
+  {
+    "alpha": 0.25,
+    "bundle": "runs/kd-a0.25-t2-s17/expanded",
+    "dev": {
+      "accuracy": 0.8188073394495413,
+      "confusion_matrix": [
+        [
+          345,
+          83
+        ],
+        [
+          75,
+          369
+        ]
+      ],
+      "correct": 714,
+      "error_slices": {
+        "length:13-24": {
+          "errors": 70,
+          "n": 394
+        },
+        "length:25+": {
+          "errors": 66,
+          "n": 293
+        },
+        "length:<=12": {
+          "errors": 22,
+          "n": 185
+        },
+        "oov:no": {
+          "errors": 59,
+          "n": 349
+        },
+        "oov:yes": {
+          "errors": 99,
+          "n": 523
+        }
+      },
+      "loss": 0.5421828704142789,
+      "macro_f1": 0.8186699797843666,
+      "n": 872,
+      "wilson_95": [
+        0.7918615680818735,
+        0.8429565195987951
+      ]
+    },
+    "epoch": 2,
+    "name": "kd-a0.25-t2-s17",
+    "objective": 0.35680453524229633,
+    "parameters": 1307138,
+    "phase": "expanded",
+    "rows": 67079,
+    "seed": 17,
+    "status": "complete",
+    "temperature": 2,
+    "train_accuracy": 0.9227478048271441,
+    "training_seconds": 102.07665266999982,
+    "updates": 3783,
+    "wall_seconds": 103.91543703799994
+  },
+  {
+    "alpha": 0.5,
+    "bundle": "runs/kd-a0.5-t2-s17/expanded",
+    "dev": {
+      "accuracy": 0.8188073394495413,
+      "confusion_matrix": [
+        [
+          360,
+          68
+        ],
+        [
+          90,
+          354
+        ]
+      ],
+      "correct": 714,
+      "error_slices": {
+        "length:13-24": {
+          "errors": 72,
+          "n": 394
+        },
+        "length:25+": {
+          "errors": 68,
+          "n": 293
+        },
+        "length:<=12": {
+          "errors": 18,
+          "n": 185
+        },
+        "oov:no": {
+          "errors": 56,
+          "n": 349
+        },
+        "oov:yes": {
+          "errors": 102,
+          "n": 523
+        }
+      },
+      "loss": 0.606782222012861,
+      "macro_f1": 0.8187987605675295,
+      "n": 872,
+      "wilson_95": [
+        0.7918615680818735,
+        0.8429565195987951
+      ]
+    },
+    "epoch": 2,
+    "name": "kd-a0.5-t2-s17",
+    "objective": 0.41332579397773483,
+    "parameters": 1307138,
+    "phase": "expanded",
+    "rows": 67079,
+    "seed": 17,
+    "status": "complete",
+    "temperature": 2,
+    "train_accuracy": 0.9220769540392671,
+    "training_seconds": 100.32316061699998,
+    "updates": 3783,
+    "wall_seconds": 102.09079436799993
+  },
+  {
+    "alpha": 0.75,
+    "bundle": "runs/kd-a0.75-t2-s17/consolidate",
+    "dev": {
+      "accuracy": 0.8211009174311926,
+      "confusion_matrix": [
+        [
+          330,
+          98
+        ],
+        [
+          58,
+          386
+        ]
+      ],
+      "correct": 716,
+      "error_slices": {
+        "length:13-24": {
+          "errors": 74,
+          "n": 394
+        },
+        "length:25+": {
+          "errors": 67,
+          "n": 293
+        },
+        "length:<=12": {
+          "errors": 15,
+          "n": 185
+        },
+        "oov:no": {
+          "errors": 60,
+          "n": 349
+        },
+        "oov:yes": {
+          "errors": 96,
+          "n": 523
+        }
+      },
+      "loss": 0.46198258159357475,
+      "macro_f1": 0.8203600405679513,
+      "n": 872,
+      "wilson_95": [
+        0.7942708297271946,
+        0.8451142945554931
+      ]
+    },
+    "epoch": 1,
+    "name": "kd-a0.75-t2-s17",
+    "objective": 0.22052888339998547,
+    "parameters": 1307138,
+    "phase": "consolidate",
+    "rows": 6911,
+    "seed": 17,
+    "status": "complete",
+    "temperature": 2,
+    "train_accuracy": 0.9534076110548401,
+    "training_seconds": 99.91698442099982,
+    "updates": 3783,
+    "wall_seconds": 101.75017333899996
+  },
+  {
+    "alpha": 0.5,
+    "bundle": "runs/kd-a0.5-t4-s17/consolidate",
+    "dev": {
+      "accuracy": 0.8188073394495413,
+      "confusion_matrix": [
+        [
+          334,
+          94
+        ],
+        [
+          64,
+          380
+        ]
+      ],
+      "correct": 714,
+      "error_slices": {
+        "length:13-24": {
+          "errors": 70,
+          "n": 394
+        },
+        "length:25+": {
+          "errors": 69,
+          "n": 293
+        },
+        "length:<=12": {
+          "errors": 19,
+          "n": 185
+        },
+        "oov:no": {
+          "errors": 53,
+          "n": 349
+        },
+        "oov:yes": {
+          "errors": 105,
+          "n": 523
+        }
+      },
+      "loss": 0.5386858976215397,
+      "macro_f1": 0.8183017086307216,
+      "n": 872,
+      "wilson_95": [
+        0.7918615680818735,
+        0.8429565195987951
+      ]
+    },
+    "epoch": 3,
+    "name": "kd-a0.5-t4-s17",
+    "objective": 0.13313954038918233,
+    "parameters": 1307138,
+    "phase": "consolidate",
+    "rows": 6911,
+    "seed": 17,
+    "status": "complete",
+    "temperature": 4,
+    "train_accuracy": 0.9853856171321083,
+    "training_seconds": 101.17451355599997,
+    "updates": 3783,
+    "wall_seconds": 102.98850434400015
+  },
+  {
+    "alpha": 0.75,
+    "bundle": "runs/kd-a0.75-t4-s17/expanded",
+    "dev": {
+      "accuracy": 0.8291284403669725,
+      "confusion_matrix": [
+        [
+          346,
+          82
+        ],
+        [
+          67,
+          377
+        ]
+      ],
+      "correct": 723,
+      "error_slices": {
+        "length:13-24": {
+          "errors": 72,
+          "n": 394
+        },
+        "length:25+": {
+          "errors": 61,
+          "n": 293
+        },
+        "length:<=12": {
+          "errors": 16,
+          "n": 185
+        },
+        "oov:no": {
+          "errors": 50,
+          "n": 349
+        },
+        "oov:yes": {
+          "errors": 99,
+          "n": 523
+        }
+      },
+      "loss": 0.9595126558881287,
+      "macro_f1": 0.8289122136148102,
+      "n": 872,
+      "wilson_95": [
+        0.802715474060638,
+        0.852654278329117
+      ]
+    },
+    "epoch": 4,
+    "name": "kd-a0.75-t4-s17",
+    "objective": 0.3129317294672678,
+    "parameters": 1307138,
+    "phase": "expanded",
+    "rows": 67079,
+    "seed": 17,
+    "status": "complete",
+    "temperature": 4,
+    "train_accuracy": 0.9639380432027908,
+    "training_seconds": 102.71080793100055,
+    "updates": 3783,
+    "wall_seconds": 104.53004622999993
+  },
+  {
+    "alpha": 0,
+    "bundle": "runs/ce-s29/expanded",
+    "dev": {
+      "accuracy": 0.8119266055045872,
+      "confusion_matrix": [
+        [
+          337,
+          91
+        ],
+        [
+          73,
+          371
+        ]
+      ],
+      "correct": 708,
+      "error_slices": {
+        "length:13-24": {
+          "errors": 74,
+          "n": 394
+        },
+        "length:25+": {
+          "errors": 69,
+          "n": 293
+        },
+        "length:<=12": {
+          "errors": 21,
+          "n": 185
+        },
+        "oov:no": {
+          "errors": 57,
+          "n": 349
+        },
+        "oov:yes": {
+          "errors": 107,
+          "n": 523
+        }
+      },
+      "loss": 0.4538906101786762,
+      "macro_f1": 0.8116402450910662,
+      "n": 872,
+      "wilson_95": [
+        0.7846427605831074,
+        0.8364742172915036
+      ]
+    },
+    "epoch": 2,
+    "name": "ce-s29",
+    "objective": 0.25873999040976525,
+    "parameters": 1307138,
+    "phase": "expanded",
+    "rows": 67079,
+    "seed": 29,
+    "status": "complete",
+    "temperature": 1,
+    "train_accuracy": 0.9231354075045841,
+    "training_seconds": 99.70488615000022,
+    "updates": 3783,
+    "wall_seconds": 101.47796492099997
+  },
+  {
+    "alpha": 0.75,
+    "bundle": "runs/kd-a0.75-t4-s29/expanded",
+    "dev": {
+      "accuracy": 0.8222477064220184,
+      "confusion_matrix": [
+        [
+          345,
+          83
+        ],
+        [
+          72,
+          372
+        ]
+      ],
+      "correct": 717,
+      "error_slices": {
+        "length:13-24": {
+          "errors": 73,
+          "n": 394
+        },
+        "length:25+": {
+          "errors": 65,
+          "n": 293
+        },
+        "length:<=12": {
+          "errors": 17,
+          "n": 185
+        },
+        "oov:no": {
+          "errors": 52,
+          "n": 349
+        },
+        "oov:yes": {
+          "errors": 103,
+          "n": 523
+        }
+      },
+      "loss": 1.0236748227285684,
+      "macro_f1": 0.8220771271169149,
+      "n": 872,
+      "wilson_95": [
+        0.7954760340667285,
+        0.846192608516969
+      ]
+    },
+    "epoch": 5,
+    "name": "kd-a0.75-t4-s29",
+    "objective": 0.24600245206595145,
+    "parameters": 1307138,
+    "phase": "expanded",
+    "rows": 67079,
+    "seed": 29,
+    "status": "complete",
+    "temperature": 4,
+    "train_accuracy": 0.970303671789979,
+    "training_seconds": 101.92376293100006,
+    "updates": 3783,
+    "wall_seconds": 103.78856129500014
+  },
+  {
+    "alpha": 0,
+    "bundle": "runs/ce-s43/expanded",
+    "dev": {
+      "accuracy": 0.8222477064220184,
+      "confusion_matrix": [
+        [
+          340,
+          88
+        ],
+        [
+          67,
+          377
+        ]
+      ],
+      "correct": 717,
+      "error_slices": {
+        "length:13-24": {
+          "errors": 68,
+          "n": 394
+        },
+        "length:25+": {
+          "errors": 63,
+          "n": 293
+        },
+        "length:<=12": {
+          "errors": 24,
+          "n": 185
+        },
+        "oov:no": {
+          "errors": 56,
+          "n": 349
+        },
+        "oov:yes": {
+          "errors": 99,
+          "n": 523
+        }
+      },
+      "loss": 0.4383885961606962,
+      "macro_f1": 0.8219271028899298,
+      "n": 872,
+      "wilson_95": [
+        0.7954760340667285,
+        0.846192608516969
+      ]
+    },
+    "epoch": 1,
+    "name": "ce-s43",
+    "objective": 0.44220646350150133,
+    "parameters": 1307138,
+    "phase": "expanded",
+    "rows": 67079,
+    "seed": 43,
+    "status": "complete",
+    "temperature": 1,
+    "train_accuracy": 0.803679243876623,
+    "training_seconds": 103.82973168300055,
+    "updates": 3783,
+    "wall_seconds": 105.69661602400015
+  },
+  {
+    "alpha": 0.75,
+    "bundle": "runs/kd-a0.75-t4-s43/consolidate",
+    "dev": {
+      "accuracy": 0.8130733944954128,
+      "confusion_matrix": [
+        [
+          333,
+          95
+        ],
+        [
+          68,
+          376
+        ]
+      ],
+      "correct": 709,
+      "error_slices": {
+        "length:13-24": {
+          "errors": 74,
+          "n": 394
+        },
+        "length:25+": {
+          "errors": 68,
+          "n": 293
+        },
+        "length:<=12": {
+          "errors": 21,
+          "n": 185
+        },
+        "oov:no": {
+          "errors": 63,
+          "n": 349
+        },
+        "oov:yes": {
+          "errors": 100,
+          "n": 523
+        }
+      },
+      "loss": 0.5974996538337217,
+      "macro_f1": 0.8126177434132901,
+      "n": 872,
+      "wilson_95": [
+        0.7858449756266067,
+        0.8375555205490138
+      ]
+    },
+    "epoch": 4,
+    "name": "kd-a0.75-t4-s43",
+    "objective": 0.12829653210663067,
+    "parameters": 1307138,
+    "phase": "consolidate",
+    "rows": 6911,
+    "seed": 43,
+    "status": "complete",
+    "temperature": 4,
+    "train_accuracy": 0.9874113731732022,
+    "training_seconds": 101.30114726400006,
+    "updates": 3783,
+    "wall_seconds": 103.1511500260001
+  }
+]

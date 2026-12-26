@@ -1,0 +1,20 @@
+{
+  "budget_seconds": 2700,
+  "threads": 2,
+  "teacher_batch": 32,
+  "teacher_max_len": 128,
+  "cache_chunk_size": 4096,
+  "pilot": [[0.25, 2], [0.5, 2], [0.75, 2], [0.5, 4], [0.75, 4]],
+  "seeds": [17, 29, 43],
+  "expanded_epochs": 5,
+  "consolidation_epochs": 4,
+  "minimum_subset": 5000,
+  "budget_fraction_for_projection": 0.86,
+  "teacher_projection_factor": 1.20,
+  "student_projection_factor": 1.15,
+  "probe_train_rows": 256,
+  "probe_student_steps": 24,
+  "subset_salt": "kd-v1-budget-subset",
+  "bootstrap_seed": 20261226,
+  "bootstrap_replicates": 20000
+}

@@ -1,0 +1,23 @@
+{
+  "accuracy": 0.9094036697247706,
+  "confusion_matrix": [
+    [
+      381,
+      47
+    ],
+    [
+      32,
+      412
+    ]
+  ],
+  "correct": 793,
+  "macro_f1": 0.909289026010537,
+  "n": 872,
+  "parameters": 66955010,
+  "revision": "714eb0fa89d2f80546fda750413ed43d93601a13",
+  "upstream": "distilbert/distilbert-base-uncased-finetuned-sst-2-english",
+  "wilson_95": [
+    0.8885139696446279,
+    0.9267020638157989
+  ]
+}
