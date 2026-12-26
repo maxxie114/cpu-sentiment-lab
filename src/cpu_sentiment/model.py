@@ -25,7 +25,7 @@ def fit_vocab(texts, cap):
 
 
 def tokenize(texts, kind, tokenizer, max_len):
-    if kind == 'scratch':
+    if kind in ('scratch', 'scratch_plus_v1'):
         return [[tokenizer.get(t, UNK) for t in words(x)[:max_len]] or [UNK] for x in texts]
     return tokenizer(list(texts), truncation=True, max_length=max_len, padding=False)['input_ids']
 
@@ -58,6 +58,30 @@ class ScratchEncoder(nn.Module):
         return self.out(pooled)
 
 
+class ScratchPlusEncoder(ScratchEncoder):
+    def __init__(self, vocab_size, max_len, dropout, width, layers, heads,
+                 pool, embedding_std, position_std):
+        super().__init__(vocab_size, max_len, dropout, width, layers, heads)
+        if pool != 'mean_max':
+            raise ValueError('Unsupported scratch_plus_v1 pooling')
+        nn.init.normal_(self.tokens.weight, std=embedding_std)
+        nn.init.normal_(self.positions.weight, std=position_std)
+        with torch.no_grad():
+            self.tokens.weight[PAD].zero_()
+        self.out = nn.Sequential(nn.LayerNorm(2 * width), nn.Dropout(dropout), nn.Linear(2 * width, 2))
+
+    def forward(self, ids, mask):
+        positions = torch.arange(ids.shape[1], device=ids.device)
+        x = self.drop(self.norm(self.tokens(ids) + self.positions(positions)))
+        for block in self.blocks:
+            x = block(x, src_key_padding_mask=~mask)
+        valid = mask.unsqueeze(-1)
+        avg = x.masked_fill(~valid, 0).sum(1) / mask.sum(1, keepdim=True).clamp_min(1)
+        mx = x.masked_fill(~valid, -torch.inf).amax(1)
+        mx = torch.where(valid.any(1), mx, 0)
+        return self.out(torch.cat((avg, mx), dim=-1))
+
+
 def from_local_bert(path, dropout):
     from transformers import BertConfig, BertForSequenceClassification, BertTokenizerFast
     from .data import BERT_HASHES, sha256
@@ -77,7 +101,7 @@ def from_local_bert(path, dropout):
 
 
 def logits(model, kind, ids, mask):
-    if kind == 'scratch':
+    if kind in ('scratch', 'scratch_plus_v1'):
         return model(ids, mask)
     return model(input_ids=ids, attention_mask=mask).logits
 
@@ -85,7 +109,7 @@ def logits(model, kind, ids, mask):
 def save_bundle(path, model, tokenizer, meta):
     path.mkdir(parents=True, exist_ok=True)
     put_json(path / 'model.json', meta)
-    if meta['kind'] == 'scratch':
+    if meta['kind'] in ('scratch', 'scratch_plus_v1'):
         put_json(path / 'vocab.json', tokenizer)
     else:
         model.config.to_json_file(path / 'bert_config.json', use_diff=False)
@@ -98,8 +122,9 @@ def save_bundle(path, model, tokenizer, meta):
 def load_bundle(path):
     meta = get_json(path / 'model.json')
     kind = meta['kind']
-    if kind == 'scratch':
-        model = ScratchEncoder(**meta['arch'])
+    if kind in ('scratch', 'scratch_plus_v1'):
+        factory = ScratchEncoder if kind == 'scratch' else ScratchPlusEncoder
+        model = factory(**meta['arch'])
         tokenizer = get_json(path / 'vocab.json')
     elif kind == 'pretrained':
         from transformers import BertConfig, BertForSequenceClassification, BertTokenizerFast

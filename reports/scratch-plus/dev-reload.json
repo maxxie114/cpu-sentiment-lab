@@ -1,0 +1,73 @@
+{
+  "dev": {
+    "accuracy": 0.8142201834862385,
+    "confusion_matrix": [
+      [
+        335,
+        93
+      ],
+      [
+        69,
+        375
+      ]
+    ],
+    "correct": 710,
+    "error_slices": {
+      "length:13-24": {
+        "errors": 74,
+        "n": 394
+      },
+      "length:25+": {
+        "errors": 70,
+        "n": 293
+      },
+      "length:<=12": {
+        "errors": 18,
+        "n": 185
+      },
+      "oov:no": {
+        "errors": 57,
+        "n": 349
+      },
+      "oov:yes": {
+        "errors": 105,
+        "n": 523
+      }
+    },
+    "loss": 0.5447205666008346,
+    "macro_f1": 0.8138284412955465,
+    "n": 872,
+    "wilson_95": [
+      0.7870475550009611,
+      0.8386364594756689
+    ]
+  },
+  "dev_reload_exact": true,
+  "lexical_probe_slices": {
+    "actual_label:0": {
+      "errors": 93,
+      "rows": 428
+    },
+    "actual_label:1": {
+      "errors": 69,
+      "rows": 444
+    },
+    "contrast_marker:False": {
+      "errors": 124,
+      "rows": 742
+    },
+    "contrast_marker:True": {
+      "errors": 38,
+      "rows": 130
+    },
+    "negation_marker:False": {
+      "errors": 115,
+      "rows": 704
+    },
+    "negation_marker:True": {
+      "errors": 47,
+      "rows": 168
+    }
+  },
+  "note": "Descriptive overlapping cue slices, not semantic or causal error labels; dev was used in selection."
+}

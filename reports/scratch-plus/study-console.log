@@ -1,0 +1,43 @@
+roots 24-step throughput 1456.3 examples/s
+roots-s17/roots e1: train 0.5869, dev 0.7305, F1 0.7299, 3.5s
+roots-s17/roots e2: train 0.8167, dev 0.7408, F1 0.7347, 4.0s
+roots-s17/roots e3: train 0.9135, dev 0.7683, F1 0.7680, 2.9s
+roots-s17/roots e4: train 0.9583, dev 0.7649, F1 0.7641, 3.1s
+roots-s17/roots e5: train 0.9682, dev 0.7603, F1 0.7602, 3.2s
+roots-s17/roots e6: train 0.9887, dev 0.7729, F1 0.7725, 3.0s
+roots-s17/roots e7: train 0.9929, dev 0.7672, F1 0.7671, 3.5s
+roots-s17/roots e8: train 0.9961, dev 0.7615, F1 0.7607, 9.1s
+roots-s17/roots e9: train 0.9981, dev 0.7706, F1 0.7704, 8.8s
+roots-s17/roots e10: train 0.9988, dev 0.7683, F1 0.7681, 2.9s
+expanded 24-step throughput 2685.0 examples/s
+expanded-s17/expanded e1: train 0.8007, dev 0.7890, F1 0.7840, 27.4s
+expanded-s17/expanded e2: train 0.9221, dev 0.8073, F1 0.8070, 24.0s
+expanded-s17/expanded e3: train 0.9492, dev 0.8119, F1 0.8119, 18.9s
+expanded-s17/expanded e4: train 0.9644, dev 0.7993, F1 0.7993, 20.4s
+expanded-s17/expanded e5: train 0.9724, dev 0.8005, F1 0.8002, 17.8s
+consolidate 24-step throughput 2216.8 examples/s
+expanded-s17/consolidate e1: train 0.9666, dev 0.8119, F1 0.8113, 3.1s
+expanded-s17/consolidate e2: train 0.9773, dev 0.8062, F1 0.8059, 3.1s
+expanded-s17/consolidate e3: train 0.9831, dev 0.8142, F1 0.8138, 2.9s
+expanded-s17/consolidate e4: train 0.9860, dev 0.8131, F1 0.8127, 3.2s
+expanded 24-step throughput 3190.0 examples/s
+expanded-s29/expanded e1: train 0.8037, dev 0.7764, F1 0.7721, 19.1s
+expanded-s29/expanded e2: train 0.9231, dev 0.8119, F1 0.8116, 20.8s
+expanded-s29/expanded e3: train 0.9499, dev 0.8062, F1 0.8062, 20.6s
+expanded-s29/expanded e4: train 0.9647, dev 0.7959, F1 0.7956, 20.2s
+consolidate 24-step throughput 1735.7 examples/s
+expanded-s29/consolidate e1: train 0.9502, dev 0.7947, F1 0.7938, 3.6s
+expanded-s29/consolidate e2: train 0.9674, dev 0.8016, F1 0.8015, 3.1s
+expanded-s29/consolidate e3: train 0.9722, dev 0.7970, F1 0.7969, 3.1s
+expanded-s29/consolidate e4: train 0.9793, dev 0.7936, F1 0.7934, 2.9s
+expanded 24-step throughput 2936.6 examples/s
+expanded-s43/expanded e1: train 0.8037, dev 0.8222, F1 0.8219, 18.8s
+expanded-s43/expanded e2: train 0.9232, dev 0.8142, F1 0.8138, 18.8s
+expanded-s43/expanded e3: train 0.9490, dev 0.8050, F1 0.8048, 18.4s
+expanded-s43/expanded e4: train 0.9645, dev 0.8050, F1 0.8049, 18.1s
+consolidate 24-step throughput 2484.0 examples/s
+expanded-s43/consolidate e1: train 0.9169, dev 0.8165, F1 0.8164, 3.0s
+expanded-s43/consolidate e2: train 0.9384, dev 0.8177, F1 0.8166, 3.1s
+expanded-s43/consolidate e3: train 0.9540, dev 0.8177, F1 0.8174, 2.9s
+expanded-s43/consolidate e4: train 0.9641, dev 0.8188, F1 0.8185, 3.0s
+Freeze cb6d2dfcb27cae78d5b89647ee4463a35c29d1e36cb461747bb207c30be14d00 selected expanded 17 0.8142201834862385
