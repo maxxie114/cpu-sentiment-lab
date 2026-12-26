@@ -1,0 +1,56 @@
+{
+  "version": 1,
+  "amended_at_utc": "2026-12-26T21:13:28Z",
+  "freeze_exists": false,
+  "original_sst_dev_scored": false,
+  "original_sst_dev_text_used_for_existing_overlap_exclusion": true,
+  "secondary_opened": false,
+  "observed_internal_history": [
+    {
+      "phase": "expanded",
+      "epoch": 1,
+      "correct": 755,
+      "n": 864,
+      "accuracy": 0.8738425925925926
+    },
+    {
+      "phase": "expanded",
+      "epoch": 2,
+      "correct": 784,
+      "n": 864,
+      "accuracy": 0.9074074074074074
+    },
+    {
+      "phase": "expanded",
+      "epoch": 3,
+      "correct": 792,
+      "n": 864,
+      "accuracy": 0.9166666666666666
+    },
+    {
+      "phase": "expanded",
+      "epoch": 4,
+      "correct": 796,
+      "n": 864,
+      "accuracy": 0.9212962962962963
+    },
+    {
+      "phase": "expanded",
+      "epoch": 5,
+      "correct": 791,
+      "n": 864,
+      "accuracy": 0.9155092592592593
+    }
+  ],
+  "reason": "Internal roots come from the teacher\u2019s upstream SST training distribution. Their accuracy is not evidence of the same performance on original SST dev or the previously used test.",
+  "replacement_gate": {
+    "dev_threshold": 0.9,
+    "dev_scope": "Maximum actual SST dev accuracy over all already-selected completed core checkpoints (both seeds).",
+    "min_remaining_seconds": 1250,
+    "estimate_multiplier": 1.2,
+    "extension_if_max_dev_below_threshold": true
+  },
+  "authorized_scope": "Preserve core run, core metrics and core frozen checkpoint files byte-for-byte; optional independent post-core IMDb vs SST replay continuation if gate and budget pass. No changes after secondary test opening.",
+  "selection": "Each continuation selects on train-internal validation first, then score one chosen checkpoint per continuation on SST dev. Advance at most one continuation to the secondary test only if dev accuracy exceeds the highest core checkpoint dev accuracy. In exact accuracy ties between continuations use macro-F1 then internal rank then fixed replay-first order. Continuation is exploratory; preserve primary seed-17 feature/logit/CE comparisons.",
+  "interpretation": "Development-driven exploration, not fully prespecified confirmatory evaluation. No SST dev labels or test inputs for training. Existing feature arm checkpoint lineage stays random-init; no new teacher and no test iteration."
+}

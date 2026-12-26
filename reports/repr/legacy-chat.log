@@ -1,0 +1,4 @@
+cpu-sentiment-ce-v0.4.0
+{"label": "positive", "uncalibrated_score": 0.9842143058776855}
+cpu-sentiment-kd-v0.4.0
+{"label": "positive", "uncalibrated_score": 0.9998736381530762}

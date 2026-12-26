@@ -1,0 +1,220 @@
+[
+  {
+    "arm": "feature",
+    "bundle": "runs/feature-s17/expanded",
+    "epoch": 6,
+    "internal": {
+      "accuracy": 0.9293981481481481,
+      "confusion_matrix": [
+        [
+          402,
+          30
+        ],
+        [
+          31,
+          401
+        ]
+      ],
+      "correct": 803,
+      "loss": 0.2818514583287416,
+      "macro_f1": 0.9293980535703521,
+      "n": 864,
+      "wilson_95": [
+        0.9103491363450125,
+        0.9446457391110421
+      ]
+    },
+    "name": "feature-s17",
+    "parameters": 9610754,
+    "phase": "expanded",
+    "seconds": 110.94258295200007,
+    "seed": 17,
+    "status": "complete",
+    "train_accuracy": 0.9805180095144604,
+    "train_losses": {
+      "ce": 0.1478707651937871,
+      "kd": 0.08471170439745156,
+      "projected_context": 0.1586768315526228,
+      "projected_types": 0.4374684448023627
+    },
+    "training_seconds": 829.7437180430002,
+    "updates": 5082,
+    "wall_seconds": 842.183717421
+  },
+  {
+    "arm": "ce",
+    "bundle": "runs/ce-s17/root",
+    "epoch": 4,
+    "internal": {
+      "accuracy": 0.9085648148148148,
+      "confusion_matrix": [
+        [
+          393,
+          39
+        ],
+        [
+          40,
+          392
+        ]
+      ],
+      "correct": 785,
+      "loss": 0.2873079589119664,
+      "macro_f1": 0.9085646923288166,
+      "n": 864,
+      "wilson_95": [
+        0.8874950332483867,
+        0.9260176110534656
+      ]
+    },
+    "name": "ce-s17",
+    "parameters": 9610754,
+    "phase": "root",
+    "seconds": 14.567401100999632,
+    "seed": 17,
+    "status": "complete",
+    "train_accuracy": 0.985116586737225,
+    "train_losses": {
+      "ce": 0.12568920519562107,
+      "kd": 0.0,
+      "projected_context": 0.0,
+      "projected_types": 0.0
+    },
+    "training_seconds": 683.5611457349987,
+    "updates": 5082,
+    "wall_seconds": 695.6800848759995
+  },
+  {
+    "arm": "logit",
+    "bundle": "runs/logit-s17/root",
+    "epoch": 2,
+    "internal": {
+      "accuracy": 0.9074074074074074,
+      "confusion_matrix": [
+        [
+          395,
+          37
+        ],
+        [
+          43,
+          389
+        ]
+      ],
+      "correct": 784,
+      "loss": 0.3193417588869731,
+      "macro_f1": 0.9074029418857006,
+      "n": 864,
+      "wilson_95": [
+        0.8862350126325055,
+        0.9249730632718914
+      ]
+    },
+    "name": "logit-s17",
+    "parameters": 9610754,
+    "phase": "root",
+    "seconds": 14.119946542999969,
+    "seed": 17,
+    "status": "complete",
+    "train_accuracy": 0.9722176285761535,
+    "train_losses": {
+      "ce": 0.17055086714385145,
+      "kd": 0.1756438875500971,
+      "projected_context": 0.0,
+      "projected_types": 0.0
+    },
+    "training_seconds": 660.3954581859989,
+    "updates": 5082,
+    "wall_seconds": 672.4836822400002
+  },
+  {
+    "arm": "feature",
+    "bundle": "runs/feature-s29/expanded",
+    "epoch": 7,
+    "internal": {
+      "accuracy": 0.9270833333333334,
+      "confusion_matrix": [
+        [
+          406,
+          26
+        ],
+        [
+          37,
+          395
+        ]
+      ],
+      "correct": 801,
+      "loss": 0.28102412047209563,
+      "macro_f1": 0.9270715123094959,
+      "n": 864,
+      "wilson_95": [
+        0.9077916837075479,
+        0.9425940549535954
+      ]
+    },
+    "name": "feature-s29",
+    "parameters": 9610754,
+    "phase": "expanded",
+    "seconds": 98.03425960100049,
+    "seed": 29,
+    "status": "complete",
+    "train_accuracy": 0.9834478592463943,
+    "train_losses": {
+      "ce": 0.1399241204396535,
+      "kd": 0.06515244202713513,
+      "projected_context": 0.15820973103210967,
+      "projected_types": 0.4365516183005983
+    },
+    "training_seconds": 735.9579671030006,
+    "updates": 5082,
+    "wall_seconds": 748.4049195629996
+  },
+  {
+    "arm": "ce",
+    "error": "Session time limit; full charged wall time preserved",
+    "name": "ce-s29",
+    "seed": 29,
+    "status": "interrupted"
+  },
+  {
+    "arm": "ce",
+    "bundle": "runs/ce-s29/expanded",
+    "epoch": 7,
+    "internal": {
+      "accuracy": 0.9097222222222222,
+      "confusion_matrix": [
+        [
+          394,
+          38
+        ],
+        [
+          40,
+          392
+        ]
+      ],
+      "correct": 786,
+      "loss": 0.2673186549433955,
+      "macro_f1": 0.9097217384781082,
+      "n": 864,
+      "wilson_95": [
+        0.8887559681043771,
+        0.9270612445949311
+      ]
+    },
+    "name": "ce-s29",
+    "parameters": 9610754,
+    "phase": "expanded",
+    "restart_at_run_boundary": true,
+    "seconds": 90.81837303799966,
+    "seed": 29,
+    "status": "complete",
+    "train_accuracy": 0.9613078607566261,
+    "train_losses": {
+      "ce": 0.1767613975431753,
+      "kd": 0.0,
+      "projected_context": 0.0,
+      "projected_types": 0.0
+    },
+    "training_seconds": 675.5512398960009,
+    "updates": 5082,
+    "wall_seconds": 688.5072329699997
+  }
+]

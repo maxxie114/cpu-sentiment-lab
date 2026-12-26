@@ -101,7 +101,7 @@ def from_local_bert(path, dropout):
 
 
 def logits(model, kind, ids, mask):
-    if kind in ('scratch', 'scratch_plus_v1'):
+    if kind in ('scratch', 'scratch_plus_v1', 'wordpiece_repr_v1'):
         return model(ids, mask)
     return model(input_ids=ids, attention_mask=mask).logits
 
@@ -126,6 +126,10 @@ def load_bundle(path):
         factory = ScratchEncoder if kind == 'scratch' else ScratchPlusEncoder
         model = factory(**meta['arch'])
         tokenizer = get_json(path / 'vocab.json')
+    elif kind == 'wordpiece_repr_v1':
+        from .repr_model import WordPieceTransformer, read_tokenizer
+        model = WordPieceTransformer(**meta['arch'])
+        tokenizer = read_tokenizer(path)
     elif kind == 'pretrained':
         from transformers import BertConfig, BertForSequenceClassification, BertTokenizerFast
         model = BertForSequenceClassification(BertConfig.from_json_file(str(path / 'bert_config.json')))

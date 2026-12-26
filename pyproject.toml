@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "cpu-sentiment-lab"
-version = "0.4.0"
+version = "0.5.0"
 description = "An auditable CPU-only Stanford Sentiment Treebank experiment"
 readme = "README.md"
 requires-python = ">=3.9,<3.13"

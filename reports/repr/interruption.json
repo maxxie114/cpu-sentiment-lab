@@ -1,0 +1,47 @@
+{
+  "observed_at_utc": "2026-12-26T21:53:01.108800+00:00",
+  "training_shell_id": "bash_ab2930ca",
+  "training_pid": 1031,
+  "proc_start_tick": "274345",
+  "process_elapsed_seconds": 2986,
+  "rss_mib": 2114.46,
+  "resume_source_sha256": "abfcd6fd01d91e5d9a9649a2947a4a9b60a680af8387c52b3931ef66f791f00c",
+  "base_feature_wall_seconds": 404.1284091570001,
+  "attempts": [
+    {
+      "name": "feature-s17",
+      "status": "complete",
+      "internal": 0.9293981481481481,
+      "bundle": "runs/feature-s17/expanded"
+    },
+    {
+      "name": "ce-s17",
+      "status": "complete",
+      "internal": 0.9085648148148148,
+      "bundle": "runs/ce-s17/root"
+    },
+    {
+      "name": "logit-s17",
+      "status": "complete",
+      "internal": 0.9074074074074074,
+      "bundle": "runs/logit-s17/root"
+    },
+    {
+      "name": "feature-s29",
+      "status": "complete",
+      "internal": 0.9270833333333334,
+      "bundle": "runs/feature-s29/expanded"
+    },
+    {
+      "name": "ce-s29",
+      "status": "running",
+      "internal": null,
+      "bundle": null
+    }
+  ],
+  "dev_scores_exist": false,
+  "secondary_marker_exists": false,
+  "recovered_at_utc": "2026-12-26T21:54:32.256158+00:00",
+  "charged_core_wall_seconds": 3078,
+  "reason": "Original background shell ended at turn boundary. No CE seed-29 epoch/checkpoint logged; charge conservative elapsed upper bound before run-boundary resume."
+}

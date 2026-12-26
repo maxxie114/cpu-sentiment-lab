@@ -1,0 +1,9 @@
+Linux x86_64
+Architecture:                            x86_64
+Model name:                              Intel(R) Xeon(R) Processor @ 2.90GHz
+2
+max 100000
+4294967296
+e03c313d48a6399d75e97e18b42798b2d028ea22
+Python 3.9.25
+No broken requirements found.

@@ -1,0 +1,12 @@
+{
+  "enabled_if_internal_below":0.89,
+  "minimum_remaining_seconds":1250,
+  "max_snippets":22000,
+  "min_snippets":16000,
+  "transfer_epochs":2,
+  "root_epochs":2,
+  "sampling_salt":"repr-v1-imdb-unlabeled",
+  "feature_weight":0.75,
+  "min_word_count":7,
+  "max_word_count":44
+}
