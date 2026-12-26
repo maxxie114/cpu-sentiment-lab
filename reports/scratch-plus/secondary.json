@@ -1,0 +1,55 @@
+{
+  "cpu_latency": {
+    "median_ms": 0.7201649999999999,
+    "p95_ms": 0.772577,
+    "scope": "single-item, warm, forward only, excludes tokenization",
+    "threads": 2,
+    "tokens": 11
+  },
+  "existing_train_test_duplicate_groups": 2,
+  "freeze_sha256": "cb6d2dfcb27cae78d5b89647ee4463a35c29d1e36cb461747bb207c30be14d00",
+  "label": "Secondary evaluation on previously used benchmark",
+  "metrics": {
+    "accuracy": 0.8028555738605162,
+    "confusion_matrix": [
+      [
+        721,
+        191
+      ],
+      [
+        168,
+        741
+      ]
+    ],
+    "correct": 1462,
+    "error_slices": {
+      "length:13-24": {
+        "errors": 151,
+        "n": 797
+      },
+      "length:25+": {
+        "errors": 143,
+        "n": 601
+      },
+      "length:<=12": {
+        "errors": 65,
+        "n": 423
+      },
+      "oov:no": {
+        "errors": 137,
+        "n": 739
+      },
+      "oov:yes": {
+        "errors": 222,
+        "n": 1082
+      }
+    },
+    "loss": 0.5821639128532599,
+    "macro_f1": 0.80283179029334,
+    "n": 1821,
+    "wilson_95": [
+      0.7839533907094497,
+      0.8204826794315779
+    ]
+  }
+}

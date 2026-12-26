@@ -1,0 +1,302 @@
+[
+  {
+    "bundle": "../work/runs/roots-s17/roots/best",
+    "dev": {
+      "accuracy": 0.7729357798165137,
+      "confusion_matrix": [
+        [
+          318,
+          110
+        ],
+        [
+          88,
+          356
+        ]
+      ],
+      "correct": 674,
+      "error_slices": {
+        "length:13-24": {
+          "errors": 90,
+          "n": 394
+        },
+        "length:25+": {
+          "errors": 77,
+          "n": 293
+        },
+        "length:<=12": {
+          "errors": 31,
+          "n": 185
+        },
+        "oov:no": {
+          "errors": 77,
+          "n": 361
+        },
+        "oov:yes": {
+          "errors": 121,
+          "n": 511
+        }
+      },
+      "loss": 0.7630676938853133,
+      "macro_f1": 0.7725037552375682,
+      "n": 872,
+      "wilson_95": [
+        0.7439680768859919,
+        0.7995092787542927
+      ]
+    },
+    "epoch": 6,
+    "final_lr": 0.001449161629214718,
+    "parameters": 1307138,
+    "phase": "roots",
+    "recipe": "roots",
+    "seed": 17,
+    "train": {
+      "accuracy": 0.9887136449139053,
+      "confusion_matrix": [
+        [
+          3270,
+          35
+        ],
+        [
+          43,
+          3563
+        ]
+      ],
+      "correct": 6833,
+      "loss": 0.1272953887149474,
+      "macro_f1": 0.9886933218827256,
+      "n": 6911,
+      "wilson_95": [
+        0.9859375603853633,
+        0.9909467312108238
+      ]
+    },
+    "training_seconds": 3.029529564000029,
+    "wall_seconds": 3.2339442740000095
+  },
+  {
+    "bundle": "../work/runs/expanded-s17/consolidate/best",
+    "dev": {
+      "accuracy": 0.8142201834862385,
+      "confusion_matrix": [
+        [
+          335,
+          93
+        ],
+        [
+          69,
+          375
+        ]
+      ],
+      "correct": 710,
+      "error_slices": {
+        "length:13-24": {
+          "errors": 74,
+          "n": 394
+        },
+        "length:25+": {
+          "errors": 70,
+          "n": 293
+        },
+        "length:<=12": {
+          "errors": 18,
+          "n": 185
+        },
+        "oov:no": {
+          "errors": 57,
+          "n": 349
+        },
+        "oov:yes": {
+          "errors": 105,
+          "n": 523
+        }
+      },
+      "loss": 0.5447205666008346,
+      "macro_f1": 0.8138284412955465,
+      "n": 872,
+      "wilson_95": [
+        0.7870475550009611,
+        0.8386364594756689
+      ]
+    },
+    "epoch": 3,
+    "final_lr": 0.00014952370238524105,
+    "parameters": 1307138,
+    "phase": "consolidate",
+    "recipe": "expanded",
+    "seed": 17,
+    "train": {
+      "accuracy": 0.983070467370858,
+      "confusion_matrix": [
+        [
+          3258,
+          47
+        ],
+        [
+          70,
+          3536
+        ]
+      ],
+      "correct": 6794,
+      "loss": 0.13725426628584111,
+      "macro_f1": 0.9830430291416499,
+      "n": 6911,
+      "wilson_95": [
+        0.9797495961424466,
+        0.9858546103694322
+      ]
+    },
+    "training_seconds": 2.891279878999967,
+    "wall_seconds": 3.100512545000015
+  },
+  {
+    "bundle": "../work/runs/expanded-s29/expanded/best",
+    "dev": {
+      "accuracy": 0.8119266055045872,
+      "confusion_matrix": [
+        [
+          337,
+          91
+        ],
+        [
+          73,
+          371
+        ]
+      ],
+      "correct": 708,
+      "error_slices": {
+        "length:13-24": {
+          "errors": 74,
+          "n": 394
+        },
+        "length:25+": {
+          "errors": 69,
+          "n": 293
+        },
+        "length:<=12": {
+          "errors": 21,
+          "n": 185
+        },
+        "oov:no": {
+          "errors": 57,
+          "n": 349
+        },
+        "oov:yes": {
+          "errors": 107,
+          "n": 523
+        }
+      },
+      "loss": 0.4538906101786762,
+      "macro_f1": 0.8116402450910662,
+      "n": 872,
+      "wilson_95": [
+        0.7846427605831074,
+        0.8364742172915036
+      ]
+    },
+    "epoch": 2,
+    "final_lr": 0.0015255543964273878,
+    "parameters": 1307138,
+    "phase": "expanded",
+    "recipe": "expanded",
+    "seed": 29,
+    "train": {
+      "accuracy": 0.9231354075045841,
+      "confusion_matrix": [
+        [
+          27308,
+          2382
+        ],
+        [
+          2774,
+          34615
+        ]
+      ],
+      "correct": 61923,
+      "loss": 0.25873999040976525,
+      "macro_f1": 0.9222123780706444,
+      "n": 67079,
+      "wilson_95": [
+        0.9210952740093203,
+        0.9251270798074429
+      ]
+    },
+    "training_seconds": 20.813495654999997,
+    "wall_seconds": 21.072088079999958
+  },
+  {
+    "bundle": "../work/runs/expanded-s43/expanded/best",
+    "dev": {
+      "accuracy": 0.8222477064220184,
+      "confusion_matrix": [
+        [
+          340,
+          88
+        ],
+        [
+          67,
+          377
+        ]
+      ],
+      "correct": 717,
+      "error_slices": {
+        "length:13-24": {
+          "errors": 68,
+          "n": 394
+        },
+        "length:25+": {
+          "errors": 63,
+          "n": 293
+        },
+        "length:<=12": {
+          "errors": 24,
+          "n": 185
+        },
+        "oov:no": {
+          "errors": 56,
+          "n": 349
+        },
+        "oov:yes": {
+          "errors": 99,
+          "n": 523
+        }
+      },
+      "loss": 0.4383885961606962,
+      "macro_f1": 0.8219271028899298,
+      "n": 872,
+      "wilson_95": [
+        0.7954760340667285,
+        0.846192608516969
+      ]
+    },
+    "epoch": 1,
+    "final_lr": 0.0019275625671182994,
+    "parameters": 1307138,
+    "phase": "expanded",
+    "recipe": "expanded",
+    "seed": 43,
+    "train": {
+      "accuracy": 0.803679243876623,
+      "confusion_matrix": [
+        [
+          22742,
+          6948
+        ],
+        [
+          6221,
+          31168
+        ]
+      ],
+      "correct": 53910,
+      "loss": 0.44220646350150133,
+      "macro_f1": 0.8005319073261381,
+      "n": 67079,
+      "wilson_95": [
+        0.8006559566988809,
+        0.8066677510335825
+      ]
+    },
+    "training_seconds": 18.77561381999999,
+    "wall_seconds": 19.01183882700002
+  }
+]

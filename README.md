@@ -4,7 +4,15 @@ Three ways to classify an English movie-review sentence as positive or negative 
 
 [Results and run records](reports/RESULTS.md) · [Data card](docs/DATA_CARD.md) · [Model card](docs/MODEL_CARD.md) · [Pre-test protocol](reports/protocol.md)
 
-## Measured result
+## Scratch Transformer now exceeds 80%
+
+The new **1.31M-parameter model trained from random initialization** scores **80.29%** (1,462/1,821) on a secondary evaluation of the previously used test set, up from 78.64%. Three seeds average **81.61% dev accuracy** (0.54 percentage-point sample SD); the frozen median seed scores 81.42% dev. No pretrained weights, teacher labels, or inference API were used.
+
+The expanded recipe uses **67,079 deduplicated labeled training phrases and sentences**, compared with 6,920 original sentences. The revised sentence-only control reaches 77.29% dev; more supervision and additional optimizer updates provide the clearest improvement. This is not an architecture-only comparison. Fine-tuned BERT-Tiny still scores 81.27% test. The new test estimate has a 78.40–82.05% Wilson interval and is not fresh independent confirmation.
+
+[Download the v0.3.0 scratch checkpoint](https://github.com/maxxie114/cpu-sentiment-lab/releases/tag/v0.3.0) · [Full results and all seeds](reports/scratch-plus/RESULTS.md) · [Reproduce the study](docs/scratch-plus.md)
+
+## Original measured result
 
 The two-thread CPU study timed 479.9 seconds of fitting and benchmark steps. The test comparison was frozen from development metrics before opening any held-out labels.
 
@@ -23,7 +31,7 @@ Linux x86-64 instructions for the tested CPU wheels; the experiment used Python 
 ```bash
 python3 -m venv .venv
 source .venv/bin/activate
-python -m pip install -r requirements.txt
+python -m pip install -r requirements.txt -r requirements-scratch-plus.txt
 python -m pip install --no-deps --no-build-isolation -e .
 python -m pip check
 python -m pytest -q
@@ -96,3 +104,7 @@ A completed **validation-only** reward-refinement study compares continued cross
 Continued CE wins at the matched endpoint. A dev-selected earlier GRPO checkpoint reaches **77.87%** for one seed, but this is exploratory selection, not evidence of a held-out improvement. In the faster arm, 93.69% of sampled reward groups have zero variance; sampling adds no labels beyond the existing supervision.
 
 See [reward design and reproduction commands](docs/reward_design.md), [full paired results](reports/rft/RESULTS.md), [machine-readable metrics](reports/rft/metrics.json), and [the exploratory checkpoint release](https://github.com/maxxie114/cpu-sentiment-lab/releases/tag/v0.2.0). The original [experiment protocol](docs/experiment-protocol.md) and test results remain unchanged.
+
+### Supervised scratch upgrade (separate experiment)
+
+See [reproduction and data boundaries](docs/scratch-plus.md) and [results](reports/scratch-plus/RESULTS.md). Use the same local `chat` command for the versioned `scratch_plus_v1` bundle and the original bundles. Historical results above are unchanged.

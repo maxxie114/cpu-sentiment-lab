@@ -1,0 +1,17 @@
+Python 3.9.25
+Name: torch
+Version: 2.5.1+cpu
+Name: pyarrow
+Version: 18.1.0
+Name: safetensors
+Version: 0.5.3
+Name: numpy
+Version: 2.0.2
+Name: transformers
+Version: 4.48.3
+CPU threads visible: 2
+Cgroup memory bytes: 4294967296
+...........................                                              [100%]
+27 passed in 8.22s
+Legacy cpu-sentiment-scratch-a-s17: {"label": "positive", "uncalibrated_score": 0.9902230501174927}
+Legacy cpu-sentiment-pretrained-a-s17: {"label": "positive", "uncalibrated_score": 0.9126975536346436}

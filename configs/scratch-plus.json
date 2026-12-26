@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "threads": 2,
+  "seed_order": [17, 29, 43],
+  "batch": 96,
+  "vocab_cap": 12000,
+  "max_len": 48,
+  "arch": {"width": 96, "layers": 2, "heads": 4, "dropout": 0.20, "pool": "mean_max", "embedding_std": 0.04, "position_std": 0.012},
+  "optimizer": {"lr": 0.002, "weight_decay": 0.04, "label_smoothing": 0.04, "warmup_fraction": 0.08, "min_lr_ratio": 0.12},
+  "sentence_epochs": 14,
+  "expanded_epochs": 5,
+  "consolidation_epochs": 4,
+  "consolidation_lr": 0.00055,
+  "expand_first_stop_epoch": 4,
+  "fallback_smoothing": 0.0,
+  "fallback_consolidation_lr": 0.001,
+  "patience": 4,
+  "budget_seconds": 1500,
+  "selection": "Screen sentence-only and expanded+consolidation at seed 17, select by dev accuracy then macro-F1, ties prefer sentence-only. If neither reaches 80%, try a sharper full-sentence consolidation branch from the best expanded checkpoint (no label smoothing, LR 0.001) before selection and report it. Replicate the winning training recipe at seeds 29 and 43; choose the median-ranked seed by dev accuracy then macro-F1 with ascending seed as deterministic tiebreak, instead of cherry-picking the best. Only if fewer than three finish, freeze no secondary evaluation."
+}
