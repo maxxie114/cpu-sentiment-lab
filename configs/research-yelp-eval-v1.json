@@ -1,0 +1,11 @@
+{
+  "dataset": "UCI Sentiment Labelled Sentences (Yelp subset only), DOI 10.24432/C57604",
+  "archive": "https://archive.ics.uci.edu/static/public/331/sentiment+labelled+sentences.zip",
+  "archive_member": "sentiment labelled sentences/yelp_labelled.txt",
+  "n": 1000,
+  "class_counts": [500, 500],
+  "selection": "prior frozen v0.5.0 Transformer baseline vs experimental Transformer selected by highest original SST dev accuracy, then lower CE, then arm name, before downloading Yelp. Candidate is evaluated even if SST dev is weaker than the incumbent; no Yelp-based selection or retuning.",
+  "scope": "Yelp review-sentence polarity external domain diagnostic only; neither original SST nor IMDb document benchmark",
+  "bootstrap_replicates": 5000,
+  "bootstrap_seed": 20261226
+}

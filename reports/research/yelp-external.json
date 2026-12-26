@@ -1,0 +1,58 @@
+{
+  "archive_sha256": "afc26626d710899948693e1a61405dce197f57ffa719fa1130d346b4cc095343",
+  "baseline": {
+    "accuracy": 0.826,
+    "confusion": [
+      [
+        410,
+        90
+      ],
+      [
+        84,
+        416
+      ]
+    ],
+    "correct": 826,
+    "loss": 0.663622059520334,
+    "n": 1000,
+    "wilson_95": [
+      0.8012668269449458,
+      0.8482380351767277
+    ]
+  },
+  "candidate": {
+    "accuracy": 0.813,
+    "confusion": [
+      [
+        395,
+        105
+      ],
+      [
+        82,
+        418
+      ]
+    ],
+    "correct": 813,
+    "loss": 0.8805514746201516,
+    "n": 1000,
+    "wilson_95": [
+      0.787651777226964,
+      0.8359525842579556
+    ]
+  },
+  "distinct_exact_yelp_groups": 996,
+  "exact_original_sst_train_overlap_rows": 0,
+  "freeze_sha256": "d835b4b2eeb8b77c75c2148ee59b29b4c02b0986986f314f8ea883679781f3bf",
+  "member_sha256": "c76468b7b5c6e56a0804d728345c5f84aa2142ddb214420f61cc9cfd4c00d2ea",
+  "original_sst_test_accessed": false,
+  "paired_candidate_minus_baseline": {
+    "bootstrap_95": [
+      -0.023023023023023025,
+      -0.003006012024048096
+    ],
+    "delta": -0.013000000000000012,
+    "groups": 996,
+    "only_a_correct": 6,
+    "only_b_correct": 19
+  }
+}

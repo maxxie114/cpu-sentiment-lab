@@ -1,0 +1,22 @@
+SST DEV baseline 0.8165137614678899 corpus {'polar': 6047, 'neutral': 1623, 'fine_counts': {4: 1121, 1: 1923, 3: 2053, 0: 950, 2: 1623}, 'dev': 872, 'internal': 864}
+binary-replay 1 0.9189814814814815 35.57
+binary-replay 2 0.9178240740740741 36.7
+binary-replay 3 0.9155092592592593 36.72
+binary-replay 4 0.9270833333333334 36.53
+binary-replay SST DEV 0.8142201834862385
+anchored-replay 1 0.9224537037037037 35.6
+anchored-replay 2 0.9259259259259259 40.94
+anchored-replay 3 0.9236111111111112 35.42
+anchored-replay 4 0.9270833333333334 36.87
+anchored-replay SST DEV 0.8096330275229358
+ordinal-polar 1 0.9224537037037037 37.46
+SST DEV baseline 0.8165137614678899 corpus {'polar': 6047, 'neutral': 1623, 'fine_counts': {4: 1121, 1: 1923, 3: 2053, 0: 950, 2: 1623}, 'dev': 872, 'internal': 864}
+ordinal-polar 2 0.9236111111111112 36.72
+ordinal-polar 3 0.9212962962962963 35.02
+ordinal-polar 4 0.9259259259259259 33.78
+ordinal-polar SST DEV 0.8130733944954128
+ordinal-all 1 0.9212962962962963 35.24
+ordinal-all 2 0.9236111111111112 34.21
+ordinal-all 3 0.9224537037037037 34.89
+ordinal-all 4 0.9247685185185185 35.02
+ordinal-all SST DEV 0.8119266055045872

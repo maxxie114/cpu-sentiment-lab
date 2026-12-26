@@ -1,0 +1,10 @@
+{
+  "teacher": "best word-only lexical arm by validation accuracy, then validation loss, then arm name",
+  "min_abs_margin": 1.35,
+  "max_per_class": 5500,
+  "min_per_class": 1800,
+  "unlabeled_batch": 800,
+  "pseudo_weight": 0.4,
+  "replacement_seed": 73162,
+  "variants": ["train-replay", "unlabeled-pseudo"]
+}

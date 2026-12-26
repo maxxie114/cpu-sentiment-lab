@@ -1,0 +1,9 @@
+{
+  "checkpoint_ranking": "IMDb train dev accuracy, then train dev BCE, then candidate name",
+  "primary_outputs": "one standalone random-init neural nomination, one standalone classical nomination; optional selected lexical blend if it beats both, reported explicitly as a blend",
+  "release_test": "The entire pinned official 25k IMDb review test once after an exclusive freeze marker; no switching selected checkpoints after evaluation",
+  "audit": "all rows primary; prespecified exact-known-training-overlap counts and non-overlapping slice as secondary diagnostics only; no near-duplicate or collection leakage exclusion claim",
+  "bootstrap_replicates": 5000,
+  "bootstrap_seed": 20261226,
+  "slice_bounds_words": [128, 320]
+}

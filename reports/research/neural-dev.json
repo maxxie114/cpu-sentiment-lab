@@ -1,0 +1,355 @@
+{
+  "lock": {
+    "lexical_module": "5b54164d080d90e469a5f781a56839d44e4fda976f1621d76d13765235a51274",
+    "module": "dae04036b0823bd1022c2da992700b111fca5a0fab987abae2cd8a8517ae5a3c",
+    "protocol": "05d7a847e8403369d2d751fbffe8c7762917f83674d7191b8103c5a3f8370362",
+    "split": "8f79bc0dc10f7744b6fc2a7603860c904f200f9cfeb7169d9e5ac00f453529dd"
+  },
+  "runs": [
+    {
+      "best": {
+        "dev": {
+          "accuracy": 0.921885087153002,
+          "confusion": [
+            [
+              1411,
+              107
+            ],
+            [
+              135,
+              1445
+            ]
+          ],
+          "correct": 2856,
+          "loss": 0.20741043984889984,
+          "n": 3098,
+          "wilson_95": [
+            0.9119042380479429,
+            0.9308209352813465
+          ]
+        },
+        "epoch": 1,
+        "file": "epoch-1.safetensors"
+      },
+      "charged_checkpoint_wall_seconds": 12.917125728999963,
+      "history": [
+        {
+          "dev": {
+            "accuracy": 0.921885087153002,
+            "confusion": [
+              [
+                1411,
+                107
+              ],
+              [
+                135,
+                1445
+              ]
+            ],
+            "correct": 2856,
+            "loss": 0.20741043984889984,
+            "n": 3098,
+            "wilson_95": [
+              0.9119042380479429,
+              0.9308209352813465
+            ]
+          },
+          "epoch": 1
+        },
+        {
+          "dev": {
+            "accuracy": 0.9157520981278244,
+            "confusion": [
+              [
+                1393,
+                125
+              ],
+              [
+                136,
+                1444
+              ]
+            ],
+            "correct": 2837,
+            "loss": 0.30830246210098267,
+            "n": 3098,
+            "wilson_95": [
+              0.9054486860294944,
+              0.9250257005413738
+            ]
+          },
+          "epoch": 2
+        },
+        {
+          "dev": {
+            "accuracy": 0.9147837314396384,
+            "confusion": [
+              [
+                1385,
+                133
+              ],
+              [
+                131,
+                1449
+              ]
+            ],
+            "correct": 2834,
+            "loss": 0.43644124269485474,
+            "n": 3098,
+            "wilson_95": [
+              0.9044308332247007,
+              0.9241092185948375
+            ]
+          },
+          "epoch": 3
+        },
+        {
+          "dev": {
+            "accuracy": 0.9128469980632666,
+            "confusion": [
+              [
+                1377,
+                141
+              ],
+              [
+                129,
+                1451
+              ]
+            ],
+            "correct": 2828,
+            "loss": 0.5083609223365784,
+            "n": 3098,
+            "wilson_95": [
+              0.9023962530522445,
+              0.9222751292646345
+            ]
+          },
+          "epoch": 4
+        },
+        {
+          "dev": {
+            "accuracy": 0.9122014202711427,
+            "confusion": [
+              [
+                1375,
+                143
+              ],
+              [
+                129,
+                1451
+              ]
+            ],
+            "correct": 2826,
+            "loss": 0.5595897436141968,
+            "n": 3098,
+            "wilson_95": [
+              0.9017183869750712,
+              0.9216634388409214
+            ]
+          },
+          "epoch": 5
+        }
+      ],
+      "model_sha256": "70ab854bbbb3bcc25adff0e48c33b7d74f3559efbbca126b658fe9f5c8ec8773",
+      "spec": {
+        "arch": {
+          "batch": 128,
+          "channel_dim": 48,
+          "checkpoint_every_batches": 32,
+          "dropout": 0.22,
+          "epochs": 5,
+          "lexical_dim": 24,
+          "lexical_features": 80000,
+          "lexical_lr": 0.16,
+          "modes": [
+            "sparse",
+            "hybrid"
+          ],
+          "neural_lr": 0.002,
+          "seeds": [
+            20261226
+          ],
+          "sequence_limit": 320,
+          "tokens": 24000
+        },
+        "features": 80000,
+        "mode": "sparse",
+        "seed": 20261226,
+        "vocab": 24003
+      },
+      "trainable_parameters": 2001713
+    },
+    {
+      "best": {
+        "dev": {
+          "accuracy": 0.920593931568754,
+          "confusion": [
+            [
+              1444,
+              74
+            ],
+            [
+              172,
+              1408
+            ]
+          ],
+          "correct": 2852,
+          "loss": 0.2100295126438141,
+          "n": 3098,
+          "wilson_95": [
+            0.9105438180111364,
+            0.92960224231638
+          ]
+        },
+        "epoch": 1,
+        "file": "epoch-1.safetensors"
+      },
+      "charged_checkpoint_wall_seconds": 89.12813326300056,
+      "history": [
+        {
+          "dev": {
+            "accuracy": 0.920593931568754,
+            "confusion": [
+              [
+                1444,
+                74
+              ],
+              [
+                172,
+                1408
+              ]
+            ],
+            "correct": 2852,
+            "loss": 0.2100295126438141,
+            "n": 3098,
+            "wilson_95": [
+              0.9105438180111364,
+              0.92960224231638
+            ]
+          },
+          "epoch": 1
+        },
+        {
+          "dev": {
+            "accuracy": 0.920271142672692,
+            "confusion": [
+              [
+                1415,
+                103
+              ],
+              [
+                144,
+                1436
+              ]
+            ],
+            "correct": 2851,
+            "loss": 0.35318443179130554,
+            "n": 3098,
+            "wilson_95": [
+              0.9102038289389679,
+              0.9292974531381052
+            ]
+          },
+          "epoch": 2
+        },
+        {
+          "dev": {
+            "accuracy": 0.9193027759845062,
+            "confusion": [
+              [
+                1417,
+                101
+              ],
+              [
+                149,
+                1431
+              ]
+            ],
+            "correct": 2848,
+            "loss": 0.4616249203681946,
+            "n": 3098,
+            "wilson_95": [
+              0.9091841358874,
+              0.9283828114383434
+            ]
+          },
+          "epoch": 3
+        },
+        {
+          "dev": {
+            "accuracy": 0.9189799870884442,
+            "confusion": [
+              [
+                1387,
+                131
+              ],
+              [
+                120,
+                1460
+              ]
+            ],
+            "correct": 2847,
+            "loss": 0.5181635618209839,
+            "n": 3098,
+            "wilson_95": [
+              0.9088443287599349,
+              0.9280778403153654
+            ]
+          },
+          "epoch": 4
+        },
+        {
+          "dev": {
+            "accuracy": 0.9186571981923822,
+            "confusion": [
+              [
+                1387,
+                131
+              ],
+              [
+                121,
+                1459
+              ]
+            ],
+            "correct": 2846,
+            "loss": 0.5645822286605835,
+            "n": 3098,
+            "wilson_95": [
+              0.9085045665008299,
+              0.9277728243240272
+            ]
+          },
+          "epoch": 5
+        }
+      ],
+      "model_sha256": "d3902761791ebcb8ff32cd9e53bda9b7583d3ddeda406c70db5d7ad8716c7090",
+      "spec": {
+        "arch": {
+          "batch": 128,
+          "channel_dim": 48,
+          "checkpoint_every_batches": 32,
+          "dropout": 0.22,
+          "epochs": 5,
+          "lexical_dim": 24,
+          "lexical_features": 80000,
+          "lexical_lr": 0.16,
+          "modes": [
+            "sparse",
+            "hybrid"
+          ],
+          "neural_lr": 0.002,
+          "seeds": [
+            20261226
+          ],
+          "sequence_limit": 320,
+          "tokens": 24000
+        },
+        "features": 80000,
+        "mode": "hybrid",
+        "seed": 20261226,
+        "vocab": 24003
+      },
+      "trainable_parameters": 3162833
+    }
+  ],
+  "test_opened": false
+}

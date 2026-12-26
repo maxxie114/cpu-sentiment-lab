@@ -1,0 +1,10 @@
+{
+  "seed": 18439,
+  "epochs": 3,
+  "batch": 96,
+  "lr": 0.00009,
+  "kl_weight": 0.30,
+  "arms": ["dropout-control", "paired-detokenization"],
+  "same_base_as": "research-sst-ordinal-v1",
+  "evaluation": "only the fixed final epoch on original SST dev; no SST test data or selection"
+}

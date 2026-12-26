@@ -1,0 +1,12 @@
+{
+  "upstream_id": "tabularisai/multilingual-sentiment-analysis",
+  "upstream_revision": "8cb26faf1e45e13321dfaab04c4a5de4e26b2c42",
+  "model_sha256": "3ab3cecb8605da0a240e5b4e18d969704d44e27c6ea48533ef6693d31dbb926a",
+  "batch": 24,
+  "max_len": 96,
+  "ensemble_fractions": [0.15, 0.3, 0.5],
+  "minimum_alt_dev_accuracy": 0.82,
+  "minimum_alt_only_correct": 20,
+  "minimum_ensemble_gain_examples": 3,
+  "protocol": "Pure CPU teacher viability diagnostic on reused SST dev and the existing train-root internal subset. Alternate classifier is not our student; mixture is never a deployable-student result. No original SST test access. Train a new student only if the pilot demonstrates the predeclared complementary signal; report teacher upstream synthetic labels and unknown base-pretraining overlap."
+}

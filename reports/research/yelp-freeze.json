@@ -1,0 +1,161 @@
+{
+  "baseline_bundle": "runs/imdb-transfer-s17/root",
+  "baseline_dev": {
+    "accuracy": 0.8165137614678899,
+    "confusion_matrix": [
+      [
+        338,
+        90
+      ],
+      [
+        70,
+        374
+      ]
+    ],
+    "correct": 712,
+    "loss": 0.6780899227212328,
+    "macro_f1": 0.816200493223447,
+    "n": 872,
+    "wilson_95": [
+      0.7894538171156147,
+      0.8407972339630347
+    ]
+  },
+  "baseline_sha256": {
+    "model.json": "133961b58eb388fd16ad38c6cb9b4ce3ef470247ebf381e8465ffe7b3e60859c",
+    "model.safetensors": "7de6e5b1b6a578da1de3bd52cd00ab948557301c875bdac82ba6b75d2089a32b",
+    "vocab.txt": "07eced375cec144d27c900241f3e339478dec958f92fddbc551f295c992038a3"
+  },
+  "config_sha256": "85b48952e8e2b63d8d50416f86e6ad478ee96dc34fd1aadb5f5a05e30f6a7dac",
+  "frozen_at_utc": "2026-12-26T23:19:52.346220+00:00",
+  "original_sst_test_accessed": false,
+  "protocol": {
+    "archive": "https://archive.ics.uci.edu/static/public/331/sentiment+labelled+sentences.zip",
+    "archive_member": "sentiment labelled sentences/yelp_labelled.txt",
+    "bootstrap_replicates": 5000,
+    "bootstrap_seed": 20261226,
+    "class_counts": [
+      500,
+      500
+    ],
+    "dataset": "UCI Sentiment Labelled Sentences (Yelp subset only), DOI 10.24432/C57604",
+    "n": 1000,
+    "scope": "Yelp review-sentence polarity external domain diagnostic only; neither original SST nor IMDb document benchmark",
+    "selection": "prior frozen v0.5.0 Transformer baseline vs experimental Transformer selected by highest original SST dev accuracy, then lower CE, then arm name, before downloading Yelp. Candidate is evaluated even if SST dev is weaker than the incumbent; no Yelp-based selection or retuning."
+  },
+  "reports": {
+    "sst-ordinal": "da2759499b097bf6dc6fbb7d88142a3c64b368f8c78623fe2f5da80684483307",
+    "sst-surface": "60c5e24ec0c4e17327d3b2a5062770f605371cd6c47a3939f54cb1b22f794781"
+  },
+  "selected": {
+    "arm": "dropout-control",
+    "bundle_sha256": {
+      "model.json": "f7d5db656a107a809d14eb94fe5ef0aa656db5e51742e516de4e10deac2b1b3e",
+      "model.safetensors": "5c48875f958a0e64947589ac9e81b13ef296c34fff374abbf3e24a82098f38be",
+      "vocab.txt": "07eced375cec144d27c900241f3e339478dec958f92fddbc551f295c992038a3"
+    },
+    "charged_checkpoint_seconds": 156.5552578429997,
+    "dev": {
+      "accuracy": 0.8176605504587156,
+      "confusion_matrix": [
+        [
+          334,
+          94
+        ],
+        [
+          65,
+          379
+        ]
+      ],
+      "correct": 713,
+      "loss": 0.9077456959890663,
+      "macro_f1": 0.8171736604958866,
+      "n": 872,
+      "wilson_95": [
+        0.7906575051441798,
+        0.8418770642354791
+      ]
+    },
+    "family": "sst-surface",
+    "history": [
+      {
+        "epoch": 1,
+        "internal": {
+          "accuracy": 0.9282407407407407,
+          "confusion_matrix": [
+            [
+              401,
+              31
+            ],
+            [
+              31,
+              401
+            ]
+          ],
+          "correct": 802,
+          "loss": 0.3067484972653566,
+          "macro_f1": 0.9282407407407407,
+          "n": 864,
+          "wilson_95": [
+            0.9090697764249575,
+            0.9436205306336415
+          ]
+        },
+        "seconds": 52.634382295998876
+      },
+      {
+        "epoch": 2,
+        "internal": {
+          "accuracy": 0.9282407407407407,
+          "confusion_matrix": [
+            [
+              400,
+              32
+            ],
+            [
+              30,
+              402
+            ]
+          ],
+          "correct": 802,
+          "loss": 0.33528245047286703,
+          "macro_f1": 0.9282403562261886,
+          "n": 864,
+          "wilson_95": [
+            0.9090697764249575,
+            0.9436205306336415
+          ]
+        },
+        "seconds": 52.44385776499985
+      },
+      {
+        "epoch": 3,
+        "internal": {
+          "accuracy": 0.9189814814814815,
+          "confusion_matrix": [
+            [
+              391,
+              41
+            ],
+            [
+              29,
+              403
+            ]
+          ],
+          "correct": 794,
+          "loss": 0.3716432374936563,
+          "macro_f1": 0.9189658498938839,
+          "n": 864,
+          "wilson_95": [
+            0.8988783479426293,
+            0.9353754119363243
+          ]
+        },
+        "seconds": 49.56312907699976
+      }
+    ]
+  },
+  "selected_bundle": "sst-surface/dropout-control/bundle",
+  "source_ordinal_config_sha256": "c8b24c9c5a7870f7c5a5242da7725bd1c78e1b029af9755c2ffdc66c461d3a69",
+  "source_sha256": "b86db65615a7fad0e16b8f81da83d134c53f5ca6a65bf315c80fafc898b1c5f0"
+}

@@ -1,0 +1,5 @@
+scoring pinned SST binary teacher on train-internal and dev
+You're using a DistilBertTokenizerFast tokenizer. Please note that with a fast tokenizer, using the `__call__` method is faster than using a method to encode the text followed by a call to the `pad` method to get a padded encoding.
+scoring local five-class teacher
+You're using a DistilBertTokenizerFast tokenizer. Please note that with a fast tokenizer, using the `__call__` method is faster than using a method to encode the text followed by a call to the `pad` method to get a padded encoding.
+teacher pilot False 0.9094036697247706 0.7694954128440367 0.9094036697247706 41
