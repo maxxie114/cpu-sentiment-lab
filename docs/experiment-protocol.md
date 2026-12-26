@@ -21,4 +21,4 @@ Report accuracy, macro F1, confusion matrix, an accuracy confidence interval, pa
 Hyperagent implements and trains; Codex reviews and publishes. Initial actual training budget: approximately 30 minutes wall time, adjustable after measured throughput. Checkpoint long runs and preserve logs. A successful deliverable includes real trained weights, runnable source, CLI demo, meaningful offline tests, model/data cards, and exact reproduction commands. Any incomplete experiment or unavailable dependency must be disclosed.
 
 ## Provenance and scope
-Personal repository: `maxxie114/cpu-sentiment-lab`. No company repositories or production systems are part of this work. No private chat logs, credentials, or production data may be published. Author-written code will use MIT; upstream datasets and pretrained model licenses remain separate.
+Personal repository: `maxxie114/sentiment-transformer-experiment`. No company repositories or production systems are part of this work. No private chat logs, credentials, or production data may be published. Author-written code will use MIT; upstream datasets and pretrained model licenses remain separate.
