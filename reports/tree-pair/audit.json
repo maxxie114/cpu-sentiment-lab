@@ -1,0 +1,16 @@
+{
+  "counters": {
+    "duplicate_pair_skipped": 4,
+    "held_roots_skipped": 866,
+    "matched_root": 8544
+  },
+  "distinct_root_ids": 1718,
+  "local_pair_sha256": "cc6e53698df5037bd1086472529cde55ac38bb8084b14d3bfb81a21fd06d9845",
+  "original_test_opened": false,
+  "pairs": 2216,
+  "polarity_directions": {
+    "-1\u21921": 1318,
+    "1\u2192-1": 898
+  },
+  "trees": 8544
+}

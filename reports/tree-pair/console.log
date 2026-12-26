@@ -1,0 +1,9 @@
+matched tree pairs {'trees': 8544, 'counters': {'matched_root': 8544, 'held_roots_skipped': 866, 'duplicate_pair_skipped': 4}, 'pairs': 2216, 'distinct_root_ids': 1718, 'polarity_directions': {'-1→1': 1318, '1→-1': 898}, 'local_pair_sha256': 'cc6e53698df5037bd1086472529cde55ac38bb8084b14d3bfb81a21fd06d9845', 'original_test_opened': False}
+shuffled-same-label-child 1 52.05820322999898
+shuffled-same-label-child 2 50.822353679001026
+shuffled-same-label-child 3 49.20088149900039
+shuffled-same-label-child SST dev 0.8119266055045872 negation 0.7
+true-parent-child 1 48.82965153300029
+true-parent-child 2 47.27804916099922
+true-parent-child 3 50.2128029079995
+true-parent-child SST dev 0.8153669724770642 negation 0.7222222222222222

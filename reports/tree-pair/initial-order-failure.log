@@ -1,0 +1,12 @@
+Traceback (most recent call last):
+  File "/usr/lib64/python3.9/runpy.py", line 197, in _run_module_as_main
+    return _run_code(code, main_globals, None,
+  File "/usr/lib64/python3.9/runpy.py", line 87, in _run_code
+    exec(code, run_globals)
+  File "/agent/workspace/research-next-delivery/src/cpu_sentiment/research_tree_audit.py", line 96, in <module>
+    if __name__=='__main__':main()
+  File "/agent/workspace/research-next-delivery/src/cpu_sentiment/research_tree_audit.py", line 93, in main
+    _,audit=prepare(a.data,a.tree_a,a.tree_b,get_json(a.config),get_json(a.prior_config)); put_json(a.out,audit); print(audit)
+  File "/agent/workspace/research-next-delivery/src/cpu_sentiment/research_tree_audit.py", line 83, in prepare
+    if count['matched_root']<config['min_matched_roots']:raise ValueError(f'Train root alignment below integrity threshold: {dict(count)}')
+ValueError: Train root alignment below integrity threshold: {'mismatched_root': 8540, 'matched_root': 4, 'held_roots_skipped': 2}

@@ -1,0 +1,14 @@
+{
+  "seed": 70151,
+  "epochs": 3,
+  "batch_pairs": 48,
+  "roots_per_step": 48,
+  "learning_rate": 0.000095,
+  "ranking_weight": 0.35,
+  "margin": 0.5,
+  "pair_ce_weight": 0.55,
+  "checkpoint_every": 24,
+  "base_freeze_sha256": "a07112b0f444fdcc755087dd57245c823b509d6cd175a345a24f045679410ee7",
+  "arms": ["shuffled-same-label-child", "true-parent-child"],
+  "protocol": "Identical true labeled phrases, root replay rows, starting random-origin v0.5 Transformer, optimizer and weights. Permute child matches within teacher-free gold label groups for the ranking term only; the treatment uses true same-sentence tree relations. Original SST dev only, no tree at inference, all prior tests sealed."
+}
