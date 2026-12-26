@@ -15,3 +15,6 @@ artifacts/
 .env.*
 build/
 dist/
+
+rft-data/
+rft-suite/

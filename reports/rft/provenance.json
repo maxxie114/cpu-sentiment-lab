@@ -1,0 +1,20 @@
+{
+  "original": {
+    "model.safetensors": "ca90b1ddf67a662e12a3e840663f25337219074d1d71ec00fb6d1b76e5aa914a",
+    "model.json": "544802ae86f61e489381cd84459e85294cf7330d109d1d64e2cfdddb36262299",
+    "vocab.json": "ef58434c192e3876bb7e9bcff61dda2781a9564b587457e4c18d004c112de94f"
+  },
+  "sst": {
+    "stsa.binary.dev": "02fedc82855dbdcabe82c65ed1af6c6570788eaac51073cdb35ee8c7784426d1",
+    "stsa.binary.train": "71c04bcc41291fa47454dd670df701b14ee9249156babeaac404cfe2c8d74338",
+    "stsa.fine.dev": "b2f76c62b960f9fda5c6d751edb125abab4f878eb94a8754239b7f4af647f4c3",
+    "stsa.fine.train": "9b52b5f686ed438d4d0274c385369251b3d579b578fddd340ba8a9bae2ca4bee"
+  },
+  "runtime": {
+    "torch": "2.5.1+cpu",
+    "python": "3.9.25",
+    "numpy": "2.0.2",
+    "device": "cpu",
+    "threads": 2
+  }
+}
