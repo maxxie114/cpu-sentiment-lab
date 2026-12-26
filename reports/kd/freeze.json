@@ -1,0 +1,541 @@
+{
+  "assets": {
+    "README.md": "75f17282923fea5b541df92640e2d8646c4ff5e8e3e16ed0a7e4e50ee7588851",
+    "config.json": "582122c8f414793d131e10022ce9ba04e3811a9da6389137ee2f18665b4f4d15",
+    "model.safetensors": "7c3919835e442510166d267fe7cbe847e0c51cd26d9ba07b89a57b952b49b8aa",
+    "tokenizer_config.json": "5ab9097b4149371c5fd52b2d6e26cb6f9c07c0d19fcfdda895b1adad6b57c3e0",
+    "vocab.txt": "07eced375cec144d27c900241f3e339478dec958f92fddbc551f295c992038a3"
+  },
+  "ce": {
+    "bundle_sha256": {
+      "model.json": "7dcef4ab33acb8894d7d6fe7fe4dcc6007d1ee984d1835001ba4000f19d5e3ab",
+      "model.safetensors": "2b78eee1bfde2d9f7bb1bf9e8a4af12f4aacc3093572e183e8675237802b811a",
+      "vocab.json": "00f455504cb9034a7efb346d1279ad6c4d9d4d23eb3afef7c14e758822524e80"
+    },
+    "dev_mean": 0.816131498470948,
+    "dev_sd": 0.00541951333285852,
+    "seeds": [
+      {
+        "alpha": 0,
+        "bundle": "runs/ce-s17/consolidate",
+        "dev": {
+          "accuracy": 0.8142201834862385,
+          "confusion_matrix": [
+            [
+              335,
+              93
+            ],
+            [
+              69,
+              375
+            ]
+          ],
+          "correct": 710,
+          "error_slices": {
+            "length:13-24": {
+              "errors": 74,
+              "n": 394
+            },
+            "length:25+": {
+              "errors": 70,
+              "n": 293
+            },
+            "length:<=12": {
+              "errors": 18,
+              "n": 185
+            },
+            "oov:no": {
+              "errors": 57,
+              "n": 349
+            },
+            "oov:yes": {
+              "errors": 105,
+              "n": 523
+            }
+          },
+          "loss": 0.5447205666008346,
+          "macro_f1": 0.8138284412955465,
+          "n": 872,
+          "wilson_95": [
+            0.7870475550009611,
+            0.8386364594756689
+          ]
+        },
+        "epoch": 3,
+        "name": "ce-s17",
+        "objective": 0.13725426628584111,
+        "parameters": 1307138,
+        "phase": "consolidate",
+        "rows": 6911,
+        "seed": 17,
+        "status": "complete",
+        "temperature": 1,
+        "train_accuracy": 0.983070467370858,
+        "training_seconds": 104.23650513500002,
+        "updates": 3783,
+        "wall_seconds": 106.69556079999995
+      },
+      {
+        "alpha": 0,
+        "bundle": "runs/ce-s29/expanded",
+        "dev": {
+          "accuracy": 0.8119266055045872,
+          "confusion_matrix": [
+            [
+              337,
+              91
+            ],
+            [
+              73,
+              371
+            ]
+          ],
+          "correct": 708,
+          "error_slices": {
+            "length:13-24": {
+              "errors": 74,
+              "n": 394
+            },
+            "length:25+": {
+              "errors": 69,
+              "n": 293
+            },
+            "length:<=12": {
+              "errors": 21,
+              "n": 185
+            },
+            "oov:no": {
+              "errors": 57,
+              "n": 349
+            },
+            "oov:yes": {
+              "errors": 107,
+              "n": 523
+            }
+          },
+          "loss": 0.4538906101786762,
+          "macro_f1": 0.8116402450910662,
+          "n": 872,
+          "wilson_95": [
+            0.7846427605831074,
+            0.8364742172915036
+          ]
+        },
+        "epoch": 2,
+        "name": "ce-s29",
+        "objective": 0.25873999040976525,
+        "parameters": 1307138,
+        "phase": "expanded",
+        "rows": 67079,
+        "seed": 29,
+        "status": "complete",
+        "temperature": 1,
+        "train_accuracy": 0.9231354075045841,
+        "training_seconds": 99.70488615000022,
+        "updates": 3783,
+        "wall_seconds": 101.47796492099997
+      },
+      {
+        "alpha": 0,
+        "bundle": "runs/ce-s43/expanded",
+        "dev": {
+          "accuracy": 0.8222477064220184,
+          "confusion_matrix": [
+            [
+              340,
+              88
+            ],
+            [
+              67,
+              377
+            ]
+          ],
+          "correct": 717,
+          "error_slices": {
+            "length:13-24": {
+              "errors": 68,
+              "n": 394
+            },
+            "length:25+": {
+              "errors": 63,
+              "n": 293
+            },
+            "length:<=12": {
+              "errors": 24,
+              "n": 185
+            },
+            "oov:no": {
+              "errors": 56,
+              "n": 349
+            },
+            "oov:yes": {
+              "errors": 99,
+              "n": 523
+            }
+          },
+          "loss": 0.4383885961606962,
+          "macro_f1": 0.8219271028899298,
+          "n": 872,
+          "wilson_95": [
+            0.7954760340667285,
+            0.846192608516969
+          ]
+        },
+        "epoch": 1,
+        "name": "ce-s43",
+        "objective": 0.44220646350150133,
+        "parameters": 1307138,
+        "phase": "expanded",
+        "rows": 67079,
+        "seed": 43,
+        "status": "complete",
+        "temperature": 1,
+        "train_accuracy": 0.803679243876623,
+        "training_seconds": 103.82973168300055,
+        "updates": 3783,
+        "wall_seconds": 105.69661602400015
+      }
+    ],
+    "selected": {
+      "alpha": 0,
+      "bundle": "runs/ce-s17/consolidate",
+      "dev": {
+        "accuracy": 0.8142201834862385,
+        "confusion_matrix": [
+          [
+            335,
+            93
+          ],
+          [
+            69,
+            375
+          ]
+        ],
+        "correct": 710,
+        "error_slices": {
+          "length:13-24": {
+            "errors": 74,
+            "n": 394
+          },
+          "length:25+": {
+            "errors": 70,
+            "n": 293
+          },
+          "length:<=12": {
+            "errors": 18,
+            "n": 185
+          },
+          "oov:no": {
+            "errors": 57,
+            "n": 349
+          },
+          "oov:yes": {
+            "errors": 105,
+            "n": 523
+          }
+        },
+        "loss": 0.5447205666008346,
+        "macro_f1": 0.8138284412955465,
+        "n": 872,
+        "wilson_95": [
+          0.7870475550009611,
+          0.8386364594756689
+        ]
+      },
+      "epoch": 3,
+      "name": "ce-s17",
+      "objective": 0.13725426628584111,
+      "parameters": 1307138,
+      "phase": "consolidate",
+      "rows": 6911,
+      "seed": 17,
+      "status": "complete",
+      "temperature": 1,
+      "train_accuracy": 0.983070467370858,
+      "training_seconds": 104.23650513500002,
+      "updates": 3783,
+      "wall_seconds": 106.69556079999995
+    }
+  },
+  "frozen_at_utc": "2026-12-26T20:48:35.468093+00:00",
+  "hashed_reports": {
+    "attempts.json": "b8fd1789ca085f6d0b826672300e87e8bdbdafdf10782416951079d1e9b1cb49",
+    "cache-compute.json": "4c33e34bd4a4fcaab42248bda1917ed4bc180b47de99dbfe3a73ef74dff40775",
+    "cache-summary.json": "21130ea2ef232ce2e7477f11cabc35d2abdb74fa26fe159119266672e3c4e555",
+    "data-audit.json": "6f7498876e5d5c9ceb926ea09dc7d7a8f80cb3ea2e2f2ea85248890e3548a78c",
+    "fit-data.json": "ccf08b62c3ec4d765e6aa625fa82449e3d1ca3bdfb7e042000a2c6e11475ddf0",
+    "pilot-selection.json": "aa5424b64baa55b9d627c64e19484ff287714a18ced1f9b544f69eaf366180b8",
+    "protocol-lock.json": "29920fa686b9b990174e817e72f240ccb90f1b0521d8e01a25f272d3d422842c",
+    "teacher-dev.json": "d36d302fbd01c8939a0b82799382e332a6bd2d79d9b384d54db5b28258369077"
+  },
+  "inputs": {
+    "base_config_sha256": "a570207e2c2e8c58fba561849cc0b72322f5df91f6d292f5837f5cdba8cbf00a",
+    "config_sha256": "f8ca10079d28da2a07355b55571a489c9f418a8d3aecb6261003e81c80d0a1a7",
+    "source_sha256": {
+      "data.py": "76570abe9976e62c00b409dea9f090a53332e06bff85dc5353b9f8357e160d49",
+      "kd.py": "e341f553bec6d677e941a00b5686c6b54932bb7e37bbc68df61d22506885f20c",
+      "kd_cache.py": "4c11b898a9a753de6093a6accdac5e56693242fa9626fc18b70581d0d70ea9fd",
+      "model.py": "e72c7431359d1a2dec62777a09c8b7ab8beb1f83d641a4e301bacec04df65a54",
+      "scratch_data.py": "61c93cb947cea7406f62abeae81939a148bd87d5af90a8b0d62912bf7bb6e858",
+      "scratch_plus.py": "c1b50ab6f7df615c7c8a8749069da7de85bcba41c5a3134f5d1ced4ff062d89f",
+      "util.py": "a836da61a3f94876efe6c8e2cd0f24db5c188cf563bff0e90632f40740443e06"
+    }
+  },
+  "kd": {
+    "bundle_sha256": {
+      "model.json": "86a78d7782e9a982a3013a48cff653ed7f15b68c75e12db829669c5d4edb6f01",
+      "model.safetensors": "5ced5c6df758fb297dc2175a06ed6f6d515dc72605b66aff2cda44a1a58fe1a8",
+      "vocab.json": "00f455504cb9034a7efb346d1279ad6c4d9d4d23eb3afef7c14e758822524e80"
+    },
+    "dev_mean": 0.8214831804281346,
+    "dev_sd": 0.00805478115661528,
+    "seeds": [
+      {
+        "alpha": 0.75,
+        "bundle": "runs/kd-a0.75-t4-s17/expanded",
+        "dev": {
+          "accuracy": 0.8291284403669725,
+          "confusion_matrix": [
+            [
+              346,
+              82
+            ],
+            [
+              67,
+              377
+            ]
+          ],
+          "correct": 723,
+          "error_slices": {
+            "length:13-24": {
+              "errors": 72,
+              "n": 394
+            },
+            "length:25+": {
+              "errors": 61,
+              "n": 293
+            },
+            "length:<=12": {
+              "errors": 16,
+              "n": 185
+            },
+            "oov:no": {
+              "errors": 50,
+              "n": 349
+            },
+            "oov:yes": {
+              "errors": 99,
+              "n": 523
+            }
+          },
+          "loss": 0.9595126558881287,
+          "macro_f1": 0.8289122136148102,
+          "n": 872,
+          "wilson_95": [
+            0.802715474060638,
+            0.852654278329117
+          ]
+        },
+        "epoch": 4,
+        "name": "kd-a0.75-t4-s17",
+        "objective": 0.3129317294672678,
+        "parameters": 1307138,
+        "phase": "expanded",
+        "rows": 67079,
+        "seed": 17,
+        "status": "complete",
+        "temperature": 4,
+        "train_accuracy": 0.9639380432027908,
+        "training_seconds": 102.71080793100055,
+        "updates": 3783,
+        "wall_seconds": 104.53004622999993
+      },
+      {
+        "alpha": 0.75,
+        "bundle": "runs/kd-a0.75-t4-s29/expanded",
+        "dev": {
+          "accuracy": 0.8222477064220184,
+          "confusion_matrix": [
+            [
+              345,
+              83
+            ],
+            [
+              72,
+              372
+            ]
+          ],
+          "correct": 717,
+          "error_slices": {
+            "length:13-24": {
+              "errors": 73,
+              "n": 394
+            },
+            "length:25+": {
+              "errors": 65,
+              "n": 293
+            },
+            "length:<=12": {
+              "errors": 17,
+              "n": 185
+            },
+            "oov:no": {
+              "errors": 52,
+              "n": 349
+            },
+            "oov:yes": {
+              "errors": 103,
+              "n": 523
+            }
+          },
+          "loss": 1.0236748227285684,
+          "macro_f1": 0.8220771271169149,
+          "n": 872,
+          "wilson_95": [
+            0.7954760340667285,
+            0.846192608516969
+          ]
+        },
+        "epoch": 5,
+        "name": "kd-a0.75-t4-s29",
+        "objective": 0.24600245206595145,
+        "parameters": 1307138,
+        "phase": "expanded",
+        "rows": 67079,
+        "seed": 29,
+        "status": "complete",
+        "temperature": 4,
+        "train_accuracy": 0.970303671789979,
+        "training_seconds": 101.92376293100006,
+        "updates": 3783,
+        "wall_seconds": 103.78856129500014
+      },
+      {
+        "alpha": 0.75,
+        "bundle": "runs/kd-a0.75-t4-s43/consolidate",
+        "dev": {
+          "accuracy": 0.8130733944954128,
+          "confusion_matrix": [
+            [
+              333,
+              95
+            ],
+            [
+              68,
+              376
+            ]
+          ],
+          "correct": 709,
+          "error_slices": {
+            "length:13-24": {
+              "errors": 74,
+              "n": 394
+            },
+            "length:25+": {
+              "errors": 68,
+              "n": 293
+            },
+            "length:<=12": {
+              "errors": 21,
+              "n": 185
+            },
+            "oov:no": {
+              "errors": 63,
+              "n": 349
+            },
+            "oov:yes": {
+              "errors": 100,
+              "n": 523
+            }
+          },
+          "loss": 0.5974996538337217,
+          "macro_f1": 0.8126177434132901,
+          "n": 872,
+          "wilson_95": [
+            0.7858449756266067,
+            0.8375555205490138
+          ]
+        },
+        "epoch": 4,
+        "name": "kd-a0.75-t4-s43",
+        "objective": 0.12829653210663067,
+        "parameters": 1307138,
+        "phase": "consolidate",
+        "rows": 6911,
+        "seed": 43,
+        "status": "complete",
+        "temperature": 4,
+        "train_accuracy": 0.9874113731732022,
+        "training_seconds": 101.30114726400006,
+        "updates": 3783,
+        "wall_seconds": 103.1511500260001
+      }
+    ],
+    "selected": {
+      "alpha": 0.75,
+      "bundle": "runs/kd-a0.75-t4-s29/expanded",
+      "dev": {
+        "accuracy": 0.8222477064220184,
+        "confusion_matrix": [
+          [
+            345,
+            83
+          ],
+          [
+            72,
+            372
+          ]
+        ],
+        "correct": 717,
+        "error_slices": {
+          "length:13-24": {
+            "errors": 73,
+            "n": 394
+          },
+          "length:25+": {
+            "errors": 65,
+            "n": 293
+          },
+          "length:<=12": {
+            "errors": 17,
+            "n": 185
+          },
+          "oov:no": {
+            "errors": 52,
+            "n": 349
+          },
+          "oov:yes": {
+            "errors": 103,
+            "n": 523
+          }
+        },
+        "loss": 1.0236748227285684,
+        "macro_f1": 0.8220771271169149,
+        "n": 872,
+        "wilson_95": [
+          0.7954760340667285,
+          0.846192608516969
+        ]
+      },
+      "epoch": 5,
+      "name": "kd-a0.75-t4-s29",
+      "objective": 0.24600245206595145,
+      "parameters": 1307138,
+      "phase": "expanded",
+      "rows": 67079,
+      "seed": 29,
+      "status": "complete",
+      "temperature": 4,
+      "train_accuracy": 0.970303671789979,
+      "training_seconds": 101.92376293100006,
+      "updates": 3783,
+      "wall_seconds": 103.78856129500014
+    }
+  },
+  "peak_student_rss_mib": 673.62,
+  "python": "3.9.25",
+  "revision": "714eb0fa89d2f80546fda750413ed43d93601a13",
+  "student_elapsed_seconds": 1040.2301704410002,
+  "student_update_seconds": 1017.198152358001,
+  "torch": "2.5.1+cpu"
+}

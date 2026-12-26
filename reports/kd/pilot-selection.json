@@ -1,0 +1,4 @@
+{
+  "name": "kd-a0.75-t4-s17",
+  "rule": "dev accuracy, macro F1, config order"
+}

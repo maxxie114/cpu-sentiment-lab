@@ -1,0 +1,105 @@
+{
+  "elapsed_seconds": 19.634275061000153,
+  "freeze_sha256": "d7d25d5e3fac90174452557f30299cf7c532fb068a91fd77574c89674c5872f3",
+  "historical_train_test_duplicate_groups": 2,
+  "known_benchmark": true,
+  "metrics": {
+    "ce": {
+      "accuracy": 0.8028555738605162,
+      "confusion_matrix": [
+        [
+          721,
+          191
+        ],
+        [
+          168,
+          741
+        ]
+      ],
+      "correct": 1462,
+      "macro_f1": 0.80283179029334,
+      "n": 1821,
+      "wilson_95": [
+        0.7839533907094497,
+        0.8204826794315779
+      ]
+    },
+    "kd": {
+      "accuracy": 0.7995606809445359,
+      "confusion_matrix": [
+        [
+          704,
+          208
+        ],
+        [
+          157,
+          752
+        ]
+      ],
+      "correct": 1456,
+      "macro_f1": 0.7994213179863097,
+      "n": 1821,
+      "wilson_95": [
+        0.7805516444247063,
+        0.8173085119885857
+      ]
+    },
+    "teacher": {
+      "accuracy": 0.9225700164744646,
+      "confusion_matrix": [
+        [
+          823,
+          89
+        ],
+        [
+          52,
+          857
+        ]
+      ],
+      "correct": 1680,
+      "macro_f1": 0.9225430143127137,
+      "n": 1821,
+      "wilson_95": [
+        0.9093854424114881,
+        0.9339754931705982
+      ]
+    }
+  },
+  "paired": {
+    "kd_minus_ce": {
+      "a_only_correct": 99,
+      "accuracy_delta": -0.0032948929159802307,
+      "b_only_correct": 105,
+      "paired_row_bootstrap_95": [
+        -0.018671059857221308,
+        0.012081274025260845
+      ],
+      "replicates": 20000,
+      "seed": 20261226
+    },
+    "teacher_minus_ce": {
+      "a_only_correct": 288,
+      "accuracy_delta": 0.11971444261394838,
+      "b_only_correct": 70,
+      "paired_row_bootstrap_95": [
+        0.10049423393739704,
+        0.13893465129049973
+      ],
+      "replicates": 20000,
+      "seed": 20261226
+    },
+    "teacher_minus_kd": {
+      "a_only_correct": 292,
+      "accuracy_delta": 0.12300933552992861,
+      "b_only_correct": 68,
+      "paired_row_bootstrap_95": [
+        0.10378912685337727,
+        0.14222954420647996
+      ],
+      "replicates": 20000,
+      "seed": 20261226
+    }
+  },
+  "peak_rss_mib": 870.01,
+  "teacher_seconds": 16.43880493300003
+}

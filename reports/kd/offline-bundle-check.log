@@ -1,0 +1,6 @@
+cpu-sentiment-pretrained-a-s17.zip: OK
+{"label": "positive", "uncalibrated_score": 0.9665101170539856}
+cpu-sentiment-scratch-a-s17.zip: OK
+{"label": "positive", "uncalibrated_score": 0.9962284564971924}
+cpu-sentiment-scratch-plus-model.zip: OK
+{"label": "positive", "uncalibrated_score": 0.9869987368583679}

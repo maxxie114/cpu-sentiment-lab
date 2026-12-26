@@ -9,3 +9,7 @@
 **Failure modes:** mixed praise and criticism, sarcasm, negation/contrast, uncommon words, long documents whose important clause is truncated, and domain or language shift. A factual sentence still receives a polarity. See synthetic probes and ID-only held-out errors in the results. Examples illustrate behavior, not generalization guarantees.
 
 **Distribution:** authored code is MIT. The upstream Google BERT checkpoint and vocabulary are Apache-2.0; the fine-tuned bundle preserves upstream attribution and license. The SST data is not distributed, and no blanket license is asserted for any rights SST-derived weights may require. Do not treat the scratch bundle or weight modifications as covered by the source code's MIT grant. Dependencies retain their own terms. The chat bundle is loaded from local safetensors/JSON; do not load foreign optimizer snapshots.
+
+## KD study extension
+
+See the separate [randomly initialized KD student and matched CE model card](kd/MODEL_CARD.md). No teacher weights or vocabulary are copied into the student; the KD arm learns pretrained SST-2 knowledge through teacher logits during expanded training, so it is not a no-pretraining baseline.
