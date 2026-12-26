@@ -1,0 +1,18 @@
+{
+  "base_commit": "902282f9f1fa9fbfcf6eca25c97c7629fb1bd4c1",
+  "seed": 51591,
+  "width": 192,
+  "layers": 3,
+  "pretext_rows": 36000,
+  "pretext_dev_rows": 1024,
+  "pretext_epochs": 2,
+  "pretext_batch": 128,
+  "replacement_rate": 0.18,
+  "replacement_candidates": 16,
+  "pretext_lr": 0.00055,
+  "expanded_epochs": 4,
+  "root_epochs": 3,
+  "checkpoint_every": 48,
+  "arms": ["no-pretext", "unlabeled-pretext"],
+  "evaluation": "selection by the existing train-internal set, original SST dev only. No SST/IMDb/Yelp test access. Same randomly initialized student architecture, seed, teacher cache, training batches, downstream updates and hyperparameters; unlabeled pretext arm receives extra data and compute, not a compute-matched comparison."
+}

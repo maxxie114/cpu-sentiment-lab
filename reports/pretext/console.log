@@ -1,0 +1,60 @@
+RTD rows 36000 pretext internal 1024
+pretext 1 144 / 282
+pretext internal {'epoch': 1, 'replacement_recall': 0.8914455874390904, 'untouched_recall': 0.35025310630464795, 'balanced_accuracy': 0.6208493468718692, 'modified': 3694, 'unchanged': 21730}
+pretext 2 8 / 282
+pretext 2 156 / 282
+pretext internal {'epoch': 2, 'replacement_recall': 0.7506767731456416, 'untouched_recall': 0.5656235618959963, 'balanced_accuracy': 0.658150167520819, 'modified': 3694, 'unchanged': 21730}
+SST fit rows 66215 root 6047 dev 872
+no-pretext expanded 1 333 / 690
+no-pretext expanded 1 673 / 690
+no-pretext expanded 1 0.8969907407407407
+no-pretext expanded 2 316 / 690
+no-pretext expanded 2 686 / 690
+no-pretext expanded 2 0.9004629629629629
+no-pretext expanded 3 331 / 690
+no-pretext expanded 3 673 / 690
+no-pretext expanded 3 0.9039351851851852
+no-pretext expanded 4 295 / 690
+no-pretext expanded 4 653 / 690
+no-pretext expanded 4 0.9120370370370371
+no-pretext root 1 0.9178240740740741
+no-pretext root 2 0.9074074074074074
+no-pretext root 3 43 / 63
+no-pretext root 3 0.9155092592592593
+Traceback (most recent call last):
+  File "/usr/lib64/python3.9/runpy.py", line 197, in _run_module_as_main
+    return _run_code(code, main_globals, None,
+  File "/usr/lib64/python3.9/runpy.py", line 87, in _run_code
+    exec(code, run_globals)
+  File "/agent/workspace/research-next/src/cpu_sentiment/research_pretext.py", line 161, in <module>
+    if __name__=='__main__':main()
+  File "/agent/workspace/research-next/src/cpu_sentiment/research_pretext.py", line 158, in main
+    p.add_argument('--config',type=Path,default=Path('configs/research-sst-pretext-v1.json'));p.add_argument('--prior-config',type=Path,default=Path('configs/repr-prespecified.json'));p.add_argument('--prior-aux',type=Path,default=Path('configs/repr-auxiliary.json'));run(p.parse_args())
+  File "/agent/workspace/research-next/src/cpu_sentiment/research_pretext.py", line 151, in run
+    runs=[downstream(a,k,cfg,pri,arch,a.teacher,prep,labels(ex),[mid[r.id] for r in ex],labels(root),[mid[r.id] for r in root],ts,i_data,d_data) for k in cfg['arms']]
+  File "/agent/workspace/research-next/src/cpu_sentiment/research_pretext.py", line 151, in <listcomp>
+    runs=[downstream(a,k,cfg,pri,arch,a.teacher,prep,labels(ex),[mid[r.id] for r in ex],labels(root),[mid[r.id] for r in root],ts,i_data,d_data) for k in cfg['arms']]
+  File "/agent/workspace/research-next/src/cpu_sentiment/research_pretext.py", line 118, in downstream
+    selected,_,_=load_bundle(d/best['folder']);dv=evaluate(selected,dev,pri['batch'])
+NameError: name 'load_bundle' is not defined
+RTD rows 36000 pretext internal 1024
+SST fit rows 66215 root 6047 dev 872
+no-pretext resume 2 1 0
+no-pretext SST DEV 0.7935779816513762
+unlabeled-pretext expanded 1 351 / 690
+unlabeled-pretext expanded 1 0.8784722222222222
+unlabeled-pretext expanded 2 4 / 690
+unlabeled-pretext expanded 2 322 / 690
+unlabeled-pretext expanded 2 676 / 690
+unlabeled-pretext expanded 2 0.8935185185185185
+unlabeled-pretext expanded 3 306 / 690
+unlabeled-pretext expanded 3 643 / 690
+unlabeled-pretext expanded 3 0.9131944444444444
+unlabeled-pretext expanded 4 258 / 690
+unlabeled-pretext expanded 4 584 / 690
+unlabeled-pretext expanded 4 0.9085648148148148
+unlabeled-pretext root 1 0.9085648148148148
+unlabeled-pretext root 2 0.9097222222222222
+unlabeled-pretext root 3 5 / 63
+unlabeled-pretext root 3 0.9120370370370371
+unlabeled-pretext SST DEV 0.7935779816513762

@@ -1,0 +1,6 @@
+{
+  "at_utc": "2026-12-26T23:41:19.687821+00:00",
+  "prior_source": "952d48b8c46c9d5eaec6a38687f353f272773d5cdbb5c12b02b955d6f357a6c9",
+  "source": "310504a3e2bd566b2aec63578a51dc147d6f8b6f56f9f3412dc62e69c8c75f94",
+  "reason": "Original run lacked load_bundle import at post-training dev serialization. Only import added; all training and selection protocol unchanged. Resume from phase-end durable checkpoint."
+}

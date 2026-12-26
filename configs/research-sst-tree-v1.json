@@ -1,0 +1,11 @@
+{
+  "source_a": "https://raw.githubusercontent.com/dengfy/cs224d/9a02e4098baef1ccce8903f8a224a02f1d7fa239/assignment3/trees/train.txt",
+  "source_b": "https://raw.githubusercontent.com/erickrf/treernn/0400218d113c070c30fb0c3032f58f8a37b9618f/trees/train.txt",
+  "sha_a": "d6e3d5039319cd2efef820375f600fc154916b47de10dd07fe5494f7ce0559f7",
+  "sha_b": "e2f3f41b0b1e6d4dddc0effe3bfc2d27ed8928079aa9a03d652311614fc5feb7",
+  "min_matched_roots": 8370,
+  "min_child_tokens": 3,
+  "max_parent_tokens": 56,
+  "max_pairs_per_root": 3,
+  "scope": "audit training tree roots and extract genuine within-tree polarity reversals for a proposed matched SST dev-only experiment; no original test assets or model publication from this audit"
+}
