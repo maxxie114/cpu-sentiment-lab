@@ -1,0 +1,15 @@
+{
+  "locked_at_utc": "2026-12-26T22:11:39.190102+00:00",
+  "stage": "post-core-dev, pre-secondary-test; exploratory protocol amendment",
+  "core_freeze_sha256": "933dd271bf168410556a9f42cbd74fc760ad30ed001e4f45f52b414834dc92fa",
+  "min_remaining_seconds": 900,
+  "diag_calibration_rows": 4096,
+  "diag_comparable_rows": 2048,
+  "refinement_rows": 32768,
+  "epochs_per_arm": 2,
+  "gating": "Support if weighted constant loss <=0.20, or constant loss <=0.40 and absolute closeness to trained loss <=0.05 or constant captures >=80% of gain over zero cosine. In the second clause require loss <=0.40 for both alternatives.",
+  "standardization": "Per-layer, channel-wise train-only centered teacher features with std floor 0.10; apply identical transform to prediction and unit-normalize both before MSE, preserving the original token/CLS weighting.",
+  "attribution": "Matched original cosine continuation vs centered normalized MSE; same existing frozen feature-s17 checkpoint, heads and two fixed hash-ordered training passes; same updates, data, schedule, LR, labels, weights and local cache; internal checkpoint selection, then SST dev score once per completed arm.",
+  "selection": "Add only completed matched pair to global deployment pool. Choose greatest SST dev accuracy, then macro-F1, then lexical run name; preserves primary core and any already-authorized IMDb continuation. Do not spend test to compare both refined arms; include only the selected best-dev deployment candidate, plus previously frozen attribution arms.",
+  "budget": "Full spent compute includes original interruption charge and matched IMDb continuation. Use original timing probe scaled to deterministic sample, 1.5x safety factor plus 150 s overhead; reserve 120 s for test and final freeze; no new teacher or cached feature generation."
+}

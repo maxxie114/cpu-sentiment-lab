@@ -1,0 +1,89 @@
+{
+  "locked_at_utc": "2026-12-26T21:46:06Z",
+  "original_sst_dev_scores_exist": false,
+  "secondary_opened": false,
+  "already_visible_internal": [
+    {
+      "name": "feature-s17",
+      "status": "complete",
+      "internal": {
+        "accuracy": 0.9293981481481481,
+        "confusion_matrix": [
+          [
+            402,
+            30
+          ],
+          [
+            31,
+            401
+          ]
+        ],
+        "correct": 803,
+        "loss": 0.2818514583287416,
+        "macro_f1": 0.9293980535703521,
+        "n": 864,
+        "wilson_95": [
+          0.9103491363450125,
+          0.9446457391110421
+        ]
+      }
+    },
+    {
+      "name": "ce-s17",
+      "status": "complete",
+      "internal": {
+        "accuracy": 0.9085648148148148,
+        "confusion_matrix": [
+          [
+            393,
+            39
+          ],
+          [
+            40,
+            392
+          ]
+        ],
+        "correct": 785,
+        "loss": 0.2873079589119664,
+        "macro_f1": 0.9085646923288166,
+        "n": 864,
+        "wilson_95": [
+          0.8874950332483867,
+          0.9260176110534656
+        ]
+      }
+    },
+    {
+      "name": "logit-s17",
+      "status": "complete",
+      "internal": {
+        "accuracy": 0.9074074074074074,
+        "confusion_matrix": [
+          [
+            395,
+            37
+          ],
+          [
+            43,
+            389
+          ]
+        ],
+        "correct": 784,
+        "loss": 0.3193417588869731,
+        "macro_f1": 0.9074029418857006,
+        "n": 864,
+        "wilson_95": [
+          0.8862350126325055,
+          0.9249730632718914
+        ]
+      }
+    },
+    {
+      "name": "feature-s29",
+      "status": "running"
+    }
+  ],
+  "scope": "All completed, internally selected core checkpoints, including seed 29, and any complete matched continuation pair with eligible dev metrics. No new runs or epoch selection on original dev.",
+  "selection": "Choose greatest actual SST dev accuracy, then greatest macro-F1, then lexicographically smallest immutable run name. Freeze before test; keep seed-17 primary contrasts unchanged. If the deployment checkpoint is already among the frozen evaluated arms, alias it rather than evaluate twice. Otherwise add exactly one frozen deployment checkpoint.",
+  "caveat": "This is a higher-selection-exposure deployment estimate, not independent confirmation. No use of test labels or results for selection."
+}

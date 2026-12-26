@@ -1,0 +1,88 @@
+[
+  {
+    "arm": "sst-replay",
+    "bundle": "runs/sst-replay-s17/transfer",
+    "continued_from": "runs/feature-s17/expanded",
+    "epoch": 1,
+    "internal": {
+      "accuracy": 0.9270833333333334,
+      "confusion_matrix": [
+        [
+          408,
+          24
+        ],
+        [
+          39,
+          393
+        ]
+      ],
+      "correct": 801,
+      "loss": 0.3032367295689053,
+      "macro_f1": 0.927061349027364,
+      "n": 864,
+      "wilson_95": [
+        0.9077916837075479,
+        0.9425940549535954
+      ]
+    },
+    "name": "sst-replay-s17",
+    "parameters": 9610754,
+    "phase": "transfer",
+    "seconds": 31.743333108000115,
+    "seed": 17,
+    "status": "complete",
+    "train_accuracy": null,
+    "train_losses": {
+      "ce": 0.0,
+      "kd": 0.05694208399409598,
+      "projected_context": 0.15195998483354395,
+      "projected_types": 0.4098017274683172
+    },
+    "training_seconds": 89.55010770399895,
+    "updates": 586,
+    "wall_seconds": 93.98065141899951
+  },
+  {
+    "arm": "imdb-transfer",
+    "bundle": "runs/imdb-transfer-s17/root",
+    "continued_from": "runs/feature-s17/expanded",
+    "epoch": 2,
+    "internal": {
+      "accuracy": 0.9293981481481481,
+      "confusion_matrix": [
+        [
+          402,
+          30
+        ],
+        [
+          31,
+          401
+        ]
+      ],
+      "correct": 803,
+      "loss": 0.28734305721742137,
+      "macro_f1": 0.9293980535703521,
+      "n": 864,
+      "wilson_95": [
+        0.9103491363450125,
+        0.9446457391110421
+      ]
+    },
+    "name": "imdb-transfer-s17",
+    "parameters": 9610754,
+    "phase": "root",
+    "seconds": 14.580679584999416,
+    "seed": 17,
+    "status": "complete",
+    "train_accuracy": 0.9905738382669093,
+    "train_losses": {
+      "ce": 0.11992005567196205,
+      "kd": 0.04578194965575921,
+      "projected_context": 0.17737158737695966,
+      "projected_types": 0.468066922126377
+    },
+    "training_seconds": 122.56321682099951,
+    "updates": 586,
+    "wall_seconds": 127.04582510100045
+  }
+]

@@ -1,0 +1,30 @@
+{
+  "checked_at_utc": "2026-12-26T22:06:24.890863+00:00",
+  "continuation_advanced": "imdb-transfer-s17",
+  "core_max_dev_accuracy": 0.801605504587156,
+  "core_max_dev_run": "feature-s17",
+  "eligible": true,
+  "projected_seconds": 603.4034709229484,
+  "remaining_seconds": 3010.86852283,
+  "replaced_internal_gate": {
+    "eligible": false,
+    "feature_internal": 0.9293981481481481,
+    "projected_seconds": 543.4034709229484,
+    "remaining_seconds": 2931.858386521999,
+    "rule": {
+      "enabled_if_internal_below": 0.89,
+      "feature_weight": 0.75,
+      "max_snippets": 22000,
+      "max_word_count": 44,
+      "min_snippets": 16000,
+      "min_word_count": 7,
+      "minimum_remaining_seconds": 1250,
+      "root_epochs": 2,
+      "sampling_salt": "repr-v1-imdb-unlabeled",
+      "transfer_epochs": 2
+    }
+  },
+  "selection_rule": "Each continuation selects on train-internal validation first, then score one chosen checkpoint per continuation on SST dev. Advance at most one continuation to the secondary test only if dev accuracy exceeds the highest core checkpoint dev accuracy. In exact accuracy ties between continuations use macro-F1 then internal rank then fixed replay-first order. Continuation is exploratory; preserve primary seed-17 feature/logit/CE comparisons.",
+  "spent_core_seconds": 4189.13147717,
+  "threshold": 0.9
+}

@@ -1,0 +1,25 @@
+amendment gate: {"eligible": true, "checked_at_utc": "2026-12-26T22:06:24.890863+00:00", "core_max_dev_accuracy": 0.801605504587156, "core_max_dev_run": "feature-s17", "remaining_seconds": 3010.86852283, "projected_seconds": 603.4034709229484, "spent_core_seconds": 4189.13147717, "replaced_internal_gate": {"eligible": false, "feature_internal": 0.9293981481481481, "projected_seconds": 543.4034709229484, "remaining_seconds": 2931.858386521999, "rule": {"enabled_if_internal_below": 0.89, "feature_weight": 0.75, "max_snippets": 22000, "max_word_count": 44, "min_snippets": 16000, "min_word_count": 7, "minimum_remaining_seconds": 1250, "root_epochs": 2, "sampling_salt": "repr-v1-imdb-unlabeled", "transfer_epochs": 2}}, "selection_rule": "Each continuation selects on train-internal validation first, then score one chosen checkpoint per continuation on SST dev. Advance at most one continuation to the secondary test only if dev accuracy exceeds the highest core checkpoint dev accuracy. In exact accuracy ties between continuations use macro-F1 then internal rank then fixed replay-first order. Continuation is exploratory; preserve primary seed-17 feature/logit/CE comparisons.", "threshold": 0.9}
+You're using a DistilBertTokenizerFast tokenizer. Please note that with a fast tokenizer, using the `__call__` method is faster than using a method to encode the text followed by a call to the `pad` method to get a padded encoding.
+feature-cache 2048/22000 rows, shard 18.7s
+feature-cache 4096/22000 rows, shard 18.0s
+feature-cache 6144/22000 rows, shard 17.4s
+feature-cache 8192/22000 rows, shard 17.6s
+feature-cache 10240/22000 rows, shard 17.5s
+feature-cache 12288/22000 rows, shard 20.5s
+feature-cache 14336/22000 rows, shard 18.0s
+feature-cache 16384/22000 rows, shard 18.0s
+feature-cache 18432/22000 rows, shard 18.2s
+feature-cache 20480/22000 rows, shard 17.1s
+feature-cache 22000/22000 rows, shard 12.8s
+sst-replay-s17/transfer 1/2: 92.7083% internal; 30.8s
+sst-replay-s17/transfer 2/2: 92.5926% internal; 31.1s
+sst-replay-s17/root 1/2: 92.4769% internal; 13.4s
+sst-replay-s17/root 2/2: 92.2454% internal; 14.3s
+imdb-transfer-s17/transfer 1/2 at 213/230 updates; 45s this epoch
+imdb-transfer-s17/transfer 1/2: 90.0463% internal; 48.6s
+imdb-transfer-s17/transfer 2/2 at 220/230 updates; 45s this epoch
+imdb-transfer-s17/transfer 2/2: 91.0880% internal; 47.1s
+imdb-transfer-s17/root 1/2: 92.5926% internal; 13.3s
+imdb-transfer-s17/root 2/2: 92.9398% internal; 13.5s
+extension dev: {"sst-replay-s17": {"n": 872, "correct": 710, "accuracy": 0.8142201834862385, "macro_f1": 0.8142113874173404, "confusion_matrix": [[352, 76], [86, 358]], "wilson_95": [0.7870475550009611, 0.8386364594756689], "loss": 0.7534034120927163}, "imdb-transfer-s17": {"n": 872, "correct": 712, "accuracy": 0.8165137614678899, "macro_f1": 0.816200493223447, "confusion_matrix": [[338, 90], [70, 374]], "wilson_95": [0.7894538171156147, 0.8407972339630347], "loss": 0.6780899227212328}}
+evaluation freeze 7d4032868fe887d600b3747b2a5249fa910e45f1668fd2e9e07131310b926b98

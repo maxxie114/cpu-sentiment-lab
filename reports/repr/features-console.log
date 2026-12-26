@@ -1,0 +1,36 @@
+You're using a DistilBertTokenizerFast tokenizer. Please note that with a fast tokenizer, using the `__call__` method is faster than using a method to encode the text followed by a call to the `pad` method to get a padded encoding.
+teacher throughput {"rows": 256, "seconds": 2.346151306000138, "projected_seconds": 606.8375340890591}
+feature-cache 2048/66215 rows, shard 23.5s
+feature-cache 4096/66215 rows, shard 22.6s
+feature-cache 6144/66215 rows, shard 19.8s
+feature-cache 8192/66215 rows, shard 10.2s
+feature-cache 10240/66215 rows, shard 9.8s
+feature-cache 12288/66215 rows, shard 16.6s
+feature-cache 14336/66215 rows, shard 9.8s
+feature-cache 16384/66215 rows, shard 9.6s
+feature-cache 18432/66215 rows, shard 10.3s
+feature-cache 20480/66215 rows, shard 10.6s
+feature-cache 22528/66215 rows, shard 10.6s
+feature-cache 24576/66215 rows, shard 10.4s
+feature-cache 26624/66215 rows, shard 10.6s
+feature-cache 28672/66215 rows, shard 15.0s
+feature-cache 30720/66215 rows, shard 14.1s
+feature-cache 32768/66215 rows, shard 10.5s
+feature-cache 34816/66215 rows, shard 10.0s
+feature-cache 36864/66215 rows, shard 10.5s
+feature-cache 38912/66215 rows, shard 10.5s
+feature-cache 40960/66215 rows, shard 11.1s
+feature-cache 43008/66215 rows, shard 11.3s
+feature-cache 45056/66215 rows, shard 12.4s
+feature-cache 47104/66215 rows, shard 10.0s
+feature-cache 49152/66215 rows, shard 11.3s
+feature-cache 51200/66215 rows, shard 10.7s
+feature-cache 53248/66215 rows, shard 10.3s
+feature-cache 55296/66215 rows, shard 10.2s
+feature-cache 57344/66215 rows, shard 10.0s
+feature-cache 59392/66215 rows, shard 10.2s
+feature-cache 61440/66215 rows, shard 10.1s
+feature-cache 63488/66215 rows, shard 10.3s
+feature-cache 65536/66215 rows, shard 10.7s
+feature-cache 66215/66215 rows, shard 3.4s
+feature/cache complete 66215 training rows, 404.2 seconds

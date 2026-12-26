@@ -1,0 +1,11 @@
+ce ce-s17 b6549ccc735e95c1268879d91e67a5af656dae2c7f37bc2548951cc7ad1a3abd
+continuation imdb-transfer-s17 7de6e5b1b6a578da1de3bd52cd00ab948557301c875bdac82ba6b75d2089a32b
+feature feature-s17 bf4ab4f840f438b58b84c236611b8ea3febca0edd18994ef3d684c000da7fd14
+logit logit-s17 79f1375840285884a6da89b68535e7aae5e1e53e679370ef3ed630da04d99117
+Deployment imdb-transfer-s17 0.8165137614678899 as continuation
+Pre-test charged: 4641.169561995 of 7200 seconds
+Final freeze SHA256: 08742f254644a32fd94f96c2fe9ae2117905efe7b8b5512b9943e3b24b2b5a3f
+Test marker and files absent
+Definitive final freeze SHA256: a07112b0f444fdcc755087dd57245c823b509d6cd175a345a24f045679410ee7
+Charged pre-test incl diagnosis: 4651.1107590070005
+All refinement reports match; same frozen nominee and attribution arms

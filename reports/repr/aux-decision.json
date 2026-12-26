@@ -1,0 +1,18 @@
+{
+  "eligible": false,
+  "feature_internal": 0.9293981481481481,
+  "projected_seconds": 543.4034709229484,
+  "remaining_seconds": 2931.858386521999,
+  "rule": {
+    "enabled_if_internal_below": 0.89,
+    "feature_weight": 0.75,
+    "max_snippets": 22000,
+    "max_word_count": 44,
+    "min_snippets": 16000,
+    "min_word_count": 7,
+    "minimum_remaining_seconds": 1250,
+    "root_epochs": 2,
+    "sampling_salt": "repr-v1-imdb-unlabeled",
+    "transfer_epochs": 2
+  }
+}
