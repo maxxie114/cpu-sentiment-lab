@@ -1,0 +1,11 @@
+confirmed cached movie pool and exact matched strata 22000 13197 seconds 28.06
+stratified-random transfer 1 0.8958333333333334 55.65
+stratified-random transfer 2 0.9085648148148148 55.75
+stratified-random feature 1 0.9282407407407407 26.36
+stratified-random feature 2 0.9247685185185185 26.32
+stratified-random SST DEV 0.8107798165137615
+stratified-high-margin transfer 1 0.90625 53.27
+stratified-high-margin transfer 2 0.9108796296296297 54.23
+stratified-high-margin feature 1 0.9317129629629629 27.1
+stratified-high-margin feature 2 0.9270833333333334 28.72
+stratified-high-margin SST DEV 0.8222477064220184
