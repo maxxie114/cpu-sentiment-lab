@@ -1,0 +1,25 @@
+{
+  "validation": {
+    "n": 872,
+    "accuracy": 0.7740825688073395,
+    "macro_f1": 0.7738657680131112,
+    "confusion_matrix": [
+      [
+        324,
+        104
+      ],
+      [
+        93,
+        351
+      ]
+    ],
+    "wilson_95": [
+      0.7451592009040361,
+      0.8006016730372582
+    ],
+    "nll": 0.5990710925618443
+  },
+  "evaluation_seconds": 0.23783272399998623,
+  "optimizer_steps": 0,
+  "training_example_visits": 0
+}

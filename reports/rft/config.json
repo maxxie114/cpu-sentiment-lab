@@ -1,0 +1,46 @@
+{
+  "protocol": "validation-only-v1",
+  "seeds": [
+    17,
+    29,
+    43
+  ],
+  "threads": 2,
+  "batch": 40,
+  "rollout_batches": 4,
+  "optimization_passes": 2,
+  "group_size": 8,
+  "clip_epsilon": 0.2,
+  "advantage_epsilon": 1e-08,
+  "weight_decay": 0.01,
+  "max_grad_norm": 1.0,
+  "eval_every_rollouts": 11,
+  "initial_training_budget_seconds": 600,
+  "original": {
+    "model.safetensors": "ca90b1ddf67a662e12a3e840663f25337219074d1d71ec00fb6d1b76e5aa914a",
+    "model.json": "544802ae86f61e489381cd84459e85294cf7330d109d1d64e2cfdddb36262299",
+    "vocab.json": "ef58434c192e3876bb7e9bcff61dda2781a9564b587457e4c18d004c112de94f"
+  },
+  "methods": {
+    "ce": {
+      "lr": 3e-05,
+      "kl": 0.0,
+      "ce_anchor": 1.0
+    },
+    "grpo": {
+      "lr": 3e-05,
+      "kl": 0.05,
+      "ce_anchor": 0.0
+    },
+    "grpo-faster": {
+      "lr": 0.0001,
+      "kl": 0.1,
+      "ce_anchor": 0.0
+    },
+    "grpo-ce": {
+      "lr": 3e-05,
+      "kl": 0.05,
+      "ce_anchor": 0.5
+    }
+  }
+}

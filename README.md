@@ -83,4 +83,16 @@ Both neural models use explicit CPU tensors, sequence cap 48 for the study, leng
 
 ## Follow-up experiments
 
-A validation-only study of supervised continuation and GRPO-style categorical reward fine-tuning is in progress. Its results will be reported separately; the original test metrics above remain frozen. See [the original experiment protocol](docs/experiment-protocol.md).
+A completed **validation-only** reward-refinement study compares continued cross-entropy and categorical GRPO-style objectives on the 1.30M scratch model. All methods start from the same frozen weights and use three paired seeds and 346 optimizer updates. The original test set was not reopened.
+
+| Follow-up method | Mean dev accuracy at matched final update |
+|---|---:|
+| Frozen scratch reference | 77.41% |
+| Continued cross-entropy | **77.56%** |
+| Pure GRPO-style | 76.95% |
+| Faster GRPO-style | 77.37% |
+| GRPO + CE anchor | 77.37% |
+
+Continued CE wins at the matched endpoint. A dev-selected earlier GRPO checkpoint reaches **77.87%** for one seed, but this is exploratory selection, not evidence of a held-out improvement. In the faster arm, 93.69% of sampled reward groups have zero variance; sampling adds no labels beyond the existing supervision.
+
+See [reward design and reproduction commands](docs/reward_design.md), [full paired results](reports/rft/RESULTS.md), [machine-readable metrics](reports/rft/metrics.json), and [the exploratory checkpoint release](https://github.com/maxxie114/cpu-sentiment-lab/releases/tag/v0.2.0). The original [experiment protocol](docs/experiment-protocol.md) and test results remain unchanged.
