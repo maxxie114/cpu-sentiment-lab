@@ -1,0 +1,56 @@
+{
+  "cross_split": {
+    "train:dev": []
+  },
+  "splits": {
+    "dev": {
+      "n": 872,
+      "negative": 428,
+      "positive": 444,
+      "within_duplicate_ids": []
+    },
+    "train": {
+      "n": 6920,
+      "negative": 3310,
+      "positive": 3610,
+      "within_duplicate_ids": [
+        [
+          "train:2168",
+          "train:6722"
+        ],
+        [
+          "train:3380",
+          "train:6125"
+        ],
+        [
+          "train:4568",
+          "train:6161"
+        ],
+        [
+          "train:4145",
+          "train:5935"
+        ],
+        [
+          "train:1704",
+          "train:5703"
+        ],
+        [
+          "train:1381",
+          "train:5102"
+        ],
+        [
+          "train:1490",
+          "train:3275"
+        ],
+        [
+          "train:32",
+          "train:1349"
+        ],
+        [
+          "train:2993",
+          "train:4742"
+        ]
+      ]
+    }
+  }
+}

@@ -1,0 +1,6 @@
+# Packaging / verification commands (from parent workspace, CPU venv active)
+python cpu-sentiment-lab/scripts/report.py sentiment-work cpu-sentiment-lab/reports --final
+python cpu-sentiment-lab/scripts/package.py cpu-sentiment-lab sentiment-work sentiment-work/deliverables
+./cpu-sentiment-lab/scripts/verify_handoff.sh sentiment-work/deliverables sentiment-work/verify
+# verify_handoff expands commands (SHA-256 checks, ZIP extraction, offline chat on
+# both model bundles, offline tests from extracted source, no-deps wheel build).

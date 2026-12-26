@@ -1,0 +1,13 @@
+02fedc82855dbdcabe82c65ed1af6c6570788eaac51073cdb35ee8c7784426d1  stsa.binary.dev
+6a80dc9b9a0db2d3b37f2f809304febad31c90ab67a5b4157b7d9f881c53ef5b  stsa.binary.test
+71c04bcc41291fa47454dd670df701b14ee9249156babeaac404cfe2c8d74338  stsa.binary.train
+b2f76c62b960f9fda5c6d751edb125abab4f878eb94a8754239b7f4af647f4c3  stsa.fine.dev
+0e2ebb450c231f7b3d67fc932066e7bb26ae7bad8c88488f45ed44ef02eb3c73  stsa.fine.test
+9b52b5f686ed438d4d0274c385369251b3d579b578fddd340ba8a9bae2ca4bee  stsa.fine.train
+    872 stsa.binary.dev
+   1821 stsa.binary.test
+   6920 stsa.binary.train
+   1101 stsa.fine.dev
+   2210 stsa.fine.test
+   8544 stsa.fine.train
+  21468 total

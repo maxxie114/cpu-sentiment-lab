@@ -1,0 +1,74 @@
+# Measured results
+
+Final chat checkpoint: **`pretrained-a-s17`**, selected on validation only. Test results below come from one locked comparison using 1,821 labeled Stanford SST sentence roots.
+
+| Frozen representative | Parameters | Dev accuracy | Dev macro F1 | Test accuracy | Test macro F1 | Test accuracy Wilson 95% CI |
+|---|---:|---:|---:|---:|---:|---:|
+| TF-IDF + logistic regression | 18,372 | 80.28% | 0.8026 | 81.33% | 0.8132 | 79.47%–83.05% |
+| Scratch Transformer (`scratch-a-s17`) | 1,295,874 | 77.41% | 0.7739 | 78.64% | 0.7863 | 76.70%–80.46% |
+| Fine-tuned Google BERT (`pretrained-a-s17`) | 4,386,178 | 81.65% | 0.8164 | 81.27% | 0.8125 | 79.42%–83.00% |
+
+Confusion matrices (rows actual; columns predicted; class order negative, positive):
+
+- TF-IDF + logistic regression: `[[725, 187], [153, 756]]`
+- Fine-tuned Google BERT: `[[771, 141], [200, 709]]`
+- Scratch Transformer: `[[699, 213], [176, 733]]`
+
+Selected model CPU latency: **2.538 ms p50 / 4.884 ms p95** on 2 threads. Batch 1, includes tokenization and model forward, 70 synthetic probe timings after 30 warm-ups, excludes load time.
+Total timed fitting and benchmark steps (including the baseline's initial fit): 479.9 s. Median and tail timings are host-specific.
+
+## Development study
+
+![Validation accuracy by epoch](validation-curves.svg)
+
+| Run | Seed | LR | Dropout | Best epoch / run epochs | Dev acc. | Macro F1 | Train s | Peak process MiB | Stop |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---|
+| `pretrained-a-s17` | 17 | 0.0005 | 0.1 | 2 / 5 | 81.65% | 0.8164 | 67.6 | 764.4 | early_stop |
+| `pretrained-a-s29` | 29 | 0.0005 | 0.1 | 2 / 5 | 80.96% | 0.8096 | 46.7 | 775.6 | early_stop |
+| `pretrained-a-s43` | 43 | 0.0005 | 0.1 | 3 / 6 | 81.31% | 0.8130 | 60.1 | 763.2 | early_stop |
+| `pretrained-b-s17` | 17 | 0.0002 | 0.2 | 5 / 8 | 80.96% | 0.8096 | 100.2 | 770.4 | early_stop |
+| `scratch-a-s17` | 17 | 0.002 | 0.15 | 9 / 10 | 77.41% | 0.7739 | 63.9 | 620.8 | complete |
+| `scratch-a-s29` | 29 | 0.002 | 0.15 | 5 / 8 | 76.83% | 0.7683 | 45.5 | 609.0 | early_stop |
+| `scratch-a-s43` | 43 | 0.002 | 0.15 | 3 / 6 | 75.34% | 0.7531 | 31.8 | 622.2 | early_stop |
+| `scratch-b-s17` | 17 | 0.001 | 0.25 | 10 / 10 | 74.89% | 0.7482 | 53.9 | 611.9 | complete |
+
+Three-seed validation aggregates for the pilot variant replicated in each family (mean ± sample SD, percentage points):
+
+- `scratch-a`: 76.53% ± 1.07 pp.
+- `pretrained-a`: 81.31% ± 0.34 pp.
+
+## Timing benchmark (24 training steps; not eligible)
+
+| Run | Parameters | Examples/sec | Train seconds | Peak process MiB |
+|---|---:|---:|---:|---:|
+| `bench-pretrained-1` | 4,386,178 | 406.8 | 3.78 | 650.3 |
+| `bench-pretrained-2` | 4,386,178 | 634.4 | 2.42 | 655.8 |
+| `bench-scratch-1` | 1,295,874 | 684.3 | 2.24 | 513.2 |
+| `bench-scratch-2` | 1,295,874 | 1168.8 | 1.31 | 515.0 |
+
+## Duplicate audit and limitations
+
+- dev: 872 rows, 0 within-split exact-normalized duplicate groups.
+- test: 1,821 rows, 0 within-split exact-normalized duplicate groups.
+- train: 6,920 rows, 9 within-split exact-normalized duplicate groups.
+- dev:test: 0 cross-split exact-normalized duplicate groups.
+- train:dev: 0 cross-split exact-normalized duplicate groups.
+- train:test: 2 cross-split exact-normalized duplicate groups.
+
+No rows were removed for duplication; original membership was preserved. This does not rule out paraphrases or overlap with BERT pretraining. See the data and model cards for interpretation limits.
+
+## Authored behavior probes (not test examples)
+
+| Probe | Text | Label | Uncalibrated score |
+|---|---|---|---:|
+| direct praise | The soundtrack was lovely and the lead made every quiet moment count. | negative | 0.519 |
+| direct criticism | The plot wandered for two hours and gave me no reason to care. | negative | 0.908 |
+| negation | I did not expect to like it, but I left smiling. | negative | 0.729 |
+| mixed sentiment | The cast was wonderful; the story was a complete mess. | positive | 0.911 |
+| sarcasm | Just what I wanted: ninety minutes of people explaining the plot to each other. | negative | 0.942 |
+| neutral input | The film starts at seven. | negative | 0.946 |
+| domain shift | My bank reversed the duplicate charge in five minutes. | negative | 0.957 |
+
+The selected model labeled the direct-praise probe and the ultimately positive negation probe negative. It also labeled the neutral schedule sentence negative with a high score. Neutral and mixed probes have no defensible binary gold label; high softmax scores are not evidence of reliable confidence. An ID-only held-out error sample is in `metrics.json`.
+
+Machine-readable records: `experiments.json`, `frozen.json`, `metrics.json`, `duplicate-audit.json`, and `status.json`.

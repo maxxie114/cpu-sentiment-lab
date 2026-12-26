@@ -1,0 +1,82 @@
+{
+  "baseline_sha256": "b497c7cfdd7f7ecce54d01582e373cfaae0f5a780e3a9fc9a79f0205e6ad42f8",
+  "eligible_order": [
+    "pretrained-a-s17",
+    "pretrained-a-s43",
+    "pretrained-a-s29",
+    "pretrained-b-s17",
+    "scratch-a-s17",
+    "scratch-a-s29",
+    "scratch-a-s43",
+    "scratch-b-s17"
+  ],
+  "rule": "Completed, early-stopped, or budget-stopped non-benchmark runs only. Rank by best dev accuracy descending, then dev macro F1 descending, then run ID ascending. Within each run, exact metric ties retain the earliest epoch. Freeze the leading run in each Transformer family; the overall leader is the final chat model. Report the fixed baseline and both family winners once on test. No test-seed search.",
+  "selected": "pretrained-a-s17",
+  "selected_kind": "pretrained",
+  "winners": {
+    "pretrained": {
+      "bundle": "pretrained-a-s17/best/epoch-2",
+      "epoch": 2,
+      "files": {
+        "bert_config.json": "9abdb41a076bf52e953d25404d977eea430363891ac6cdeabb7a1adcef6a8eca",
+        "model.json": "16d4058549f41cf1a8c64fee5f649168276aae4172e8efbc8fda1c7e1e182abb",
+        "model.safetensors": "651d506c4f034d92487d8b3a6bf871390add889c6705490340feed4f014754dc",
+        "special_tokens_map.json": "b6d346be366a7d1d48332dbc9fdf3bf8960b5d879522b7799ddba59e76237ee3",
+        "tokenizer.json": "9e6f91d2cd9c1cc56709144d8a0baf97a3e0062da1c14c5603e6db6d6000795d",
+        "tokenizer_config.json": "e711904cac23112776b678356ccf702cf934babaa01125f698ac43bf9ad38e73",
+        "vocab.txt": "07eced375cec144d27c900241f3e339478dec958f92fddbc551f295c992038a3"
+      },
+      "id": "pretrained-a-s17",
+      "log_sha256": "14820233c031fea2414dd292e8fc704389a3ddd9d21886c8d48f968407785af5",
+      "validation": {
+        "accuracy": 0.8165137614678899,
+        "confusion_matrix": [
+          [
+            365,
+            63
+          ],
+          [
+            97,
+            347
+          ]
+        ],
+        "macro_f1": 0.8164355445622714,
+        "n": 872,
+        "wilson_95": [
+          0.7894538171156138,
+          0.8407972339630354
+        ]
+      }
+    },
+    "scratch": {
+      "bundle": "scratch-a-s17/best/epoch-9",
+      "epoch": 9,
+      "files": {
+        "model.json": "544802ae86f61e489381cd84459e85294cf7330d109d1d64e2cfdddb36262299",
+        "model.safetensors": "ca90b1ddf67a662e12a3e840663f25337219074d1d71ec00fb6d1b76e5aa914a",
+        "vocab.json": "ef58434c192e3876bb7e9bcff61dda2781a9564b587457e4c18d004c112de94f"
+      },
+      "id": "scratch-a-s17",
+      "log_sha256": "497799d92a76d43b0fae47ec7852cbd2b0ee816fe2eee5f52aa5d87f026da9bf",
+      "validation": {
+        "accuracy": 0.7740825688073395,
+        "confusion_matrix": [
+          [
+            324,
+            104
+          ],
+          [
+            93,
+            351
+          ]
+        ],
+        "macro_f1": 0.7738657680131112,
+        "n": 872,
+        "wilson_95": [
+          0.7451592009040361,
+          0.8006016730372582
+        ]
+      }
+    }
+  }
+}
