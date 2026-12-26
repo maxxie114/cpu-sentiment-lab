@@ -3,9 +3,9 @@ requires = ["setuptools>=68", "wheel"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "cpu-sentiment-lab"
+name = "sentiment-transformer-experiment"
 version = "0.5.0"
-description = "An auditable CPU-only Stanford Sentiment Treebank experiment"
+description = "Reproducible CPU Transformer sentiment experiments: scratch training, distillation, and reward-based fine-tuning"
 readme = "README.md"
 requires-python = ">=3.9,<3.13"
 license = {file = "LICENSE"}

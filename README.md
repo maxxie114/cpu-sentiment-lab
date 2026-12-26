@@ -1,6 +1,8 @@
-# CPU Sentiment Lab
+# Sentiment Transformer Experiment
 
-Three ways to classify an English movie-review sentence as positive or negative on a CPU: a sparse TF-IDF baseline, a Transformer trained from scratch, and a small BERT fine-tuned locally. The chat CLI is a classifier with a prompt loop, not a generative assistant. It runs entirely offline after setup.
+A reproducible NLP portfolio project exploring how small Transformers learn sentiment on a CPU. It compares training from scratch, pretrained fine-tuning, reward-based fine-tuning, and knowledge distillation against a TF-IDF baseline, with published checkpoints, matched controls, and complete experiment logs.
+
+The offline chat CLI classifies English movie-review sentences as positive or negative; it is a sentiment classifier, not a generative assistant.
 
 [Results and run records](reports/RESULTS.md) · [Data card](docs/DATA_CARD.md) · [Model card](docs/MODEL_CARD.md) · [Pre-test protocol](reports/protocol.md)
 
@@ -8,13 +10,13 @@ Three ways to classify an English movie-review sentence as positive or negative 
 
 A standalone 9.61M-parameter student initialized from random weights was trained with projected DistilBERT features and logits. A pre-test rule selected the IMDb continuation at **81.65% SST dev** (712/872). It scored **82.76%** (1,507/1,821) when the original, previously used test was opened once; the 90% target was not reached. The matched seed-17 arms scored **81.71%** with features, **80.56%** with cross-entropy and **79.85%** with logits only. The IID paired bootstrap interval for the feature-versus-CE difference of **+1.15 percentage points** was **−0.55 to +2.80 pp**. IMDb and matched SST replay differed by two correct predictions on SST dev; only the preselected IMDb continuation, not SST replay, was tested. These results are secondary, not a fresh independent evaluation.
 
-[Download v0.5.0 checkpoints](https://github.com/maxxie114/cpu-sentiment-lab/releases/tag/v0.5.0) · [Full results and curves](reports/repr/RESULTS.md) · [Protocol, amendments and commands](docs/repr/PROTOCOL.md) · [Model card](docs/repr/MODEL_CARD.md)
+[Download v0.5.0 checkpoints](https://github.com/maxxie114/sentiment-transformer-experiment/releases/tag/v0.5.0) · [Full results and curves](reports/repr/RESULTS.md) · [Protocol, amendments and commands](docs/repr/PROTOCOL.md) · [Model card](docs/repr/MODEL_CARD.md)
 
 ## Knowledge distillation: higher dev, no test gain
 
 Starting with random weights, the 1.31M-parameter student learned from a pretrained DistilBERT SST-2 teacher. KD raised three-seed mean dev accuracy to **82.15%**, versus **81.61%** for matched cross-entropy. On the previously used 1,821-row test, the frozen KD student scored **79.96%**, versus **80.29%** for matched CE (paired difference **−0.33 percentage points**, 95% paired bootstrap **−1.87 to +1.21 pp**). The teacher scored **90.94% dev** and **92.26% test**. This run does not establish a test gain from distillation.
 
-The [v0.3.0 supervised checkpoint](https://github.com/maxxie114/cpu-sentiment-lab/releases/tag/v0.3.0) remains recommended over this experimental distilled student. [Download both distillation-study students](https://github.com/maxxie114/cpu-sentiment-lab/releases/tag/v0.4.0).
+The [v0.3.0 supervised checkpoint](https://github.com/maxxie114/sentiment-transformer-experiment/releases/tag/v0.3.0) remains recommended over this experimental distilled student. [Download both distillation-study students](https://github.com/maxxie114/sentiment-transformer-experiment/releases/tag/v0.4.0).
 
 [Full results and validation curves](reports/kd/RESULTS.md) · [Protocol and commands](docs/kd/PROTOCOL.md) · [Model card](docs/kd/MODEL_CARD.md) · [Run the bundle offline](docs/kd/RELEASE.md)
 
@@ -24,7 +26,7 @@ The new **1.31M-parameter model trained from random initialization** scores **80
 
 The expanded recipe uses **67,079 deduplicated labeled training phrases and sentences**, compared with 6,920 original sentences. The revised sentence-only control reaches 77.29% dev; more supervision and additional optimizer updates provide the clearest improvement. This is not an architecture-only comparison. Fine-tuned BERT-Tiny still scores 81.27% test. The new test estimate has a 78.40–82.05% Wilson interval and is not fresh independent confirmation.
 
-[Download the v0.3.0 scratch checkpoint](https://github.com/maxxie114/cpu-sentiment-lab/releases/tag/v0.3.0) · [Full results and all seeds](reports/scratch-plus/RESULTS.md) · [Reproduce the study](docs/scratch-plus.md)
+[Download the v0.3.0 scratch checkpoint](https://github.com/maxxie114/sentiment-transformer-experiment/releases/tag/v0.3.0) · [Full results and all seeds](reports/scratch-plus/RESULTS.md) · [Reproduce the study](docs/scratch-plus.md)
 
 ## Original measured result
 
@@ -51,7 +53,7 @@ python -m pip check
 python -m pytest -q
 ```
 
-Download a trained checkpoint from [GitHub Releases](https://github.com/maxxie114/cpu-sentiment-lab/releases/tag/v0.1.0), verify it against the release SHA-256 manifest, and unzip it beside the repository; replace `<bundle-dir>` with the extracted directory containing `model.safetensors` and `model.json`:
+Download a trained checkpoint from [GitHub Releases](https://github.com/maxxie114/sentiment-transformer-experiment/releases/tag/v0.1.0), verify it against the release SHA-256 manifest, and unzip it beside the repository; replace `<bundle-dir>` with the extracted directory containing `model.safetensors` and `model.json`:
 
 ```bash
 sentiment --threads 2 chat --model <bundle-dir>
@@ -117,7 +119,7 @@ A completed **validation-only** reward-refinement study compares continued cross
 
 Continued CE wins at the matched endpoint. A dev-selected earlier GRPO checkpoint reaches **77.87%** for one seed, but this is exploratory selection, not evidence of a held-out improvement. In the faster arm, 93.69% of sampled reward groups have zero variance; sampling adds no labels beyond the existing supervision.
 
-See [reward design and reproduction commands](docs/reward_design.md), [full paired results](reports/rft/RESULTS.md), [machine-readable metrics](reports/rft/metrics.json), and [the exploratory checkpoint release](https://github.com/maxxie114/cpu-sentiment-lab/releases/tag/v0.2.0). The original [experiment protocol](docs/experiment-protocol.md) and test results remain unchanged.
+See [reward design and reproduction commands](docs/reward_design.md), [full paired results](reports/rft/RESULTS.md), [machine-readable metrics](reports/rft/metrics.json), and [the exploratory checkpoint release](https://github.com/maxxie114/sentiment-transformer-experiment/releases/tag/v0.2.0). The original [experiment protocol](docs/experiment-protocol.md) and test results remain unchanged.
 
 ### Supervised scratch upgrade (separate experiment)
 
