@@ -1,0 +1,13 @@
+{
+  "seed": 731537,
+  "sample_fraction": 0.60,
+  "length_bins": [16, 32],
+  "transfer_epochs": 2,
+  "root_epochs": 2,
+  "transfer_feature_weight": 0.75,
+  "root_feature_weight": 0.15,
+  "checkpoint_every_batches": 32,
+  "base_freeze_sha256": "a07112b0f444fdcc755087dd57245c823b509d6cd175a345a24f045679410ee7",
+  "arms": ["stratified-random", "stratified-high-margin"],
+  "selection": "match exact sample count in each original teacher polarity and student WordPiece length bin. Compare two fixed train-only targets from a cached source, report fixed final SST dev outcomes; never reopen test or select from Yelp."
+}

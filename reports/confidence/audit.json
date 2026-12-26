@@ -1,0 +1,56 @@
+{
+  "each_arm": 13197,
+  "intersection": 7932,
+  "original_test_opened": false,
+  "pool": 22000,
+  "strata": [
+    {
+      "high_mean_abs_margin": 7.402987957000732,
+      "length_bin": 0,
+      "per_arm": 1722,
+      "pool": 2871,
+      "random_mean_abs_margin": 5.882303714752197,
+      "teacher_polarity": 0
+    },
+    {
+      "high_mean_abs_margin": 7.28415584564209,
+      "length_bin": 1,
+      "per_arm": 3732,
+      "pool": 6220,
+      "random_mean_abs_margin": 5.828045845031738,
+      "teacher_polarity": 0
+    },
+    {
+      "high_mean_abs_margin": 7.008504390716553,
+      "length_bin": 2,
+      "per_arm": 1642,
+      "pool": 2738,
+      "random_mean_abs_margin": 5.625852108001709,
+      "teacher_polarity": 0
+    },
+    {
+      "high_mean_abs_margin": 8.199616432189941,
+      "length_bin": 0,
+      "per_arm": 1634,
+      "pool": 2724,
+      "random_mean_abs_margin": 6.520034313201904,
+      "teacher_polarity": 1
+    },
+    {
+      "high_mean_abs_margin": 7.888254165649414,
+      "length_bin": 1,
+      "per_arm": 3094,
+      "pool": 5158,
+      "random_mean_abs_margin": 6.280952453613281,
+      "teacher_polarity": 1
+    },
+    {
+      "high_mean_abs_margin": 7.465402126312256,
+      "length_bin": 2,
+      "per_arm": 1373,
+      "pool": 2289,
+      "random_mean_abs_margin": 5.889028072357178,
+      "teacher_polarity": 1
+    }
+  ]
+}
