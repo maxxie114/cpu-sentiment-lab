@@ -1,0 +1,11 @@
+Original Stanford URLs attempted before the mirror:
+  https://nlp.stanford.edu/~socherr/stanfordSentimentTreebank.zip (502)
+  https://nlp.stanford.edu/sentiment/stanfordSentimentTreebank.zip (502)
+  https://nlp.stanford.edu/sentiment/trainDevTestTrees_PTB.zip (502; browser navigation failed too)
+  https://www-nlp.stanford.edu/~socherr/stanfordSentimentTreebank.zip (502)
+  https://www-nlp.stanford.edu/sentiment/trainDevTestTrees_PTB.zip (502)
+  https://downloads.cs.stanford.edu/nlp/data/sentiment/trainDevTestTrees_PTB.zip (404)
+No downloaded artifact or checksum is asserted for these endpoints.
+The Stanford/HF dataset repo exposes a loader rather than replacement source files; the datasets-server parquet request returned 501.
+Mirror: https://github.com/harvardnlp/sent-conv-torch/tree/d61ded09c99c0199d8c5bca946cd65864de2b296/data
+Model: https://huggingface.co/google/bert_uncased_L-2_H-128_A-2/tree/30b0a37ccaaa32f332884b96992754e246e48c5f

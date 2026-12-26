@@ -1,9 +1,86 @@
 # CPU Sentiment Lab
 
-A small, reproducible Transformer sentiment chatbot trained on CPU.
+Three ways to classify an English movie-review sentence as positive or negative on a CPU: a sparse TF-IDF baseline, a Transformer trained from scratch, and a small BERT fine-tuned locally. The chat CLI is a classifier with a prompt loop, not a generative assistant. It runs entirely offline after setup.
 
-**Status:** implementation and training in progress. No accuracy results have been published yet.
+[Results and run records](reports/RESULTS.md) · [Data card](docs/DATA_CARD.md) · [Model card](docs/MODEL_CARD.md) · [Pre-test protocol](reports/protocol.md)
 
-The experiment compares a TF-IDF baseline, a tiny Transformer trained from scratch, and a compact pretrained Transformer fine-tuned on CPU. The interactive demo will classify English sentiment, not generate general-purpose conversational answers.
+## Measured result
 
-See [the experiment protocol](docs/experiment-protocol.md) for the evaluation rules and [the project issue](https://github.com/maxxie114/cpu-sentiment-lab/issues) for progress.
+The two-thread CPU study timed 479.9 seconds of fitting and benchmark steps. The test comparison was frozen from development metrics before opening any held-out labels.
+
+| Model | Parameters | Dev accuracy | Held-out accuracy | Held-out macro F1 |
+|---|---:|---:|---:|---:|
+| TF-IDF + logistic regression | 18,372 | 80.28% | 81.33% | 0.8132 |
+| Transformer trained from scratch | 1,295,874 | 77.41% | 78.64% | 0.7863 |
+| Fine-tuned Google BERT (selected chat model) | 4,386,178 | 81.65% | 81.27% | 0.8125 |
+
+BERT was the strongest validation model. The baseline classified one more of the 1,821 held-out sentences correctly; this study does not establish a practically meaningful advantage for either. BERT measured 2.54 ms median and 4.88 ms p95 for warm batch-one inference including tokenization. The audit found two normalized exact train–test duplicate groups in the original splits; we report them and keep the official split intact. The [full results](reports/RESULTS.md) include Wilson intervals, confusion matrices, seed variability, and model failure examples.
+
+## Run the chat
+
+Linux x86-64 instructions for the tested CPU wheels; the experiment used Python 3.9.25. CI is configured for Python 3.11. No CUDA, inference service, or credentials are used.
+
+```bash
+python3 -m venv .venv
+source .venv/bin/activate
+python -m pip install -r requirements.txt
+python -m pip install --no-deps --no-build-isolation -e .
+python -m pip check
+python -m pytest -q
+```
+
+Download a trained checkpoint from [GitHub Releases](https://github.com/maxxie114/cpu-sentiment-lab/releases/tag/v0.1.0), verify it against the release SHA-256 manifest, and unzip it beside the repository; replace `<bundle-dir>` with the extracted directory containing `model.safetensors` and `model.json`:
+
+```bash
+sentiment --threads 2 chat --model <bundle-dir>
+sentiment --threads 2 chat --model <bundle-dir> --text 'The cast made every quiet scene count.'
+```
+
+Type `/quit` to exit. One-line mode outputs JSON. `uncalibrated_score` is the winning softmax value, **not** a calibrated probability or evidence that the sentiment is obvious. The model is forced to pick a side, even on neutral or conflicted text. No input is saved by the program.
+
+## Reproduce the experiment
+
+Run from the repository root in the same environment. `lab-work/` is ignored by Git. The download step checks the pinned SHA-256 hashes of each SST file and, if requested, of the upstream BERT assets. All fit and benchmark paths load only train/dev labels; the test files stay on disk unopened by the training code.
+
+```bash
+sentiment prepare --data lab-work/sst --bert lab-work/bert --audit lab-work/train-dev-audit.json
+./scripts/run_study.sh benchmark lab-work
+./scripts/run_study.sh pilot-scratch lab-work
+./scripts/run_study.sh pilot-pretrained lab-work
+./scripts/run_study.sh replicate lab-work
+./scripts/run_study.sh freeze lab-work
+./scripts/run_study.sh evaluate lab-work
+```
+
+The final command is an explicit test unseal. For further tuning, use **only** train/dev and do not reopen the provided held-out comparison. The same output directory refuses a second unseal. Store `frozen.json` and `final/test-opened.txt` with results. This is a local guardrail, not an access-control system. Test data is public; the protocol, logged commands, and freeze file document the order of operations.
+
+A standalone scratch training command:
+
+```bash
+sentiment --threads 2 train --kind scratch --data lab-work/sst \
+  --out lab-work/runs/scratch-example --seed 17 --lr .002 --dropout .15 \
+  --epochs 10 --batch 64 --max-len 48 --patience 3
+```
+
+For an interrupted run, rerun the identical command with `--resume` and the same `--out`. It restarts from the last completed epoch boundary, not the last minibatch. `--max-seconds` limits training time per invocation and is checked between epochs; subprocess time and other stages are separate. The local `resume-training.pt` is a Torch optimizer snapshot loaded with `weights_only=True`; do not use a snapshot from an untrusted source. Exportable chat bundles use only safetensors, JSON, and the BERT vocabulary text file, never this snapshot. Epoch metrics and safetensors checkpoints are kept locally. See [commands](reports/commands.md) and the traced report logs for the actual experiment.
+
+## What the models learn
+
+| Model | Input and architecture | Initialization |
+|---|---|---|
+| TF-IDF + logistic regression | Train-only word unigrams/bigrams, minimum document frequency 2, L2 regularization; fixed hyperparameters | Fitted locally |
+| Scratch Transformer | Train-only deterministic word/punctuation vocabulary capped at 8,000 IDs; learned token/position embeddings; two pre-norm 128-wide encoder blocks, four attention heads, 256-wide GELU FFNs; masked mean pooling and a binary linear head | All parameters initialized and trained here |
+| Pretrained BERT | Google small BERT variant with two 128-wide layers, two heads, 512-wide FFNs and original uncased WordPiece tokenizer; BERT pooler and a new two-class classifier | Language pretraining supplied by Google; all encoder and classifier parameters fine-tuned here |
+
+Both neural models use explicit CPU tensors, sequence cap 48 for the study, length-bucketed batches, cross-entropy and AdamW. Tuning ranks validation accuracy and then macro F1. Short reviews are padded per batch and padding is masked. Long reviews are truncated. The benchmark, pilot variants, seed replications, and test observations are labeled separately in the reports. Results on this corpus do not establish performance on another language, domain, or review length.
+
+## Repository and licensing
+
+- `src/cpu_sentiment/`: split loader, models, trainer, selection, evaluation, and chat.
+- `tests/`: authored synthetic fixtures, offline CPU tests; no download in tests. CI installs dependencies before entering offline test mode.
+- `reports/`: actual metrics, commands, provenance, audit, run logs, and the development curves. No corpus text or raw dataset is bundled.
+- `LICENSE`: MIT for authored **source code only**. SST, Google BERT assets and dependencies are governed separately; see both cards. This project does not grant rights to the SST text or represent that its authors permit unrestricted redistribution of trained derivatives.
+
+## Follow-up experiments
+
+A validation-only study of supervised continuation and GRPO-style categorical reward fine-tuning is in progress. Its results will be reported separately; the original test metrics above remain frozen. See [the original experiment protocol](docs/experiment-protocol.md).

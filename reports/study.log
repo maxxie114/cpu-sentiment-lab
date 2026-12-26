@@ -1,0 +1,148 @@
++ phase=pilot-scratch
++ W=../sentiment-work
++ D=../sentiment-work/sst
++ R=../sentiment-work/runs
++ B=../sentiment-work/bert
++ case "$phase" in
++ sentiment --threads 2 baseline --data ../sentiment-work/sst --out ../sentiment-work/runs/baseline.json
+{'id': 'baseline', 'kind': 'tfidf_logistic', 'config': {'ngram_range': [1, 2], 'min_df': 2, 'max_features': 40000, 'sublinear_tf': True, 'strip_accents': 'unicode', 'C': 4.0, 'max_iter': 1000, 'seed': 17}, 'status': 'complete', 'parameters': 18372, 'features': 18371, 'training_seconds': 0.5175512970000113, 'threads': 2, 'device': 'cpu', 'validation': {'n': 872, 'accuracy': 0.8027522935779816, 'macro_f1': 0.8025767794994919, 'confusion_matrix': [[337, 91], [81, 363]], 'wilson_95': [0.7750378588065766, 0.8278109726599575]}, 'peak_rss_mib': 297.83, 'elapsed_seconds': 0.6809123379999846}
++ fit scratch scratch-a-s17 17 .002 .15 10
++ local kind=scratch id=scratch-a-s17 seed=17 lr=.002 drop=.15 epochs=10
++ init=()
++ local init
++ '[' scratch = pretrained ']'
++ sentiment --threads 2 train --data ../sentiment-work/sst --out ../sentiment-work/runs/scratch-a-s17 --kind scratch --seed 17 --lr .002 --dropout .15 --epochs 10 --batch 64 --max-len 48 --patience 3
+scratch-a-s17 epoch=1 dev_acc=0.5413 dev_macro_f1=0.4590 train_s=5.21
+scratch-a-s17 epoch=2 dev_acc=0.7225 dev_macro_f1=0.7219 train_s=5.18
+scratch-a-s17 epoch=3 dev_acc=0.7569 dev_macro_f1=0.7568 train_s=5.45
+scratch-a-s17 epoch=4 dev_acc=0.7339 dev_macro_f1=0.7339 train_s=5.06
+scratch-a-s17 epoch=5 dev_acc=0.7615 dev_macro_f1=0.7614 train_s=5.56
+scratch-a-s17 epoch=6 dev_acc=0.7638 dev_macro_f1=0.7637 train_s=15.41
+scratch-a-s17 epoch=7 dev_acc=0.7511 dev_macro_f1=0.7502 train_s=5.37
+scratch-a-s17 epoch=8 dev_acc=0.7729 dev_macro_f1=0.7728 train_s=6.23
+scratch-a-s17 epoch=9 dev_acc=0.7741 dev_macro_f1=0.7739 train_s=5.07
+scratch-a-s17 epoch=10 dev_acc=0.7672 dev_macro_f1=0.7670 train_s=5.33
++ fit scratch scratch-b-s17 17 .001 .25 10
++ local kind=scratch id=scratch-b-s17 seed=17 lr=.001 drop=.25 epochs=10
++ init=()
++ local init
++ '[' scratch = pretrained ']'
++ sentiment --threads 2 train --data ../sentiment-work/sst --out ../sentiment-work/runs/scratch-b-s17 --kind scratch --seed 17 --lr .001 --dropout .25 --epochs 10 --batch 64 --max-len 48 --patience 3
+scratch-b-s17 epoch=1 dev_acc=0.5757 dev_macro_f1=0.5237 train_s=5.59
+scratch-b-s17 epoch=2 dev_acc=0.6778 dev_macro_f1=0.6758 train_s=5.03
+scratch-b-s17 epoch=3 dev_acc=0.7053 dev_macro_f1=0.7053 train_s=5.35
+scratch-b-s17 epoch=4 dev_acc=0.7087 dev_macro_f1=0.7071 train_s=5.27
+scratch-b-s17 epoch=5 dev_acc=0.7271 dev_macro_f1=0.7251 train_s=5.39
+scratch-b-s17 epoch=6 dev_acc=0.7225 dev_macro_f1=0.7210 train_s=5.74
+scratch-b-s17 epoch=7 dev_acc=0.7397 dev_macro_f1=0.7396 train_s=5.45
+scratch-b-s17 epoch=8 dev_acc=0.7271 dev_macro_f1=0.7250 train_s=5.44
+scratch-b-s17 epoch=9 dev_acc=0.7328 dev_macro_f1=0.7270 train_s=5.11
+scratch-b-s17 epoch=10 dev_acc=0.7489 dev_macro_f1=0.7482 train_s=5.50
++ phase=pilot-pretrained
++ W=../sentiment-work
++ D=../sentiment-work/sst
++ R=../sentiment-work/runs
++ B=../sentiment-work/bert
++ case "$phase" in
++ fit pretrained pretrained-a-s17 17 .0005 .10 8
++ local kind=pretrained id=pretrained-a-s17 seed=17 lr=.0005 drop=.10 epochs=8
++ init=()
++ local init
++ '[' pretrained = pretrained ']'
++ init=(--bert "$B")
++ sentiment --threads 2 train --data ../sentiment-work/sst --out ../sentiment-work/runs/pretrained-a-s17 --kind pretrained --bert ../sentiment-work/bert --seed 17 --lr .0005 --dropout .10 --epochs 8 --batch 64 --max-len 48 --patience 3
+Some weights of BertForSequenceClassification were not initialized from the model checkpoint at ../sentiment-work/bert and are newly initialized: ['classifier.bias', 'classifier.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+pretrained-a-s17 epoch=1 dev_acc=0.7982 dev_macro_f1=0.7981 train_s=10.15
+pretrained-a-s17 epoch=2 dev_acc=0.8165 dev_macro_f1=0.8164 train_s=9.33
+pretrained-a-s17 epoch=3 dev_acc=0.7913 dev_macro_f1=0.7905 train_s=14.08
+pretrained-a-s17 epoch=4 dev_acc=0.7833 dev_macro_f1=0.7803 train_s=10.46
+pretrained-a-s17 epoch=5 dev_acc=0.7993 dev_macro_f1=0.7992 train_s=23.53
++ fit pretrained pretrained-b-s17 17 .0002 .20 8
++ local kind=pretrained id=pretrained-b-s17 seed=17 lr=.0002 drop=.20 epochs=8
++ init=()
++ local init
++ '[' pretrained = pretrained ']'
++ init=(--bert "$B")
++ sentiment --threads 2 train --data ../sentiment-work/sst --out ../sentiment-work/runs/pretrained-b-s17 --kind pretrained --bert ../sentiment-work/bert --seed 17 --lr .0002 --dropout .20 --epochs 8 --batch 64 --max-len 48 --patience 3
+Some weights of BertForSequenceClassification were not initialized from the model checkpoint at ../sentiment-work/bert and are newly initialized: ['classifier.bias', 'classifier.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+pretrained-b-s17 epoch=1 dev_acc=0.7511 dev_macro_f1=0.7480 train_s=15.12
+pretrained-b-s17 epoch=2 dev_acc=0.7970 dev_macro_f1=0.7969 train_s=15.45
+pretrained-b-s17 epoch=3 dev_acc=0.7970 dev_macro_f1=0.7970 train_s=15.59
+pretrained-b-s17 epoch=4 dev_acc=0.8016 dev_macro_f1=0.8012 train_s=11.04
+pretrained-b-s17 epoch=5 dev_acc=0.8096 dev_macro_f1=0.8096 train_s=11.63
+pretrained-b-s17 epoch=6 dev_acc=0.8085 dev_macro_f1=0.8083 train_s=10.67
+pretrained-b-s17 epoch=7 dev_acc=0.7970 dev_macro_f1=0.7968 train_s=10.41
+pretrained-b-s17 epoch=8 dev_acc=0.8039 dev_macro_f1=0.8039 train_s=10.26
++ phase=replicate
++ W=../sentiment-work
++ D=../sentiment-work/sst
++ R=../sentiment-work/runs
++ B=../sentiment-work/bert
++ case "$phase" in
++ for kind in scratch pretrained
++ read -r name lr drop epochs
+++ python - ../sentiment-work/runs scratch
++ for seed in 29 43
++ fit scratch scratch-a-s29 29 0.002 0.15 10
++ local kind=scratch id=scratch-a-s29 seed=29 lr=0.002 drop=0.15 epochs=10
++ init=()
++ local init
++ '[' scratch = pretrained ']'
++ sentiment --threads 2 train --data ../sentiment-work/sst --out ../sentiment-work/runs/scratch-a-s29 --kind scratch --seed 29 --lr 0.002 --dropout 0.15 --epochs 10 --batch 64 --max-len 48 --patience 3
+scratch-a-s29 epoch=1 dev_acc=0.6502 dev_macro_f1=0.6488 train_s=6.92
+scratch-a-s29 epoch=2 dev_acc=0.6835 dev_macro_f1=0.6727 train_s=6.02
+scratch-a-s29 epoch=3 dev_acc=0.7385 dev_macro_f1=0.7380 train_s=5.94
+scratch-a-s29 epoch=4 dev_acc=0.7305 dev_macro_f1=0.7270 train_s=5.22
+scratch-a-s29 epoch=5 dev_acc=0.7683 dev_macro_f1=0.7683 train_s=5.53
+scratch-a-s29 epoch=6 dev_acc=0.7454 dev_macro_f1=0.7420 train_s=5.64
+scratch-a-s29 epoch=7 dev_acc=0.7534 dev_macro_f1=0.7529 train_s=5.20
+scratch-a-s29 epoch=8 dev_acc=0.7534 dev_macro_f1=0.7530 train_s=5.01
++ for seed in 29 43
++ fit scratch scratch-a-s43 43 0.002 0.15 10
++ local kind=scratch id=scratch-a-s43 seed=43 lr=0.002 drop=0.15 epochs=10
++ init=()
++ local init
++ '[' scratch = pretrained ']'
++ sentiment --threads 2 train --data ../sentiment-work/sst --out ../sentiment-work/runs/scratch-a-s43 --kind scratch --seed 43 --lr 0.002 --dropout 0.15 --epochs 10 --batch 64 --max-len 48 --patience 3
+scratch-a-s43 epoch=1 dev_acc=0.6479 dev_macro_f1=0.6479 train_s=5.29
+scratch-a-s43 epoch=2 dev_acc=0.6984 dev_macro_f1=0.6914 train_s=5.33
+scratch-a-s43 epoch=3 dev_acc=0.7534 dev_macro_f1=0.7531 train_s=5.49
+scratch-a-s43 epoch=4 dev_acc=0.7408 dev_macro_f1=0.7384 train_s=5.21
+scratch-a-s43 epoch=5 dev_acc=0.7443 dev_macro_f1=0.7443 train_s=5.12
+scratch-a-s43 epoch=6 dev_acc=0.7385 dev_macro_f1=0.7363 train_s=5.40
++ for kind in scratch pretrained
++ read -r name lr drop epochs
+++ python - ../sentiment-work/runs pretrained
++ for seed in 29 43
++ fit pretrained pretrained-a-s29 29 0.0005 0.1 8
++ local kind=pretrained id=pretrained-a-s29 seed=29 lr=0.0005 drop=0.1 epochs=8
++ init=()
++ local init
++ '[' pretrained = pretrained ']'
++ init=(--bert "$B")
++ sentiment --threads 2 train --data ../sentiment-work/sst --out ../sentiment-work/runs/pretrained-a-s29 --kind pretrained --bert ../sentiment-work/bert --seed 29 --lr 0.0005 --dropout 0.1 --epochs 8 --batch 64 --max-len 48 --patience 3
+Some weights of BertForSequenceClassification were not initialized from the model checkpoint at ../sentiment-work/bert and are newly initialized: ['classifier.bias', 'classifier.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+pretrained-a-s29 epoch=1 dev_acc=0.7511 dev_macro_f1=0.7417 train_s=10.69
+pretrained-a-s29 epoch=2 dev_acc=0.8096 dev_macro_f1=0.8096 train_s=9.23
+pretrained-a-s29 epoch=3 dev_acc=0.7821 dev_macro_f1=0.7809 train_s=8.33
+pretrained-a-s29 epoch=4 dev_acc=0.7936 dev_macro_f1=0.7934 train_s=9.04
+pretrained-a-s29 epoch=5 dev_acc=0.7970 dev_macro_f1=0.7968 train_s=9.43
++ for seed in 29 43
++ fit pretrained pretrained-a-s43 43 0.0005 0.1 8
++ local kind=pretrained id=pretrained-a-s43 seed=43 lr=0.0005 drop=0.1 epochs=8
++ init=()
++ local init
++ '[' pretrained = pretrained ']'
++ init=(--bert "$B")
++ sentiment --threads 2 train --data ../sentiment-work/sst --out ../sentiment-work/runs/pretrained-a-s43 --kind pretrained --bert ../sentiment-work/bert --seed 43 --lr 0.0005 --dropout 0.1 --epochs 8 --batch 64 --max-len 48 --patience 3
+Some weights of BertForSequenceClassification were not initialized from the model checkpoint at ../sentiment-work/bert and are newly initialized: ['classifier.bias', 'classifier.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+pretrained-a-s43 epoch=1 dev_acc=0.7947 dev_macro_f1=0.7947 train_s=10.30
+pretrained-a-s43 epoch=2 dev_acc=0.8108 dev_macro_f1=0.8107 train_s=9.89
+pretrained-a-s43 epoch=3 dev_acc=0.8131 dev_macro_f1=0.8130 train_s=9.93
+pretrained-a-s43 epoch=4 dev_acc=0.8016 dev_macro_f1=0.8014 train_s=10.07
+pretrained-a-s43 epoch=5 dev_acc=0.7844 dev_macro_f1=0.7823 train_s=10.19
+pretrained-a-s43 epoch=6 dev_acc=0.7867 dev_macro_f1=0.7866 train_s=9.76
