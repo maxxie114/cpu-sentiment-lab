@@ -1,0 +1,24 @@
+503: 12 extra lexical SGD steps, 5,082 task updates, 8 linked records, 25 matched trace hashes; 1078.065948 s charged
+509: 12 extra lexical SGD steps, 5,082 task updates, 8 linked records, 25 matched trace hashes; 1099.703458 s charged
+2 of 3 seeds. This verifies public metadata, not private payloads or accuracy.
+test_alignment_math (test_prime_training.TrainingEvidence) ... ok
+test_changed_log (test_prime_training.TrainingEvidence) ... ok
+test_changed_priming_log (test_prime_training.TrainingEvidence) ... ok
+test_changed_protocol (test_prime_training.TrainingEvidence) ... ok
+test_clock_carry (test_prime_training.TrainingEvidence) ... ok
+test_faked_record (test_prime_training.TrainingEvidence) ... ok
+test_first_seed (test_prime_training.TrainingEvidence) ... ok
+test_missing_alignment (test_prime_training.TrainingEvidence) ... ok
+test_missing_export (test_prime_training.TrainingEvidence) ... ok
+test_missing_window (test_prime_training.TrainingEvidence) ... ok
+test_omitted_non_saved_prefix (test_prime_training.TrainingEvidence) ... ok
+test_second_seed (test_prime_training.TrainingEvidence) ... ok
+test_skipped_checkpoint (test_prime_training.TrainingEvidence) ... ok
+test_swapped_rng (test_prime_training.TrainingEvidence) ... ok
+test_target_must_be_independent (test_prime_training.TrainingEvidence) ... ok
+test_training_and_control_must_differ (test_prime_training.TrainingEvidence) ... ok
+
+----------------------------------------------------------------------
+Ran 16 tests in 0.014s
+
+OK
