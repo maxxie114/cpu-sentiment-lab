@@ -1,0 +1,84 @@
+{
+  "freeze_sha256": "5541879ea59b24295685c44523074db4e557c1979823788b8797dd6fbe9f063f",
+  "split": "original repeatedly reused SST dev",
+  "primary": "binary accuracy",
+  "results": {
+    "old-461": {
+      "name": "old-461",
+      "n": 872,
+      "correct": 730,
+      "accuracy": 0.8371559381484985,
+      "cross_entropy": 0.5925374627113342,
+      "model_sha256": "56b3c457fa647d366443dfcd8b4e47ac2ecdfff8529c4f0f6cf245b539cdf14b",
+      "dev_rows_sha256": "afdac0539efed194fef3b65cd6e9f62e1b1f2227f92f63bbe4f6ee839bc89b7f",
+      "final_correct": 734,
+      "final_accuracy": 0.8417431116104126
+    },
+    "broad-461": {
+      "name": "broad-461",
+      "n": 872,
+      "correct": 730,
+      "accuracy": 0.8371559381484985,
+      "cross_entropy": 0.5871438980102539,
+      "model_sha256": "b4ed03e0958ea7e7214fd2c9b8733239880585acd2d90c0881dfd3b75987b3b9",
+      "dev_rows_sha256": "afdac0539efed194fef3b65cd6e9f62e1b1f2227f92f63bbe4f6ee839bc89b7f",
+      "final_correct": 730,
+      "final_accuracy": 0.8371559381484985
+    },
+    "old-467": {
+      "name": "old-467",
+      "n": 872,
+      "correct": 734,
+      "accuracy": 0.8417431116104126,
+      "cross_entropy": 0.5839717984199524,
+      "model_sha256": "08d02cdf475ade92c81507aea180fdb3589510c8c584a0440e6ba63ec0a0d43d",
+      "dev_rows_sha256": "afdac0539efed194fef3b65cd6e9f62e1b1f2227f92f63bbe4f6ee839bc89b7f",
+      "final_correct": 734,
+      "final_accuracy": 0.8417431116104126
+    },
+    "broad-467": {
+      "name": "broad-467",
+      "n": 872,
+      "correct": 734,
+      "accuracy": 0.8417431116104126,
+      "cross_entropy": 0.5831092596054077,
+      "model_sha256": "538406c7168dee48e38beb2d8e4986eb0d3300653b3f01541425446c1e4dee95",
+      "dev_rows_sha256": "afdac0539efed194fef3b65cd6e9f62e1b1f2227f92f63bbe4f6ee839bc89b7f",
+      "final_correct": 735,
+      "final_accuracy": 0.8428899049758911
+    }
+  },
+  "paired": [
+    {
+      "name": "old-461",
+      "average_minus_final": -0.0045871559633027525,
+      "corrected": 2,
+      "newly_wrong": 6
+    },
+    {
+      "name": "broad-461",
+      "average_minus_final": 0.0,
+      "corrected": 2,
+      "newly_wrong": 2
+    },
+    {
+      "name": "old-467",
+      "average_minus_final": 0.0,
+      "corrected": 1,
+      "newly_wrong": 1
+    },
+    {
+      "name": "broad-467",
+      "average_minus_final": -0.0011467889908256881,
+      "corrected": 1,
+      "newly_wrong": 2
+    }
+  ],
+  "primary_mean_average_minus_final": -0.0014334862385321102,
+  "paired_group_bootstrap_95": [
+    -0.0037270642201834864,
+    0.0005733944954128441
+  ],
+  "caveat": "Two-checkpoint average, no new training; adaptive reused dev, four correlated continuations; not independent validation.",
+  "original_test_opened": false
+}

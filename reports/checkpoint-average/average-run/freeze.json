@@ -1,0 +1,73 @@
+{
+  "adaptive_after_prior_dev": true,
+  "arms": [
+    {
+      "arm": "old",
+      "bundle_sha256": {
+        "model.json": "ac5e66ae6b79d2236bf2f9891a0f39ee594984f2fdce574bea2c5615caf5c28c",
+        "model.safetensors": "56b3c457fa647d366443dfcd8b4e47ac2ecdfff8529c4f0f6cf245b539cdf14b",
+        "vocab.txt": "07eced375cec144d27c900241f3e339478dec958f92fddbc551f295c992038a3"
+      },
+      "peak_process_rss_mib": 778.37,
+      "protocol_sha256": "1fd276c8f691440f44811c0c8df1b19062f4df46f98040544c61dad4b9930b47",
+      "seconds": 0.9673778220003442,
+      "seed": 461,
+      "source_steps": [
+        16,
+        24
+      ]
+    },
+    {
+      "arm": "broad",
+      "bundle_sha256": {
+        "model.json": "48f726a65ad1a905af61f321ccad743f2d3f738c54d47fd8173d5acf5975fff5",
+        "model.safetensors": "b4ed03e0958ea7e7214fd2c9b8733239880585acd2d90c0881dfd3b75987b3b9",
+        "vocab.txt": "07eced375cec144d27c900241f3e339478dec958f92fddbc551f295c992038a3"
+      },
+      "peak_process_rss_mib": 874.61,
+      "protocol_sha256": "1fd276c8f691440f44811c0c8df1b19062f4df46f98040544c61dad4b9930b47",
+      "seconds": 0.7191508479991171,
+      "seed": 461,
+      "source_steps": [
+        16,
+        24
+      ]
+    },
+    {
+      "arm": "old",
+      "bundle_sha256": {
+        "model.json": "6a872a3403b215ff4fa7da62ba12cfb92de2ba2f236ce6362eaf5b8082fa84c9",
+        "model.safetensors": "08d02cdf475ade92c81507aea180fdb3589510c8c584a0440e6ba63ec0a0d43d",
+        "vocab.txt": "07eced375cec144d27c900241f3e339478dec958f92fddbc551f295c992038a3"
+      },
+      "peak_process_rss_mib": 994.43,
+      "protocol_sha256": "1fd276c8f691440f44811c0c8df1b19062f4df46f98040544c61dad4b9930b47",
+      "seconds": 0.7400248529993405,
+      "seed": 467,
+      "source_steps": [
+        16,
+        24
+      ]
+    },
+    {
+      "arm": "broad",
+      "bundle_sha256": {
+        "model.json": "cfcb55a3ce9b8f2d6ca2caea639d7f03985df9a57ec8dd4fb13eba1b8ef12019",
+        "model.safetensors": "538406c7168dee48e38beb2d8e4986eb0d3300653b3f01541425446c1e4dee95",
+        "vocab.txt": "07eced375cec144d27c900241f3e339478dec958f92fddbc551f295c992038a3"
+      },
+      "peak_process_rss_mib": 1053.98,
+      "protocol_sha256": "1fd276c8f691440f44811c0c8df1b19062f4df46f98040544c61dad4b9930b47",
+      "seconds": 0.74668897400079,
+      "seed": 467,
+      "source_steps": [
+        16,
+        24
+      ]
+    }
+  ],
+  "independent_evaluation_nominee": "unchanged seed201",
+  "original_test_opened": false,
+  "primary": "mean average-minus-final binary accuracy across four continuations",
+  "protocol_sha256": "1fd276c8f691440f44811c0c8df1b19062f4df46f98040544c61dad4b9930b47"
+}
