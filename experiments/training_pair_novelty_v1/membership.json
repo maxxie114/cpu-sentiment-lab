@@ -1,0 +1,333 @@
+{
+  "folds": {
+    "1": {
+      "empty": 0,
+      "groups": {
+        "balanced": {
+          "higher": {
+            "eligible": 327,
+            "length_profile": "aac75753e516e08b16d258aa673eaa9140e37e43731ae7ad5af34e4841eb6bea",
+            "mean_absent": 0.4303667531171821,
+            "member_hash": "1a5f6b85860829777395905a7944d2a912e2cb721eba4fd9211ee4ed079dd0a2",
+            "n": 327,
+            "no_pair": 0,
+            "pair_positions": 6298,
+            "tokens": 6625,
+            "unseen_pairs": 2625,
+            "unseen_unigram_positions": 0,
+            "unseen_unigram_roots": 0
+          },
+          "lower": {
+            "eligible": 327,
+            "length_profile": "aac75753e516e08b16d258aa673eaa9140e37e43731ae7ad5af34e4841eb6bea",
+            "mean_absent": 0.17558033057106515,
+            "member_hash": "a1bb36847f7aaa85af0da7806156f63f85ef605ae877b27c1db02a0bc8ee691d",
+            "n": 327,
+            "no_pair": 0,
+            "pair_positions": 6298,
+            "tokens": 6625,
+            "unseen_pairs": 1191,
+            "unseen_unigram_positions": 0,
+            "unseen_unigram_roots": 0
+          }
+        },
+        "full": {
+          "higher": {
+            "eligible": 341,
+            "length_profile": "c228bec9d711694af4fbe752d0ffef793fd22a00819bb6d9771953774cdbe718",
+            "mean_absent": 0.4430521525916233,
+            "member_hash": "fe057e6b3cdb198607aaa6711d11706dd95753fed968764b37717550f15d810a",
+            "n": 622,
+            "no_pair": 0,
+            "pair_positions": 14325,
+            "tokens": 14947,
+            "unseen_pairs": 6224,
+            "unseen_unigram_positions": 443,
+            "unseen_unigram_roots": 281
+          },
+          "lower": {
+            "eligible": 535,
+            "length_profile": "06f893692301be32f8ff8f74eeb5d7c4fbd6103672b35f3b1ddf7bf3349b6e4f",
+            "mean_absent": 0.18296079905108384,
+            "member_hash": "12f183e3d97d09ca322c1be481cfc221a3857f79ee7117834815fdc2b2197c32",
+            "n": 622,
+            "no_pair": 0,
+            "pair_positions": 12905,
+            "tokens": 13527,
+            "unseen_pairs": 2527,
+            "unseen_unigram_positions": 100,
+            "unseen_unigram_roots": 87
+          }
+        }
+      },
+      "pairs": 67245,
+      "roster": {
+        "additional_exclusions": 2,
+        "fit": 56718,
+        "fit_hash": "d7eca3e517f9aa4e0a2b443f70a13cd57e6b0be0a6d233912c1d5c36d1ea7554",
+        "queries": 1244,
+        "query_hash": "d45a6596b11a2990042f705ec2216d4c6f5237b6e710e5ba3c745acef43413d0"
+      },
+      "tie": {
+        "first_lower": "5/16",
+        "higher_at_edge": 2,
+        "last_higher": "5/16",
+        "lower_at_edge": 10
+      },
+      "unknown_binary": 9280,
+      "vocabulary": "6678cdece24a04d434fb6fdef4f58c6c3c0f97ab7fe1e434959a9f4d85e3f66b",
+      "words": 11043
+    },
+    "2": {
+      "empty": 0,
+      "groups": {
+        "balanced": {
+          "higher": {
+            "eligible": 303,
+            "length_profile": "88ac7071ebf5cb002fd7823150221888c9cf92f0dbb12a500daafce944d0f8a0",
+            "mean_absent": 0.43778667882965394,
+            "member_hash": "74ca5f9b054f94c6fc79563fa0ee7921532418bdfa09043ed1503d42487f2ab8",
+            "n": 303,
+            "no_pair": 0,
+            "pair_positions": 5699,
+            "tokens": 6002,
+            "unseen_pairs": 2436,
+            "unseen_unigram_positions": 0,
+            "unseen_unigram_roots": 0
+          },
+          "lower": {
+            "eligible": 303,
+            "length_profile": "88ac7071ebf5cb002fd7823150221888c9cf92f0dbb12a500daafce944d0f8a0",
+            "mean_absent": 0.19427003355800956,
+            "member_hash": "bf7a943eff457dbd995b92d22b5d1fd4034b2ce1395286c9320d23c6d55afb0f",
+            "n": 303,
+            "no_pair": 0,
+            "pair_positions": 5699,
+            "tokens": 6002,
+            "unseen_pairs": 1161,
+            "unseen_unigram_positions": 0,
+            "unseen_unigram_roots": 0
+          }
+        },
+        "full": {
+          "higher": {
+            "eligible": 317,
+            "length_profile": "3402fb9ec2832847049b97d5a20c36959dfd1579cae33a30100b6c4f5f6951bb",
+            "mean_absent": 0.45517831464091657,
+            "member_hash": "f65da66df26df548f00ec3ce8f3f2353c8c28539a77e1fca9bc4986198be81a6",
+            "n": 602,
+            "no_pair": 0,
+            "pair_positions": 13569,
+            "tokens": 14171,
+            "unseen_pairs": 6060,
+            "unseen_unigram_positions": 447,
+            "unseen_unigram_roots": 285
+          },
+          "lower": {
+            "eligible": 505,
+            "length_profile": "2fd8ae9b941c8b04cf8611fb761873709c33fc67159aa60f2d27f2cb454110ab",
+            "mean_absent": 0.19961121200074985,
+            "member_hash": "fdefe3000611c5549242bf1c2cd892ca31e14988d70a39326958e98d5e8023b0",
+            "n": 603,
+            "no_pair": 0,
+            "pair_positions": 12553,
+            "tokens": 13156,
+            "unseen_pairs": 2641,
+            "unseen_unigram_positions": 109,
+            "unseen_unigram_roots": 98
+          }
+        }
+      },
+      "pairs": 67310,
+      "roster": {
+        "additional_exclusions": 2,
+        "fit": 57225,
+        "fit_hash": "8be31f17365ac8304b37f34ef26e8ae3329a5d7c03bf246ddba42955cd07125a",
+        "queries": 1205,
+        "query_hash": "383acdccab5017a069fd648cf01ed161db52c9b95214c26143869e512fa83cb6"
+      },
+      "tie": {
+        "first_lower": "1/3",
+        "higher_at_edge": 37,
+        "last_higher": "1/3",
+        "lower_at_edge": 17
+      },
+      "unknown_binary": 9236,
+      "vocabulary": "d22aa347982b1c74db88ace928a71701bff70de5c414fd83bdf42f505a77d4b7",
+      "words": 11031
+    },
+    "3": {
+      "empty": 0,
+      "groups": {
+        "balanced": {
+          "higher": {
+            "eligible": 288,
+            "length_profile": "3f47c3af144ad52b2b2f427cd83845ac6aa4f0cb751d5f40948100ad24e501fc",
+            "mean_absent": 0.4162295693313798,
+            "member_hash": "488da44e3c14c86b45183e90b24458ed84a162755798928d997515927c8e0e5c",
+            "n": 288,
+            "no_pair": 0,
+            "pair_positions": 5837,
+            "tokens": 6125,
+            "unseen_pairs": 2401,
+            "unseen_unigram_positions": 0,
+            "unseen_unigram_roots": 0
+          },
+          "lower": {
+            "eligible": 288,
+            "length_profile": "3f47c3af144ad52b2b2f427cd83845ac6aa4f0cb751d5f40948100ad24e501fc",
+            "mean_absent": 0.17218322340144043,
+            "member_hash": "71ddd610be75198ff0fd7651a22dc244dc19cd5d74032b0529d776b47c5a9686",
+            "n": 288,
+            "no_pair": 0,
+            "pair_positions": 5837,
+            "tokens": 6125,
+            "unseen_pairs": 1047,
+            "unseen_unigram_positions": 0,
+            "unseen_unigram_roots": 0
+          }
+        },
+        "full": {
+          "higher": {
+            "eligible": 303,
+            "length_profile": "c147f8f441cf116a6d5fb89f2b26d1cf4d2d2f0d0c0204f879dd277563f6a584",
+            "mean_absent": 0.4426536246017573,
+            "member_hash": "2906bfc27562192d26f42133698d48751bea66693252ae37e11ac5abf78394ba",
+            "n": 605,
+            "no_pair": 0,
+            "pair_positions": 14343,
+            "tokens": 14948,
+            "unseen_pairs": 6269,
+            "unseen_unigram_positions": 460,
+            "unseen_unigram_roots": 302
+          },
+          "lower": {
+            "eligible": 524,
+            "length_profile": "04f37a621205748042e021bcd104d7209567ee7da59b0e5fd06b4eb0d07766d4",
+            "mean_absent": 0.18630172141743276,
+            "member_hash": "09dc8737af880a6d7658b6d6ce2dc75979e0fa83bfc45e3378916e6f6bdb4791",
+            "n": 604,
+            "no_pair": 0,
+            "pair_positions": 12945,
+            "tokens": 13549,
+            "unseen_pairs": 2516,
+            "unseen_unigram_positions": 93,
+            "unseen_unigram_roots": 80
+          }
+        }
+      },
+      "pairs": 67191,
+      "roster": {
+        "additional_exclusions": 1,
+        "fit": 56964,
+        "fit_hash": "86d7b83d54ac94422e380d16298ab5e39ffe963fec129c6bf57e09922e0d6634",
+        "queries": 1209,
+        "query_hash": "a6d97712859eeccad9b311a133f2d86d26f5336483112861930dd1ae0f37ef4b"
+      },
+      "tie": {
+        "first_lower": "1/3",
+        "higher_at_edge": 58,
+        "last_higher": "1/3",
+        "lower_at_edge": 1
+      },
+      "unknown_binary": 9327,
+      "vocabulary": "47ec3abc2109f31056d9ee8f9c424ca966cd0fde32b36d495f1b9c45edc90282",
+      "words": 11034
+    },
+    "4": {
+      "empty": 0,
+      "groups": {
+        "balanced": {
+          "higher": {
+            "eligible": 299,
+            "length_profile": "f61e4ab9db2d90ab9cc8ead56900a22c78c0100cb7a205dbca361a986eb9efa4",
+            "mean_absent": 0.4267491476149883,
+            "member_hash": "60facf71867b2de9681d978b9b51b4ba75a4b78f9d9ab9b6cb07a49486ab2c8f",
+            "n": 299,
+            "no_pair": 0,
+            "pair_positions": 5937,
+            "tokens": 6236,
+            "unseen_pairs": 2425,
+            "unseen_unigram_positions": 0,
+            "unseen_unigram_roots": 0
+          },
+          "lower": {
+            "eligible": 299,
+            "length_profile": "f61e4ab9db2d90ab9cc8ead56900a22c78c0100cb7a205dbca361a986eb9efa4",
+            "mean_absent": 0.18103039451616684,
+            "member_hash": "1656afd40a7152b7ae66e3ac2c147442a6ad1a1c1db8d812008bf68479702170",
+            "n": 299,
+            "no_pair": 0,
+            "pair_positions": 5937,
+            "tokens": 6236,
+            "unseen_pairs": 1130,
+            "unseen_unigram_positions": 0,
+            "unseen_unigram_roots": 0
+          }
+        },
+        "full": {
+          "higher": {
+            "eligible": 325,
+            "length_profile": "da9c934b8426d2981b81661bda39c9ecf3b27018e4290f418ef6dea63445e5d8",
+            "mean_absent": 0.4391047032608718,
+            "member_hash": "962398a740337ab21381afdb7f2af5451860d7394b59f4892cb0b88da51296dc",
+            "n": 607,
+            "no_pair": 0,
+            "pair_positions": 14509,
+            "tokens": 15116,
+            "unseen_pairs": 6225,
+            "unseen_unigram_positions": 442,
+            "unseen_unigram_roots": 282
+          },
+          "lower": {
+            "eligible": 524,
+            "length_profile": "524dac20af337da7fc610e8d0b23d66556d600831b78317922cb4036fd29f607",
+            "mean_absent": 0.18707515801742752,
+            "member_hash": "5193048b40aa7a5aceb4670f3fdb7f086958c33f6ae2a991aa96912d2cb67a82",
+            "n": 607,
+            "no_pair": 0,
+            "pair_positions": 12228,
+            "tokens": 12835,
+            "unseen_pairs": 2408,
+            "unseen_unigram_positions": 91,
+            "unseen_unigram_roots": 83
+          }
+        }
+      },
+      "pairs": 67356,
+      "roster": {
+        "additional_exclusions": 1,
+        "fit": 56863,
+        "fit_hash": "053cd54c2b9681772e17e0012225684ede335411f1ad6bc8bb6004168224b461",
+        "queries": 1214,
+        "query_hash": "c466591286f8290fcc9f5e17ab222f86b754b49344e6d84edbeb71ec969c5e58"
+      },
+      "tie": {
+        "first_lower": "8/25",
+        "higher_at_edge": 1,
+        "last_higher": "8/25",
+        "lower_at_edge": 5
+      },
+      "unknown_binary": 9142,
+      "vocabulary": "530ec34fc375d52ff35a85d8413e890047fc5e3c7875b1a8dbab60707bfce4da",
+      "words": 11045
+    }
+  },
+  "lineage": {
+    "lexical": {
+      "audit": "b656b81f93c838c978d88b00e6e8c0583cdfead72a765fc675a7126e50cefcad",
+      "freeze": "3c40e6d4ed1a2b565f81e28b617675e5b4d5783eb117bc6f632cc241b146ccfc",
+      "protocol": "fcfa8483d10b61a1a5f4c8441092a66e14759283421f2ecf26b3860d14ac50ba",
+      "report": "8f6685e484272344b9611c01e0f5d579674b5bbb4500e302bdeefff03c11e3e3"
+    },
+    "students": {
+      "audit": "35c3e4ee44fdac4a5e299acbb1c041b8ebf5f72f1d0b6de75f7420d416b524f9",
+      "freeze": "fb9475b4da08dc02851858b1604bdd59930086545aadff81c4015857ade9f5f6",
+      "protocol": "bc9a2cf4ea53541438ac6e68b215b675f31bb201618dc1bd537a4cc33b2cc89f",
+      "report": "fc761152d7ef6cdc0f7f84c9cb181fcd545fe83d4326dbecc40d8a0b243593c7"
+    }
+  },
+  "plan": "1cf387c9d4631dd4d60815ae44491e946216c3e9de4df6f57211ef46a4689a16",
+  "source": "c2e8b111119bf97aa43bd7f8b8dc8b3a6bbbb7f7050a15f8066ac3f82e67db80",
+  "sparse": "0473f604b89b8972b08ddff0a65a468be4aefcdd027ef8e3f7f077d6062741fe"
+}

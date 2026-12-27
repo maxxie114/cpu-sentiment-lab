@@ -1,0 +1,56 @@
+Verified 4,872 distinct roots, 24 endpoints, 29,232 cached decisions, six paired intervals and all 36 public numerical rows.
+PR53 purges, PR63 lexical dictionary commitments and PR67 student counts, losses and paired switches agree.
+Ordinary net changes (less / more familiar) 71 30 difference (pp) 0.8415 [-0.2668, 1.9499]
+Rotation net changes (less / more familiar) 105 34 difference (pp) 1.4573 [0.2874, 2.6273]
+Matched sensitivity per half: 1217 roots; no new training or prediction.
+test_duplicate_index (test_census.Data) ... ok
+test_no_cross_boundary (test_census.Data) ... ok
+test_one_piece (test_census.Data) ... ok
+test_order (test_census.Data) ... ok
+test_purge_floor (test_census.Data) ... ok
+test_repetition (test_census.Data) ... ok
+test_strict_balance (test_census.Data) ... ok
+test_tamper (test_census.Data) ... ok
+test_tied_boundary (test_census.Data) ... ok
+test_unseen_token (test_census.Data) ... ok
+test_corrupt_row (test_operator.TestOperator) ... ok
+test_interaction_sign (test_operator.TestOperator) ... ok
+test_numerical_agreement (test_operator.TestOperator) ... ok
+test_same_start_pair (test_operator.TestOperator) ... ok
+test_scalar (test_operator.TestOperator) ... ok
+test_strict_tie (test_operator.TestOperator) ... ok
+test_unequal (test_operator.TestOperator) ... ok
+test_bad_mass (test_pairs.ExactLaws) ... ok
+test_between (test_pairs.ExactLaws) ... ok
+test_cancellation (test_pairs.ExactLaws) ... ok
+test_independent (test_pairs.ExactLaws) ... ok
+test_preserve_groups (test_pairs.ExactLaws) ... ok
+test_anon (test_pairs.Public) ... ok
+test_bad_sign (test_pairs.Public) ... ok
+test_both (test_pairs.Public) ... ok
+test_change_bounds (test_pairs.Public) ... ok
+test_counts_ledger (test_pairs.Public) ... ok
+test_equal_denominators (test_pairs.Public) ... ok
+test_equal_length (test_pairs.Public) ... ok
+test_extra_positions (test_pairs.Public) ... ok
+test_half_size (test_pairs.Public) ... ok
+test_inclusion (test_pairs.Public) ... ok
+test_incomplete_external (test_pairs.Public) ... ok
+test_invalid_joint (test_pairs.Public) ... ok
+test_loss_bound (test_pairs.Public) ... ok
+test_missing_row (test_pairs.Public) ... ok
+test_other_split (test_pairs.Public) ... ok
+test_plan_commitment (test_pairs.Public) ... ok
+test_preserve_unigrams (test_pairs.Public) ... ok
+test_wrong_boundary (test_pairs.Public) ... ok
+test_wrong_count (test_pairs.Public) ... ok
+test_wrong_fraction (test_pairs.Public) ... ok
+
+----------------------------------------------------------------------
+Ran 42 tests in 1.524s
+
+OK
+Verified 4,872 distinct roots, 24 endpoints, 29,232 cached decisions, six paired intervals and all 36 public numerical rows.
+Ordinary net changes (less / more familiar) 71 30 difference (pp) 0.8415 [-0.2668, 1.9499]
+Rotation net changes (less / more familiar) 105 34 difference (pp) 1.4573 [0.2874, 2.6273]
+Matched sensitivity per half: 1217 roots; no new training or prediction.
