@@ -1,0 +1,16 @@
+# Parent-centered clause comparison | prospective source lock
+
+**Do the two continuations retain a useful difference after removing the movement they share?** For each of two shuffles, move the midpoint of its full and null endpoints back to the unchanged parent, keeping their separation fixed. Evaluate the positive direction against the parent first, not just against the two weaker continuations. The negative direction is a matched sign control. No new optimization, coefficient search or layer choice. This package records the design before construction, **not an accuracy result**.
+
+The [design](center-source/DESIGN.md) fixes the four terminal-only constructions, arithmetic checks, five contrasts, controls and stop rule. The [earlier training geometry](https://pub.hyperagent.com/api/published/pbf01MAVXK38T_1F0BH7QBW3TPP9VF/sst-clause-geometry-v1.zip) motivates the comparison but does not establish that any direction helps. The [PR50 outcomes](https://pub.hyperagent.com/api/published/pbf01MAVXC4J7_PY6FTN6R3P8VHFTY/sst-clause-interaction-results-v1.zip) were known. Neither SST dev nor the old synthetic response sets are independent. Each new student is one Transformer descended from random initialization with pretrained teacher and WordPiece supervision. No teacher or additional predictor is needed at inference.
+
+## Verification
+
+```sh
+sha256sum -c SHA256SUMS
+python -B verify_center_lock.py
+```
+
+The standard-library verifier also supports `--prior PATH` pointing to the prior clause results' `evidence/` folder, `--geometry PATH` pointing to the geometry folder, and `--screen PATH` pointing to the [PR48 screen](https://pub.hyperagent.com/api/published/pbf01MAVWMRNT_SNDCR6Y3EZ1G43WW/sst-clause-interaction-screen-v1.zip). To check the 24 synthetic tests, use the offline CPU libraries pinned in `protocol.json` and put the absolute paths to the existing [PR27 src](https://github.com/maxxie114/sentiment-transformer-experiment/tree/8300039993b851443c2954937e7c1fd6b98653f7/src), [fresh study](https://pub.hyperagent.com/api/published/pbf01MAV0NK8H_BMGM6QBMDAZY3S75/sst-fresh-seed-prefit-v1.zip), [evaluation code](https://pub.hyperagent.com/api/published/pbf01MAV4J5PG_QEEJF442CDB3ZBH6/sst-fresh-evaluator-source-tests-v1.zip) and screen folder on `PYTHONPATH`. Keep BLAS, OpenMP and NumExpr thread limits at two. Run `python -B -m pytest -q -p no:cacheprovider center-source`. Tests cover both constructions, altered tensors, score identities, pre-freeze refusal, a synthetic scoring and audit cycle with four new model calls only per input set, strict integer predictions and corruption of stored statistics.
+
+For the original private operator only, `center_study.py --help` lists the argument names for `lock`, `build`, `score` and `audit`. Building requires a protocol and matching verified archive. Score only after the all-four freeze, with its externally recorded digest. Audit uses the scoring receipt and saved response arrays, never model inference. The control loss from the original full-root parent remains pinned to historical records. The teacher model is not loaded; its saved synthetic outputs are reused. No original tests, row-level data, learned tensors or private references are included. Suggested integration: `experiments/clause_interaction_v1/center-prefit/`, without changing any earlier files.

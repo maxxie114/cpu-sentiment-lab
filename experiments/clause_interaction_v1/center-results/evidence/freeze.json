@@ -1,0 +1,38 @@
+{
+  "cpu_s": 1.0726331429999998,
+  "geometry": {
+    "557": {
+      "contrast_max_error": 1.1920928955078125e-07,
+      "coordinates": 1797122,
+      "midpoint_max_error": 7.450580596923828e-09,
+      "minus_squared": 2.9868235517560406,
+      "original_difference_squared": 11.947294220083473,
+      "plus_squared": 2.9868235525482403,
+      "prior_squared": 11.94729422008347,
+      "route_max_error": 5.960464477539063e-08,
+      "token_coordinates": 7813632
+    },
+    "563": {
+      "contrast_max_error": 1.1920928955078125e-07,
+      "coordinates": 1797122,
+      "midpoint_max_error": 7.450580596923828e-09,
+      "minus_squared": 2.8985155533857294,
+      "original_difference_squared": 11.594062202006421,
+      "plus_squared": 2.8985155529471496,
+      "prior_squared": 11.594062202006421,
+      "route_max_error": 5.960464477539063e-08,
+      "token_coordinates": 7813632
+    }
+  },
+  "models": {
+    "557-minus": "b10445bd3923bc1ecc82c0d76b16a159f7a0db94a35b89cd4ccad280d33c1412",
+    "557-plus": "2d1e9fbb7589f066efc618480850870a3b2ce9458290903d98c0788986f445c6",
+    "563-minus": "a7537f98b5c5970fbe2bf2eacf2ba61d556e52c47e8f76ce2c62b35c8728d00c",
+    "563-plus": "c38ab736cd7f1048691e1ab0d360e94d28cfe2154c8064099cd02c745cc3e213"
+  },
+  "nominee": "unchanged seed201",
+  "original_test_opened": false,
+  "peak_mib": 517.97,
+  "protocol": "c39207a90839885cf1cbf78c9ec7102883e0786b1cbdad9c777ac81d5427b431",
+  "wall_s": 0.8112101250007981
+}
