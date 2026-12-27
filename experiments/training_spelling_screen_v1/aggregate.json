@@ -1,0 +1,264 @@
+{
+  "checks": [
+    {
+      "fold": 0,
+      "iterations": 49,
+      "max_score_error": 3.8871419971719945e-11,
+      "method": "real",
+      "penalty": 57.436929565151516
+    },
+    {
+      "fold": 1,
+      "iterations": 50,
+      "max_score_error": 2.4036467261012717e-11,
+      "method": "real",
+      "penalty": 57.30989864534369
+    },
+    {
+      "fold": 2,
+      "iterations": 51,
+      "max_score_error": 1.522043602264489e-11,
+      "method": "real",
+      "penalty": 57.835836379329855
+    },
+    {
+      "fold": 3,
+      "iterations": 50,
+      "max_score_error": 2.6689983556593688e-11,
+      "method": "real",
+      "penalty": 57.519742508619885
+    },
+    {
+      "fold": 4,
+      "iterations": 51,
+      "max_score_error": 1.4377388168895777e-11,
+      "method": "real",
+      "penalty": 57.52418780791416
+    },
+    {
+      "fold": 0,
+      "iterations": 50,
+      "max_score_error": 2.131003706828949e-11,
+      "method": "rotated",
+      "penalty": 57.39920195972851
+    },
+    {
+      "fold": 1,
+      "iterations": 51,
+      "max_score_error": 1.5528051067192905e-11,
+      "method": "rotated",
+      "penalty": 57.262947032843556
+    },
+    {
+      "fold": 2,
+      "iterations": 49,
+      "max_score_error": 3.9211189850618666e-11,
+      "method": "rotated",
+      "penalty": 57.79891622261981
+    },
+    {
+      "fold": 3,
+      "iterations": 49,
+      "max_score_error": 1.915922975825879e-11,
+      "method": "rotated",
+      "penalty": 57.47798411041719
+    },
+    {
+      "fold": 4,
+      "iterations": 50,
+      "max_score_error": 2.2450041825550215e-11,
+      "method": "rotated",
+      "penalty": 57.48866871461298
+    }
+  ],
+  "consider_transformer": false,
+  "dependency": "67414c962d04e527b5f75ac0a6f37e7d68ff82769a9533360741826b6ba3a6d6",
+  "design": "11a246c0171a9a1ffe7bab80ce5ba1dc58aced80e9d39c21a281fedced9f6bd4",
+  "files": {
+    "screen.py": "9c7e09e80d12b457d4f71bba1303cd11dfd576f7dd906ffe2d984cf853248e1b",
+    "sharing.py": "3ef753000ea0a6cc5af5aa73aa88bdd6e9a6d86aeff386fe1a5974c7d6ffc7d6"
+  },
+  "folds": [
+    {
+      "fit_hash": "1c760551a118501c2d2f440a13a56fdae673a5450c6cc296708b27a0dfe2126c",
+      "fold": 0,
+      "n": 1175,
+      "n_fit": 56863,
+      "paired": {
+        "fixed": 64,
+        "lost": 51
+      },
+      "real": {
+        "correct": 873,
+        "mse": 0.7299695438584911,
+        "sse": 857.7142140337271
+      },
+      "removed": 8172,
+      "rotated": {
+        "correct": 860,
+        "mse": 0.7551898953187244,
+        "sse": 887.3481269995011
+      }
+    },
+    {
+      "fit_hash": "d7eca3e517f9aa4e0a2b443f70a13cd57e6b0be0a6d233912c1d5c36d1ea7554",
+      "fold": 1,
+      "n": 1244,
+      "n_fit": 56718,
+      "paired": {
+        "fixed": 60,
+        "lost": 67
+      },
+      "real": {
+        "correct": 941,
+        "mse": 0.7218331075414657,
+        "sse": 897.9603857815833
+      },
+      "removed": 8248,
+      "rotated": {
+        "correct": 948,
+        "mse": 0.7369083733304189,
+        "sse": 916.7140164230411
+      }
+    },
+    {
+      "fit_hash": "8be31f17365ac8304b37f34ef26e8ae3329a5d7c03bf246ddba42955cd07125a",
+      "fold": 2,
+      "n": 1205,
+      "n_fit": 57225,
+      "paired": {
+        "fixed": 67,
+        "lost": 55
+      },
+      "real": {
+        "correct": 906,
+        "mse": 0.7338175436852509,
+        "sse": 884.2501401407274
+      },
+      "removed": 7780,
+      "rotated": {
+        "correct": 894,
+        "mse": 0.7496344513471824,
+        "sse": 903.3095138733548
+      }
+    },
+    {
+      "fit_hash": "86d7b83d54ac94422e380d16298ab5e39ffe963fec129c6bf57e09922e0d6634",
+      "fold": 3,
+      "n": 1209,
+      "n_fit": 56964,
+      "paired": {
+        "fixed": 72,
+        "lost": 57
+      },
+      "real": {
+        "correct": 903,
+        "mse": 0.7440012060295569,
+        "sse": 899.4974580897342
+      },
+      "removed": 8037,
+      "rotated": {
+        "correct": 888,
+        "mse": 0.7581479397961038,
+        "sse": 916.6008592134896
+      }
+    },
+    {
+      "fit_hash": "053cd54c2b9681772e17e0012225684ede335411f1ad6bc8bb6004168224b461",
+      "fold": 4,
+      "n": 1214,
+      "n_fit": 56863,
+      "paired": {
+        "fixed": 65,
+        "lost": 56
+      },
+      "real": {
+        "correct": 925,
+        "mse": 0.7145069472083074,
+        "sse": 867.4114339108852
+      },
+      "removed": 8133,
+      "rotated": {
+        "correct": 916,
+        "mse": 0.7446117125644021,
+        "sse": 903.9586190531841
+      }
+    }
+  ],
+  "gate": {
+    "four_folds": true,
+    "mse_both": true,
+    "vs_counts": false,
+    "vs_rotation": true
+  },
+  "mapping": {
+    "eligible": 25652,
+    "fixed_singletons": 5,
+    "groups": 38,
+    "rotation_digest": "6474f2974c93fe506cb14532633d022ebef94be9488a58d04589ed08973823ba",
+    "trigrams": 6005
+  },
+  "prior": "0473f604b89b8972b08ddff0a65a468be4aefcdd027ef8e3f7f077d6062741fe",
+  "runtime": {
+    "cpu_s": 22.694698813,
+    "numpy": "2.0.2",
+    "peak_mib": 324.08203125,
+    "scipy": "1.13.1",
+    "seconds": 13.448535151001124
+  },
+  "scope": "Training-only sparse linear screen. Pretrained WordPiece vocabulary only. No Transformer or held-out results.",
+  "slices": {
+    "covered": {
+      "n": 4258,
+      "paired": {
+        "fixed": 225,
+        "lost": 198
+      },
+      "real": {
+        "correct": 3227,
+        "mse": 0.7129947998529444,
+        "sse": 3035.9318577738377
+      },
+      "rotated": {
+        "correct": 3200,
+        "mse": 0.7370416154322968,
+        "sse": 3138.32319851072
+      }
+    },
+    "missing": {
+      "n": 1789,
+      "paired": {
+        "fixed": 103,
+        "lost": 88
+      },
+      "real": {
+        "correct": 1321,
+        "mse": 0.7662950107226494,
+        "sse": 1370.9017741828197
+      },
+      "rotated": {
+        "correct": 1306,
+        "mse": 0.7767512224996369,
+        "sse": 1389.6079370518505
+      }
+    }
+  },
+  "summary": {
+    "n": 6047,
+    "paired": {
+      "fixed": 328,
+      "lost": 286
+    },
+    "real": {
+      "correct": 4548,
+      "mse": 0.7287636236078482,
+      "sse": 4406.833631956658
+    },
+    "rotated": {
+      "correct": 4506,
+      "mse": 0.7487896701773723,
+      "sse": 4527.9311355625705
+    }
+  },
+  "vocab": "07eced375cec144d27c900241f3e339478dec958f92fddbc551f295c992038a3"
+}
