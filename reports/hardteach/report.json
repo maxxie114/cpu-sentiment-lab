@@ -1,0 +1,89 @@
+{
+  "arms": {
+    "stratified-random": [
+      {
+        "dev": {
+          "accuracy": 0.8360091743119266,
+          "ce": 0.5155251622200012,
+          "correct": 729,
+          "n": 872
+        },
+        "seconds": 131.1079045239985,
+        "seed": 201
+      },
+      {
+        "dev": {
+          "accuracy": 0.8394495412844036,
+          "ce": 0.5345187187194824,
+          "correct": 732,
+          "n": 872
+        },
+        "seconds": 131.95026249699913,
+        "seed": 203
+      }
+    ],
+    "student-disagreement": [
+      {
+        "dev": {
+          "accuracy": 0.8107798165137615,
+          "ce": 0.43285104632377625,
+          "correct": 707,
+          "n": 872
+        },
+        "seconds": 127.09753223500047,
+        "seed": 201
+      },
+      {
+        "dev": {
+          "accuracy": 0.8211009174311926,
+          "ce": 0.4237246811389923,
+          "correct": 716,
+          "n": 872
+        },
+        "seconds": 126.1220362969998,
+        "seed": 203
+      }
+    ]
+  },
+  "contrasts": {
+    "disagreement_minus_random": {
+      "draws": 10000,
+      "groups": 872,
+      "high_pp": -0.573394495412844,
+      "low_pp": -3.89908256880734,
+      "mean_pp": -2.1788990825688073
+    },
+    "stratified-random_minus_initial": {
+      "draws": 10000,
+      "groups": 872,
+      "high_pp": 3.268348623853211,
+      "low_pp": -0.11467889908256881,
+      "mean_pp": 1.548165137614679
+    },
+    "student-disagreement_minus_initial": {
+      "draws": 10000,
+      "groups": 872,
+      "high_pp": 1.7775229357798166,
+      "low_pp": -3.0389908256880735,
+      "mean_pp": -0.6307339449541285
+    }
+  },
+  "initial": {
+    "accuracy": 0.8222477064220184,
+    "ce": 0.6842399835586548,
+    "correct": 717,
+    "n": 872
+  },
+  "max_rss_mib": 533.31,
+  "nomination": {
+    "arm": "stratified-random",
+    "internal": {
+      "accuracy": 0.9340277777777778,
+      "ce": 0.23920868337154388,
+      "correct": 807,
+      "n": 864
+    },
+    "seed": 201
+  },
+  "original_test_opened": false
+}

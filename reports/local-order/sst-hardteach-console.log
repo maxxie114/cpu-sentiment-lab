@@ -1,0 +1,48 @@
+aux audit {'pool': 22000, 'retained_high_confidence': 17757, 'per_arm': 4241, 'overlap': 1030, 'prior_high_confidence': 13197, 'id_hashes': ['a33c9f224833db27b6dcc6be25bbdf45b23c591189ef3ea697af5cb22fdcd503', '55b023d05ad7f43ca918b1dff71eeb649f85205f5eae8447bc20e4b85ca06e69'], 'mean_signed_base_margin': [3.3121137619018555, -0.07225857675075531], 'disagreement_count': [586, 2122], 'original_test_opened': False}
+Traceback (most recent call last):
+  File "/usr/lib64/python3.9/runpy.py", line 197, in _run_module_as_main
+    return _run_code(code, main_globals, None,
+  File "/usr/lib64/python3.9/runpy.py", line 87, in _run_code
+    exec(code, run_globals)
+  File "/agent/workspace/research-order-delivery/src/cpu_sentiment/research_hardteach.py", line 188, in <module>
+    if __name__=='__main__':main()
+  File "/agent/workspace/research-order-delivery/src/cpu_sentiment/research_hardteach.py", line 183, in main
+    if a.phase=='fit':phase_fit(a,c,pri)
+  File "/agent/workspace/research-order-delivery/src/cpu_sentiment/research_hardteach.py", line 131, in phase_fit
+    put_json(a.out/'audit.json',audit);r=encode(tok,roots,max_len);i=encode(tok,internal,max_len)
+  File "/agent/workspace/research-order-delivery/src/cpu_sentiment/util.py", line 10, in put_json
+    temp.write_text(json.dumps(obj, indent=2, sort_keys=True) + '\n', encoding='utf-8')
+  File "/usr/lib64/python3.9/json/__init__.py", line 234, in dumps
+    return cls(
+  File "/usr/lib64/python3.9/json/encoder.py", line 201, in encode
+    chunks = list(chunks)
+  File "/usr/lib64/python3.9/json/encoder.py", line 431, in _iterencode
+    yield from _iterencode_dict(o, _current_indent_level)
+  File "/usr/lib64/python3.9/json/encoder.py", line 405, in _iterencode_dict
+    yield from chunks
+  File "/usr/lib64/python3.9/json/encoder.py", line 325, in _iterencode_list
+    yield from chunks
+  File "/usr/lib64/python3.9/json/encoder.py", line 405, in _iterencode_dict
+    yield from chunks
+  File "/usr/lib64/python3.9/json/encoder.py", line 325, in _iterencode_list
+    yield from chunks
+  File "/usr/lib64/python3.9/json/encoder.py", line 438, in _iterencode
+    o = _default(o)
+  File "/usr/lib64/python3.9/json/encoder.py", line 179, in default
+    raise TypeError(f'Object of type {o.__class__.__name__} '
+TypeError: Object of type int64 is not JSON serializable
+aux audit {'pool': 22000, 'retained_high_confidence': 17757, 'per_arm': 4241, 'overlap': 1030, 'prior_high_confidence': 13197, 'id_hashes': ['a33c9f224833db27b6dcc6be25bbdf45b23c591189ef3ea697af5cb22fdcd503', '55b023d05ad7f43ca918b1dff71eeb649f85205f5eae8447bc20e4b85ca06e69'], 'mean_signed_base_margin': [3.3121137619018555, -0.07225857675075531], 'disagreement_count': [586, 2122], 'original_test_opened': False}
+stratified-random 201 epoch 1
+stratified-random 201 epoch 2
+done stratified-random 201 {'n': 864, 'correct': 807, 'accuracy': 0.9340277777777778, 'ce': 0.23920868337154388}
+student-disagreement 201 epoch 1
+student-disagreement 201 epoch 2
+done student-disagreement 201 {'n': 864, 'correct': 773, 'accuracy': 0.8946759259259259, 'ce': 0.28999993205070496}
+stratified-random 203 epoch 1
+stratified-random 203 epoch 2
+done stratified-random 203 {'n': 864, 'correct': 801, 'accuracy': 0.9270833333333334, 'ce': 0.24597512185573578}
+student-disagreement 203 epoch 1
+student-disagreement 203 epoch 2
+done student-disagreement 203 {'n': 864, 'correct': 766, 'accuracy': 0.8865740740740741, 'ce': 0.30357593297958374}
+frozen stratified-random 201
+{'nomination': {'arm': 'stratified-random', 'internal': {'accuracy': 0.9340277777777778, 'ce': 0.23920868337154388, 'correct': 807, 'n': 864}, 'seed': 201}, 'arms': defaultdict(<class 'list'>, {'stratified-random': [{'seed': 201, 'seconds': 131.1079045239985, 'dev': {'n': 872, 'correct': 729, 'accuracy': 0.8360091743119266, 'ce': 0.5155251622200012}}, {'seed': 203, 'seconds': 131.95026249699913, 'dev': {'n': 872, 'correct': 732, 'accuracy': 0.8394495412844036, 'ce': 0.5345187187194824}}], 'student-disagreement': [{'seed': 201, 'seconds': 127.09753223500047, 'dev': {'n': 872, 'correct': 707, 'accuracy': 0.8107798165137615, 'ce': 0.43285104632377625}}, {'seed': 203, 'seconds': 126.1220362969998, 'dev': {'n': 872, 'correct': 716, 'accuracy': 0.8211009174311926, 'ce': 0.4237246811389923}}]}), 'initial': {'n': 872, 'correct': 717, 'accuracy': 0.8222477064220184, 'ce': 0.6842399835586548}, 'contrasts': {'disagreement_minus_random': {'mean_pp': -2.1788990825688073, 'low_pp': -3.89908256880734, 'high_pp': -0.573394495412844, 'draws': 10000, 'groups': 872}, 'stratified-random_minus_initial': {'mean_pp': 1.548165137614679, 'low_pp': -0.11467889908256881, 'high_pp': 3.268348623853211, 'draws': 10000, 'groups': 872}, 'student-disagreement_minus_initial': {'mean_pp': -0.6307339449541285, 'low_pp': -3.0389908256880735, 'high_pp': 1.7775229357798166, 'draws': 10000, 'groups': 872}}, 'max_rss_mib': 533.31, 'original_test_opened': False}

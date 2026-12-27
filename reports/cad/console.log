@@ -1,0 +1,29 @@
+You're using a DistilBertTokenizerFast tokenizer. Please note that with a fast tokenizer, using the `__call__` method is faster than using a method to encode the text followed by a call to the `pad` method to get a padded encoding.
+teacher CPU seconds 14.1
+CAD train audit {'train_doc_pairs': 1707, 'known_imdb_train_rows': 25000, 'counters': {'no_eligible_aligned_sentence': 954, 'eligible_groups': 403, 'no_shared_context': 309, 'no_exact_known_train_origin': 3, 'under_three_sentences': 38}, 'provisional_sentence_pairs': 501, 'provisional_sha256': 'd07144741aae36ffe9a97c7408cc343147a0e3c4f2df713b8bf825562081f7c6', 'original_test_opened': False, 'teacher_gated_pairs_before_group_cap': 305, 'selected_pairs': 266, 'mean_positive_teacher_margin': 7.521111965179443, 'mean_negative_teacher_margin': -6.982025146484375, 'selected_id_hash': '9dbbc7f6e216fc95ab79c29da3de8e4313ea668560b2632d32a464fbae205c7e', 'min_pairs': 120}
+stratum-shuffled 31 epoch 1
+stratum-shuffled 31 epoch 2
+stratum-shuffled 31 epoch 3
+stratum-shuffled 31 epoch 4
+stratum-shuffled 31 epoch 5
+complete stratum-shuffled 31 {'n': 864, 'correct': 804, 'accuracy': 0.9305555555555556, 'ce': 0.22037070989608765}
+authentic-pair 31 epoch 1
+authentic-pair 31 epoch 2
+authentic-pair 31 epoch 3
+authentic-pair 31 epoch 4
+authentic-pair 31 epoch 5
+complete authentic-pair 31 {'n': 864, 'correct': 805, 'accuracy': 0.9317129629629629, 'ce': 0.2189883291721344}
+stratum-shuffled 47 epoch 1
+stratum-shuffled 47 epoch 2
+stratum-shuffled 47 epoch 3
+stratum-shuffled 47 epoch 4
+stratum-shuffled 47 epoch 5
+complete stratum-shuffled 47 {'n': 864, 'correct': 802, 'accuracy': 0.9282407407407407, 'ce': 0.2173469513654709}
+authentic-pair 47 epoch 1
+authentic-pair 47 epoch 2
+authentic-pair 47 epoch 3
+authentic-pair 47 epoch 4
+authentic-pair 47 epoch 5
+complete authentic-pair 47 {'n': 864, 'correct': 802, 'accuracy': 0.9282407407407407, 'ce': 0.2169717699289322}
+frozen authentic-pair 31
+{'nomination': {'arm': 'authentic-pair', 'internal': {'accuracy': 0.9317129629629629, 'ce': 0.2189883291721344, 'correct': 805, 'n': 864}, 'seed': 31}, 'arms': defaultdict(<class 'list'>, {'stratum-shuffled': [{'seed': 31, 'seconds': 57.92885692699929, 'slices': {'overall': {'n': 872, 'correct': 725, 'accuracy': 0.8314220183486238, 'ce': 0.4586453437805176}, 'negation': {'n': 180, 'correct': 134, 'accuracy': 0.7444444444444445, 'ce': 0.6047624945640564}, 'contrast': {'n': 141, 'correct': 103, 'accuracy': 0.7304964539007093, 'ce': 0.6795977354049683}}}, {'seed': 47, 'seconds': 60.277170407000085, 'slices': {'overall': {'n': 872, 'correct': 727, 'accuracy': 0.8337155963302753, 'ce': 0.4453413486480713}, 'negation': {'n': 180, 'correct': 135, 'accuracy': 0.75, 'ce': 0.5839110612869263}, 'contrast': {'n': 141, 'correct': 105, 'accuracy': 0.7446808510638298, 'ce': 0.6611122488975525}}}], 'authentic-pair': [{'seed': 31, 'seconds': 59.298323474000426, 'slices': {'overall': {'n': 872, 'correct': 724, 'accuracy': 0.8302752293577982, 'ce': 0.46456652879714966}, 'negation': {'n': 180, 'correct': 134, 'accuracy': 0.7444444444444445, 'ce': 0.6107082962989807}, 'contrast': {'n': 141, 'correct': 103, 'accuracy': 0.7304964539007093, 'ce': 0.691679835319519}}}, {'seed': 47, 'seconds': 58.21461322700088, 'slices': {'overall': {'n': 872, 'correct': 728, 'accuracy': 0.8348623853211009, 'ce': 0.45482638478279114}, 'negation': {'n': 180, 'correct': 137, 'accuracy': 0.7611111111111111, 'ce': 0.6057929396629333}, 'contrast': {'n': 141, 'correct': 103, 'accuracy': 0.7304964539007093, 'ce': 0.6787964105606079}}}]}), 'initial': {'overall': {'n': 872, 'correct': 717, 'accuracy': 0.8222477064220184, 'ce': 0.6842399835586548}, 'negation': {'n': 180, 'correct': 131, 'accuracy': 0.7277777777777777, 'ce': 0.9682989120483398}, 'contrast': {'n': 141, 'correct': 105, 'accuracy': 0.7446808510638298, 'ce': 1.0573126077651978}}, 'authentic_minus_shuffled': {'overall': {'mean_pp': 0.0, 'low_pp': -0.45871559633027525, 'high_pp': 0.45871559633027525, 'draws': 10000, 'groups': 872}, 'negation': {'mean_pp': 0.5555555555555556, 'low_pp': -0.5555555555555556, 'high_pp': 2.7777777777777777, 'draws': 10000, 'groups': 180}, 'contrast': {'mean_pp': -0.7092198581560284, 'low_pp': -2.8368794326241136, 'high_pp': 0.0, 'draws': 10000, 'groups': 141}}, 'max_rss_mib': 533.29, 'original_test_opened': False}

@@ -1,0 +1,20 @@
+{
+  "seeds": [201, 203],
+  "arms": ["stratified-random", "student-disagreement"],
+  "selection_seed": 41318,
+  "take_fraction_per_stratum": 0.24,
+  "minimum_teacher_margin": 4.0,
+  "length_bins": [16, 32],
+  "margin_bins": [6.0, 8.0],
+  "epochs": 2,
+  "batch_aux": 56,
+  "roots_per_step": 40,
+  "lr": 0.000065,
+  "weight_decay": 0.02,
+  "cached_teacher_temp": 2.5,
+  "cached_teacher_margin_cap": 5.0,
+  "aux_weight": 1.0,
+  "label_smoothing": 0.025,
+  "checkpoint_every": 16,
+  "selection": "Matched high-teacher-confidence sentence strata, two fixed seeds, final checkpoints only. Freeze one nominee on historical internal train-root accuracy then CE before reporting original SST dev. No original or previously opened tests."
+}
