@@ -2,6 +2,8 @@
 
 **Research archived December 27, 2026.** [Final code and checkpoint inventory](docs/ARCHIVE.md) · [30 completed, unevaluated Transformer weights](https://github.com/maxxie114/sentiment-transformer-experiment/releases/tag/archive-2026-12-27). Training and evaluation are stopped; v0.5.0 remains the recommended SST checkpoint.
 
+**Detailed research history:** [Read the chronological report](docs/research/CHRONOLOGICAL_RESEARCH_INDEX.md) · [Complete Markdown book](docs/research/CHRONOLOGICAL_RESEARCH_REPORT.md). Methods, results, failed experiments, corrections, costs and a timestamped 74-milestone timeline.
+
 A reproducible NLP portfolio project exploring how small Transformers learn sentiment on a CPU. It compares training from scratch, pretrained fine-tuning, reward-based fine-tuning, and knowledge distillation against a TF-IDF baseline, with published checkpoints, matched controls, and complete experiment logs.
 
 The offline chat CLI classifies English movie-review sentences as positive or negative; it is a sentiment classifier, not a generative assistant.
