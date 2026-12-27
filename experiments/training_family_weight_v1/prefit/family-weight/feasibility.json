@@ -1,0 +1,25 @@
+{
+  "digests": {
+    "family": "057d60b5f0e69e14dd9349fcc4dbaa4fd323ce9b405c29f504ab8cb617dbeef8",
+    "rotated": "51320f1a298dc31ff6dd95a08927e0febdeb4cb81fa69b2ad567160aa04272de"
+  },
+  "edge_hash": "980e1255bfa31e23448d02df01072b6fdc36993d3368e47073a5ec66d4b6bb5d",
+  "eligible": 31577,
+  "families": 4626,
+  "largest_mean_error": 3.9736429924275285e-08,
+  "mass_cv": {
+    "family": 0.3512144863351415,
+    "rotated": 0.628111348737738,
+    "uniform": 0.6121295173977974
+  },
+  "max_family": 30,
+  "multi": 187,
+  "n": 56863,
+  "roots": 4872,
+  "short": 12958,
+  "strata": 110,
+  "unequal_slots": 29292,
+  "unlinked_long": 7269,
+  "weight_max": 3.2798831462860107,
+  "weight_min": 0.46340852975845337
+}
