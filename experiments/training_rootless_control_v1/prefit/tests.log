@@ -1,0 +1,30 @@
+test_bad_roster (test_policy.Graph) ... ok
+test_broken_path (test_policy.Graph) ... ok
+test_crossing_edge (test_policy.Graph) ... ok
+test_exact_coverage (test_policy.Graph) ... ok
+test_false_rootless (test_policy.Graph) ... ok
+test_mixed_block (test_policy.Graph) ... ok
+test_no_extra_for_lane (test_policy.Graph) ... ok
+test_no_indirect_contact (test_policy.Graph) ... ok
+test_partial_reference (test_policy.Graph) ... ok
+test_previous_sources (test_policy.Graph) ... ok
+test_rootless (test_policy.Graph) ... ok
+test_shuffled_groups (test_policy.Graph) ... ok
+test_storage (test_policy.Graph) ... ok
+test_two_roots_same_group (test_policy.Graph) ... ok
+test_bad_join (test_policy.Paired) ... ok
+test_different_sizes (test_policy.Paired) ... ok
+test_freeze_guard (test_policy.Paired) ... ok
+test_half_cut (test_policy.Paired) ... ok
+test_invalid_join (test_policy.Paired) ... ok
+test_joint (test_policy.Paired) ... ok
+test_no_double_vote (test_policy.Paired) ... ok
+test_sign (test_policy.Paired) ... ok
+test_strict_threshold (test_policy.Paired) ... ok
+test_telescope (test_policy.Paired) ... ok
+test_wrong_net (test_policy.Paired) ... ok
+
+----------------------------------------------------------------------
+Ran 25 tests in 0.009s
+
+OK

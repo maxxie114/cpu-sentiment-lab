@@ -1,0 +1,141 @@
+{
+  "admission": 1040000000,
+  "allocation": "905760384e52d209b34e33024d5f70e416de27bfccfa4b2d2a04c9b47676b101",
+  "base": "8300039993b851443c2954937e7c1fd6b98653f7",
+  "blocks": {
+    "0": {
+      "added": 4482,
+      "addition_hash": "8307f3f5dd6ab838e063edbcad9ff02b8d72891d4ea8da1e5fdde3a2a23825ae",
+      "baseline_hash": "25bcc8cbdc07c2c626100318b9e6ec2a7a81f2d74deaa56a41dd4fd900d923bf",
+      "eligible_in_fit": 18075,
+      "fit": 57450,
+      "fit_hash": "5f5a50911fac0afa2e5c14e6bfcab279038910d74d72e45e8efd13aac6b6bd19",
+      "fit_roots": 4837,
+      "held_with_roots": 8760,
+      "queries": 1210,
+      "query_hash": "b7318a91d1c8fed754747315a1ac6faac518cd42f4ad11a1291ba2fa917d6778"
+    },
+    "1": {
+      "added": 3381,
+      "addition_hash": "2a05d6bd5237268c2cf7f9f8fe71b499a52d19ce9b333b9eb529e0b61eae7603",
+      "baseline_hash": "d12a322015f4e53e0f585a34c2182788c6671a49c9ede5092d01fe8eea2d7bd1",
+      "eligible_in_fit": 18075,
+      "fit": 56349,
+      "fit_hash": "a2fbda2c384384d73f1e6cd4a9f803aa784f64400f861ba8e4040529bf25d9d2",
+      "fit_roots": 4838,
+      "held_with_roots": 9861,
+      "queries": 1209,
+      "query_hash": "a95699aaa8d7f928b563035b8dc2f5565f9dc72a5e4736f752a672b63460a735"
+    },
+    "2": {
+      "added": 3511,
+      "addition_hash": "7ef4eb5fc74a8bdddd14117ef764acea2abab3daa8e0b79f2871513aa3b19272",
+      "baseline_hash": "2e96d30bf2cc09b6a7ca889b0d41198a9079f7fd628a9a411dfd1bdf105377d9",
+      "eligible_in_fit": 18075,
+      "fit": 56479,
+      "fit_hash": "a9ed4c70e7fd5f105241bbdeafac14557e953685ddd0d2d415db1b926e89afdc",
+      "fit_roots": 4837,
+      "held_with_roots": 9731,
+      "queries": 1210,
+      "query_hash": "a9b52ae88dd0525511a393b9a441f53fd0f6b7692c6a676b879b4067f4d85854"
+    },
+    "3": {
+      "added": 3382,
+      "addition_hash": "608c4f39ad1967106da573c9789f0823e36a8dedfd756a483f78ccd29d34d710",
+      "baseline_hash": "0bdf831b5329d448eed8d8f18811d9976485955881de79012ef191923f22d74e",
+      "eligible_in_fit": 18075,
+      "fit": 56350,
+      "fit_hash": "9b18dccaefd46a6cf86449bb410fd996f90809a7e9812254efc467bbd9263755",
+      "fit_roots": 4838,
+      "held_with_roots": 9860,
+      "queries": 1209,
+      "query_hash": "e2d7a3dbaeef87a1e8e63ae50eaac87f20e2996600416080e1538bc94644dcc6"
+    },
+    "4": {
+      "added": 3319,
+      "addition_hash": "4e746e5a52ca05b4ab16091c461c09a6905682c98cbf3d68a1dc60a7b6139565",
+      "baseline_hash": "0c08f76ed126663858649e824282c886212e895e7834d47a946a3443d5a60ea8",
+      "eligible_in_fit": 18075,
+      "fit": 56287,
+      "fit_hash": "512b268de1c9e10ff764bc87313c6db70533f750b4d83a0465349eec603c6975",
+      "fit_roots": 4838,
+      "held_with_roots": 9923,
+      "queries": 1209,
+      "query_hash": "574fa817c96251ea6c372e31124beca593daeec59921023096334389c975fa39"
+    }
+  },
+  "cap": 16000000,
+  "cells": [
+    "0-ratio",
+    "0-plain",
+    "1-ratio",
+    "1-plain",
+    "2-ratio",
+    "2-plain",
+    "3-ratio",
+    "3-plain",
+    "4-ratio",
+    "4-plain"
+  ],
+  "common_map": "7054c2f82da86f4f3d5b96967c5d63ee77005a45d635a6b5e91880edd1d9baad",
+  "common_threshold": 34,
+  "crossing_edges": 0,
+  "draws": 20000,
+  "earlier_design": "a0c6eb12f2a1ba9a08f5ff7cd9b64e2853ab36a8f004853696f7eef274f4a611",
+  "earlier_freeze": "d85909bfc2b8024b4a4aa1615cb2a2a688fd6e322820a7dac65e5fe572e6efd7",
+  "earlier_results": "7d83fe4d439d18d4c7249392737349232bb40e60d66de1defabc4fbcacce9a09",
+  "full_map": "3609ed7e585ab61484e8b8e22af50bddd257db5902f0dc4039b8c4b5578158d8",
+  "graph": "88bbefc23018352a0944485b7a9d9e6c05f7b5a3880e107df03825f99b0a5a52",
+  "lexical": "fcfa8483d10b61a1a5f4c8441092a66e14759283421f2ecf26b3860d14ac50ba",
+  "lexical_freeze": "3c40e6d4ed1a2b565f81e28b617675e5b4d5783eb117bc6f632cc241b146ccfc",
+  "max_roots": 436,
+  "membership": "0df93edfe6846b2b6c41a0f1e2ee69101b689630ecf0386e4926d42ade1d1c8d",
+  "name": "rootless-addback-v1",
+  "neural_models": 0,
+  "old": [
+    "1",
+    "2",
+    "3",
+    "4"
+  ],
+  "original_dev_opened": false,
+  "original_test_opened": false,
+  "penalty": 0.25,
+  "plan": "cee45e9aa79e01e196c3dafd0112ad38e6585d933259aa5d694c1eb23d243209",
+  "previous_deficit": {
+    "plain": 54,
+    "ratio": 67
+  },
+  "primary": "restored_minus_grouped_ratio_6047",
+  "reserve": 1000000000,
+  "root_components": 5213,
+  "rootless_components": 13889,
+  "rootless_hash": "26715e345c01932e4a9168f64beb5f272d3c555bbc5827ef99ba05ad61c3ca96",
+  "rootless_rows": 18075,
+  "runtime": {
+    "numpy": "2.0.2",
+    "python": "3.9.25",
+    "scipy": "1.13.1"
+  },
+  "seeds": {
+    "all": 20270113,
+    "common": 20270114
+  },
+  "shared_components": 0,
+  "source": {
+    "PLAN.md": "cee45e9aa79e01e196c3dafd0112ad38e6585d933259aa5d694c1eb23d243209",
+    "check_plan.py": "78c66a051bf3aa6fb578ad891cce66f43364471da7e4113cd674bc2953b6c1f8",
+    "compare.py": "830e0764ab4bf45f01300a242c3b94e51adc572da259af05f4501283b0a4a625",
+    "contrast.py": "e8265a8775b3746c9c1640db095715ab6b255ee110f0eeb3ec88c6b1a0c7450f",
+    "grouped.py": "ac343c4e7d7fac6acf5c3d5a466243ccc03b7868c9a6e1fe3c36e8abebd3a4c5",
+    "linear.py": "fdb2d7bf72952a36ac2110f7ce6558f1576fefcf0bea641ef2ce9c2bd0d594b4",
+    "restore_rows.py": "18544daf39a91b7834d0e6aa0ca104835e4335c7d5b80a54b2f63875006e6887",
+    "test_policy.py": "56184707c7441716cf43c273311c901f366725843c1425e8f2c7490ed3f1b456",
+    "verify_design.py": "2c417810f20680f19e2831230d848ffaa94facaa05be00679243c72efdba260e"
+  },
+  "teacher_outputs": false,
+  "views": [
+    "ratio",
+    "plain"
+  ]
+}

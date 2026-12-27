@@ -1,0 +1,53 @@
+Checked design, source hashes and block arithmetic.
+Checked all 10 cells, 25 table rows, two populations and six paired distributions.
+Grouped outcomes, PR72 split, PR63 purged controls and component membership match.
+ratio all 6047: net 17 pp 0.2811 common 4872: net 19 residual -48
+plain all 6047: net 3 pp 0.0496 common 4872: net 7 residual -47
+Recovered at least half of prior ratio point deficit: False
+test_altered_threshold (test_evidence.Portable) ... ok
+test_bound (test_evidence.Portable) ... ok
+test_bridge (test_evidence.Portable) ... ok
+test_ce (test_evidence.Portable) ... ok
+test_class_count (test_evidence.Portable) ... ok
+test_confidence (test_evidence.Portable) ... ok
+test_correct (test_evidence.Portable) ... ok
+test_counters (test_evidence.Portable) ... ok
+test_draw_count (test_evidence.Portable) ... ok
+test_edges (test_evidence.Portable) ... ok
+test_equal_rates (test_evidence.Portable) ... ok
+test_fit_score (test_evidence.Portable) ... ok
+test_fraction (test_evidence.Portable) ... ok
+test_graph (test_evidence.Portable) ... ok
+test_half (test_evidence.Portable) ... ok
+test_ledger (test_evidence.Portable) ... ok
+test_missing_solver_receipt (test_evidence.Portable) ... ok
+test_nonbinary (test_evidence.Portable) ... ok
+test_omitted_block (test_evidence.Portable) ... ok
+test_order (test_evidence.Portable) ... ok
+test_parent_set (test_evidence.Portable) ... ok
+test_previous_pilot (test_evidence.Portable) ... ok
+test_public (test_evidence.Portable) ... ok
+test_queries (test_evidence.Portable) ... ok
+test_ratio_only (test_evidence.Portable) ... ok
+test_reduced_floor (test_evidence.Portable) ... ok
+test_reused_fit (test_evidence.Portable) ... ok
+test_root_counts (test_evidence.Portable) ... ok
+test_rootless (test_evidence.Portable) ... ok
+test_roster (test_evidence.Portable) ... ok
+test_seeds (test_evidence.Portable) ... ok
+test_sign (test_evidence.Portable) ... ok
+test_solver_gap (test_evidence.Portable) ... ok
+test_switch (test_evidence.Portable) ... ok
+test_vocabulary (test_evidence.Portable) ... ok
+test_wrong_cluster_set (test_evidence.Portable) ... ok
+test_wrong_cohort (test_evidence.Portable) ... ok
+test_wrong_earlier (test_evidence.Portable) ... ok
+
+----------------------------------------------------------------------
+Ran 38 tests in 2.294s
+
+OK
+Checked all 10 cells, 25 table rows, two populations and six paired distributions.
+ratio all 6047: net 17 pp 0.2811 common 4872: net 19 residual -48
+plain all 6047: net 3 pp 0.0496 common 4872: net 7 residual -47
+Recovered at least half of prior ratio point deficit: False
