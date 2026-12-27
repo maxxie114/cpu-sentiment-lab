@@ -1,0 +1,12 @@
+43 unique endpoints, 37496 stored decisions, 903 distinct pairs. Unanimous misses: 47
+Rows: 16 related endpoints. Columns: 27 alternatives. Right/mixed/wrong: [[489, 216, 1], [3, 42, 2], [0, 72, 47]]
+between_seeds 243 pairs, mean disagreement % 11.8115
+cross_lineage 432 pairs, mean disagreement % 11.8881
+within_related 120 pairs, mean disagreement % 2.025
+within_seed 108 pairs, mean disagreement % 9.4164
+----------------------------------------------------------------------
+Ran 8 tests in 0.003s
+
+OK
+..............                                                           [100%]
+14 passed in 2.04s
