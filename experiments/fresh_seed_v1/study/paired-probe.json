@@ -1,0 +1,69 @@
+{
+  "cpu_s": 26.146223474,
+  "digests": {
+    "503": {
+      "expanded": [
+        "d2b3ec6f522cdc6d1afe1ead679901bf89cdbb9b3490ef9e54d19d68a0ffe013",
+        "c6bd61b9d9f401e06e3ed85ab0a1b946c8c53b460c45411b580c8e7a8c0d76e5",
+        "5d8655f9d5bf4e495a82021d565cf74fbcca6dbbbcd7573752bb528993887faf",
+        "6b8754aafaf5fa05baacd1ad95a4ba30050342759e31aa641cb56a3042d1ebc7",
+        "96849659f26bc205e0464d30fa0cd71b968ec23fb7ac67c90b96a96caaef0a2b",
+        "edad80428dad54450734f7eca94d46f7018c26e27e791a96b10cca686babe748",
+        "2929801faf2f4735b265be1253145eeee3ed2d2518d4da038d13e01cd0c98073"
+      ],
+      "root": [
+        "a062baa079d5cfd27a1cf2403a02d7ff0a9be0b68ff8e67e5171908c3df2d324",
+        "35fce4567b499fd9921dea195dd6b8a68d8e83247ed380d554a83224d44999a3",
+        "95eb31a1734751dac333a3da7f7259e200204b48e12009aee21d5e1dd95b32b1",
+        "60f91a59e9b7a581132dac4dd05888e73abf221aee9337d07e348a89af9e4393"
+      ]
+    },
+    "509": {
+      "expanded": [
+        "2527f09e71826cb71e2b88722878ce474b3a985a9afe85fa81ba4f09cd760876",
+        "62bf031386a41afc2d8ef9d7948ca6ef9320681a3f19a395ebedca4aaa9fa366",
+        "85652eccf8c08bdc37408d0fb85901e85c5b74c472e98956ab0e5a274c0f892b",
+        "a2c412939e12283a31c56c6b58304732c6948423fad7345177764f0551a00101",
+        "3feebf3072175b21b396330da763b0cd6908fa34dda30b6882e92d4d63c5a3d4",
+        "bf00e661ba11476c5a14ea4f42655c56ed01c5f2c150b0f0607b47bce33c05f5",
+        "63f10fb5e263ba73b0db1f5e62055b7a2fd8e0e50bcd5d1b23e80b87213cf12a"
+      ],
+      "root": [
+        "482b4d8848f1627b488c573ea5b6ef8167ac28d73bd995bc7c0ba1b9bd1e8bb0",
+        "f966435fdf19e81cc284c522a4f883ea55fec377811206fa84d57e38437b9936",
+        "acb3942bcbfe1d2964d68eba09ea080d6a997588aefc0c9907169702d3c61999",
+        "bc2c17a5437136d1b02bae448b4558735603db826889f73a4f5f413a82ae1f7e"
+      ]
+    },
+    "521": {
+      "expanded": [
+        "7431c8e80e62ca259335b190d57795c7acb36e1faa09f556abffe1ede873c153",
+        "139fe2f75942286307c2d184b2f118f10477270318ee5bbfdd51b06c58cacab1",
+        "70ba595352abc335608d062084017704d486dbdc589e56a746f10d34a50cc292",
+        "cf4bb667910f857945e16fee0fb39fc0f99e02bc44b0c50c8b3ee67471ebf293",
+        "a11eaea4e498ca96cf608170180126ab65e584244b4c6bf357b0fc5b4b4ede31",
+        "3fdc6d124c449de3d5d1a0dd4243b448e7172d6623af15253251bd3c23a227c8",
+        "8ea1a35690951cf3d4613387bf05d4df730614aab27692a1f4e684a838d2698c"
+      ],
+      "root": [
+        "671635fc38dfd509142df3abe265dadce8b5f2496887cd92f9103463de15f81d",
+        "97ffe0b7b06dac664574e2164535971778908203e2bdb81576bfa2bff8eeb4d9",
+        "e422c42a9c1df232a9567d9b077882119e90d2e24c5f6602729f8159de861087",
+        "2f62bff725d04d0b81a73d5a9adcf1c2bcaa4eccaff3c2bbdab6767b5a8349c4"
+      ]
+    }
+  },
+  "max_all_width": 64,
+  "max_probe_width": 64,
+  "mean_all_width": 22.392270531400968,
+  "mean_probe_width": 22.421875,
+  "n_threads": 2,
+  "paired_step_s": 0.2052802833437486,
+  "peak_mib": 1583.53,
+  "plan_code_sha256": "f5629c376ae76d7cdba46fe80cd67b9591a7695c6bf4f2640bcc61dedf3c11bc",
+  "roster_digest": "a0b539e356b4c6eef84d9598dd9b16cafc9a219ae482f73af7104eb40e85a643",
+  "scope": "Synthetic labels, values and targets; 4 warmups + 64 measured. No study fitting.",
+  "script_sha256": "ed1c38fa87d9a08c6bb3fb0b8397a721640563ecbd770daf0e1822afe185e927",
+  "step_hours_using_root_proxy": 2.6255072932954535,
+  "wall_s": 13.13793813399991
+}

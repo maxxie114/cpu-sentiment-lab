@@ -1,0 +1,22 @@
+{
+  "all_rows_retokenized": 74749,
+  "caveat": "Checks row identities, integrity and arithmetic, not independent re-inference or human correctness.",
+  "changed_teacher_class": 26,
+  "collision_groups": 5,
+  "conflicting_collision_groups": 0,
+  "distinct_witnesses": 2177,
+  "edit_sources_in_collisions": 0,
+  "edits_with_human_labels": 0,
+  "equal_float32_logits": 0,
+  "feature_and_logit_bytes": 410023016,
+  "held_token_matches": 0,
+  "manifest_sha256": "c91b02b08f41fad26327bc4293764f7fddb6d313b93cef4c0b67bb304fea0d5a",
+  "median_absolute_change": 0.07820117473602295,
+  "p95_absolute_change": 0.5975467324256893,
+  "ragged_tokens": 1066211,
+  "root_rows_in_collisions": 0,
+  "teacher_flip_fraction": 0.0030466369814858216,
+  "teacher_inference_repeated_here": false,
+  "unique_clean_token_sequences": 66210,
+  "witnesses_with_flips": 23
+}
