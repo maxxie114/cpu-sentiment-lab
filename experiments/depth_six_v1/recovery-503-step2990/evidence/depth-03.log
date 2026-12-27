@@ -1,0 +1,15 @@
+source and storage verified
+BEGIN 2026-12-27T09:28:23Z depth6 seed=503 segments=12
+committed 503 depth6 460 charged_s 535.9
+committed 503 depth6 690 charged_s 624.38
+committed 503 depth6 920 charged_s 707.5
+committed 503 depth6 1150 charged_s 792.02
+committed 503 depth6 1380 charged_s 887.21
+committed 503 depth6 1610 charged_s 993.47
+committed 503 depth6 1840 charged_s 1095.84
+committed 503 depth6 2070 charged_s 1197.72
+committed 503 depth6 2300 charged_s 1290.71
+committed 503 depth6 2530 charged_s 1382.08
+committed 503 depth6 2760 charged_s 1481.1
+committed 503 depth6 2990 charged_s 1573.61
+END 2026-12-27T09:47:48Z depth6 seed=503

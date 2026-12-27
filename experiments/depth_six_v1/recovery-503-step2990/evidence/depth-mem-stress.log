@@ -1,0 +1,9 @@
+next 230 widths: mean/max 22.330434782608695 64
+synthetic state check passed
+step 8 peak RSS 1629.61 peak sampled group 3234.1 elapsed 4.8
+step 38 peak RSS 1629.61 peak sampled group 3246.4 elapsed 16.85
+step 88 peak RSS 1629.61 peak sampled group 3246.4 elapsed 34.85
+step 138 peak RSS 1629.61 peak sampled group 3246.4 elapsed 55.7
+step 188 peak RSS 1635.18 peak sampled group 3252.2 elapsed 76.95
+step 238 peak RSS 1664.18 peak sampled group 3267.7 elapsed 96.1
+next-230 synthetic average step s 0.39694020298260435 CPU s 178.964298411

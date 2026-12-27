@@ -1,0 +1,4 @@
+source and storage verified
+BEGIN 2026-12-27T09:18:59Z depth6 seed=503 segments=15
+committed 503 depth6 230 charged_s 83.67
+depth-window.sh: line 15:  2957 Killed                  "$PY" -u depth-v1/depth_study.py fit "${depth_args[@]}" "${depth_lock[@]}" --seed "$1" --segments "$2"
