@@ -1,0 +1,81 @@
+{
+  "arms": [
+    {
+      "arm": "supcon",
+      "bundle_sha256": {
+        "model.json": "46581e36a5e68ab49f2a977cd73ba4066f0c074f33f31f75500396444434c612",
+        "model.safetensors": "6896d2c72f8ba834c3756624d86684d62ea50fbc8634fcaf04e4df13b95d0ac4",
+        "vocab.txt": "07eced375cec144d27c900241f3e339478dec958f92fddbc551f295c992038a3"
+      },
+      "internal": {
+        "accuracy": 0.9317129629629629,
+        "confusion_matrix": [
+          [
+            400,
+            32
+          ],
+          [
+            27,
+            405
+          ]
+        ],
+        "correct": 805,
+        "loss": 0.24112527458756058,
+        "macro_f1": 0.9317106759673182,
+        "n": 864,
+        "wilson_95": [
+          0.912911772485322,
+          0.9466922397656439
+        ]
+      },
+      "mean_consistency": 0.005401197944708642,
+      "mean_objective": 0.5295042915949746,
+      "peak_rss_mib": 2265.53,
+      "seconds": 46.4008942590001,
+      "seed": 401,
+      "updates": 63
+    },
+    {
+      "arm": "supcon",
+      "bundle_sha256": {
+        "model.json": "28b6e19f5e84685bdc922f18a7446de79cd21444338bee0fd443e88cb157ecee",
+        "model.safetensors": "23c66f8466301d5b2a11870b6a1b8703049dbdfc97118a1e6c33e1c26809373e",
+        "vocab.txt": "07eced375cec144d27c900241f3e339478dec958f92fddbc551f295c992038a3"
+      },
+      "internal": {
+        "accuracy": 0.9293981481481481,
+        "confusion_matrix": [
+          [
+            401,
+            31
+          ],
+          [
+            30,
+            402
+          ]
+        ],
+        "correct": 803,
+        "loss": 0.23981021068714284,
+        "macro_f1": 0.9293980535703521,
+        "n": 864,
+        "wilson_95": [
+          0.9103491363450125,
+          0.9446457391110421
+        ]
+      },
+      "mean_consistency": 0.004903587074728594,
+      "mean_objective": 0.5302392357871646,
+      "peak_rss_mib": 2303.11,
+      "seconds": 47.851814962999924,
+      "seed": 409,
+      "updates": 63
+    }
+  ],
+  "exploratory_nominee": {
+    "arm": "supcon",
+    "seed": 401
+  },
+  "independent_evaluation_nominee": "unchanged fixed random-201",
+  "original_test_opened": false,
+  "ranking": "reused train-internal accuracy, then loss, then arm and seed"
+}

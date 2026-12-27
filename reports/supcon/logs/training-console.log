@@ -1,0 +1,79 @@
+=== STAGE fit ===
+supcon 401 batch 16 / 63
+supcon 401 batch 32 / 63
+supcon 401 batch 48 / 63
+supcon 401 batch 63 / 63
+complete supcon 401 internal 0.9317129629629629
+supcon 409 batch 16 / 63
+supcon 409 batch 32 / 63
+supcon 409 batch 48 / 63
+supcon 409 batch 63 / 63
+complete supcon 409 internal 0.9293981481481481
+=== STAGE freeze ===
+freeze faf07fdeec1eab64d94bdd0b3d8c0dd015af5e2dff94bae91a89a56424166fe6 exploratory nominee supcon 401
+=== STAGE dev ===
+{
+  "adaptive": true,
+  "freeze_sha256": "faf07fdeec1eab64d94bdd0b3d8c0dd015af5e2dff94bae91a89a56424166fe6",
+  "control_freeze_sha256": "703becb90359681894dc88b8a5727c3e2e9e2eb165a3eb94a55b7ab0cd87ab4f",
+  "split": "original repeatedly reused SST development, not fresh",
+  "results": {
+    "supcon-401": {
+      "name": "supcon-401",
+      "accuracy": 0.8360091743119266,
+      "correct": 729,
+      "n": 872,
+      "cross_entropy": 0.535793125629425,
+      "model_sha256": "6896d2c72f8ba834c3756624d86684d62ea50fbc8634fcaf04e4df13b95d0ac4"
+    },
+    "two-pass-control-401": {
+      "accuracy": 0.838302752293578,
+      "correct": 731,
+      "cross_entropy": 0.53156578540802,
+      "model_sha256": "572451e3b0fb9f992d31775c66563e7a55879e6f55012ab1404402c7616c60f4",
+      "n": 872,
+      "name": "two-pass-control-401"
+    },
+    "supcon-409": {
+      "name": "supcon-409",
+      "accuracy": 0.8302752293577982,
+      "correct": 724,
+      "n": 872,
+      "cross_entropy": 0.5398475527763367,
+      "model_sha256": "23c66f8466301d5b2a11870b6a1b8703049dbdfc97118a1e6c33e1c26809373e"
+    },
+    "two-pass-control-409": {
+      "accuracy": 0.8337155963302753,
+      "correct": 727,
+      "cross_entropy": 0.5353291034698486,
+      "model_sha256": "aafb4971ac778ac53cc15edaa147365cfcc776d91991b04e97c49b0f5c9804d6",
+      "n": 872,
+      "name": "two-pass-control-409"
+    }
+  },
+  "paired": [
+    {
+      "seed": 401,
+      "supcon_minus_control": -0.0022935779816513763,
+      "paired_group_bootstrap_95": [
+        -0.005733944954128441,
+        0.0
+      ],
+      "corrected": 0,
+      "newly_wrong": 2
+    },
+    {
+      "seed": 409,
+      "supcon_minus_control": -0.0034403669724770644,
+      "paired_group_bootstrap_95": [
+        -0.009174311926605505,
+        0.0022935779816513763
+      ],
+      "corrected": 2,
+      "newly_wrong": 5
+    }
+  ],
+  "original_test_opened": false,
+  "caveat": "Same encoder passes and updates, but extra contrastive matrix FLOPs. Binary labels may collapse sentiment nuances.",
+  "lineage": "Random-initialized Transformer inherits pretrained SST-2 DistilBERT knowledge and pretrained WordPiece"
+}

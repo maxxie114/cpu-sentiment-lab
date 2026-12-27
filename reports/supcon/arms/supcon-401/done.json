@@ -1,0 +1,35 @@
+{
+  "arm": "supcon",
+  "bundle_sha256": {
+    "model.json": "46581e36a5e68ab49f2a977cd73ba4066f0c074f33f31f75500396444434c612",
+    "model.safetensors": "6896d2c72f8ba834c3756624d86684d62ea50fbc8634fcaf04e4df13b95d0ac4",
+    "vocab.txt": "07eced375cec144d27c900241f3e339478dec958f92fddbc551f295c992038a3"
+  },
+  "internal": {
+    "accuracy": 0.9317129629629629,
+    "confusion_matrix": [
+      [
+        400,
+        32
+      ],
+      [
+        27,
+        405
+      ]
+    ],
+    "correct": 805,
+    "loss": 0.24112527458756058,
+    "macro_f1": 0.9317106759673182,
+    "n": 864,
+    "wilson_95": [
+      0.912911772485322,
+      0.9466922397656439
+    ]
+  },
+  "mean_consistency": 0.005401197944708642,
+  "mean_objective": 0.5295042915949746,
+  "peak_rss_mib": 2265.53,
+  "seconds": 46.4008942590001,
+  "seed": 401,
+  "updates": 63
+}
