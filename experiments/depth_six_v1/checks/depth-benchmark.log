@@ -1,0 +1,4 @@
+depth 3 step proxy seconds per seed 1052.6133861327062 process peak MiB 1436.64
+depth 4 step proxy seconds per seed 1288.6461243872297 process peak MiB 1766.79
+depth 6 step proxy seconds per seed 1843.6455865580176 process peak MiB 2158.33
+chosen depth 6
