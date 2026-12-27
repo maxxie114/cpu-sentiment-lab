@@ -1,0 +1,5 @@
+All 25 fresh teachers and 50 distinct outputs rehashed; total 264840
+variation [{'block': 0, 'n': 52968, 'changed': 52853, 'mean_absolute_shift': 0.2448445989917676}, {'block': 1, 'n': 52968, 'changed': 52844, 'mean_absolute_shift': 0.2456618500876985}, {'block': 2, 'n': 52968, 'changed': 52864, 'mean_absolute_shift': 0.2485298116169023}, {'block': 3, 'n': 52968, 'changed': 52858, 'mean_absolute_shift': 0.24547785530835536}, {'block': 4, 'n': 52968, 'changed': 52864, 'mean_absolute_shift': 0.24745323405669842}]
+max margin discrepancy 1.8162820101252919e-06
+prestudent free 1481375744 required 1450500000 staged 4481024
+target seal 1a6d330482c92b1cd11c09891e6f56c8cf30c3d6b80d330bbd4489ecb9beb571 check hash ea851c61a515c5744abdcd5cf668e72db4e318a3856fc3a7370afaec65aebb0c

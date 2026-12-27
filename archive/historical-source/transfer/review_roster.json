@@ -1,0 +1,76 @@
+{
+  "status": "metadata-only prospective source leads; not a sampling frame or labeled benchmark",
+  "license_scope_warning": "Article-level CC BY 4.0 does not necessarily cover embedded film dialogue, images, or other third-party material; each proposed extract needs review.",
+  "items": [
+    {
+      "film": "Hostel",
+      "article_title": "Film Review - Hostel (2005)",
+      "author": "Lakkaya Palmer",
+      "publisher": "Slovo / UCL Press",
+      "publication_year": 2022,
+      "article_url": "https://student-journals.ucl.ac.uk/slovo/article/id/1460/",
+      "license_evidence_url": "https://student-journals.ucl.ac.uk/slovo/article/1460/galley/1345/view/",
+      "license": "CC BY 4.0"
+    },
+    {
+      "film": "Manu",
+      "article_title": "Film Review: Manu",
+      "author": "Karen Lok Yi Wong",
+      "publisher": "Anthropology & Aging / University of Pittsburgh",
+      "publication_year": 2020,
+      "article_url": "https://anthro-age.pitt.edu/ojs/anthro-age/article/view/298",
+      "license_evidence_url": "https://anthro-age.pitt.edu/ojs/index.php/anthro-age/article/download/298/377",
+      "license": "CC BY 4.0"
+    },
+    {
+      "film": "Swiss Army Man",
+      "article_title": "Daniel Kwan and Daniel Scheinert, Swiss Army Man",
+      "author": "Ashley Kniss",
+      "publisher": "Gothic Nature",
+      "publication_year": 2021,
+      "article_url": "https://gothicnaturejournal.com/wp-content/uploads/2021/03/1-GN2-TVFilm-Reviews-A-Kniss.pdf",
+      "license_evidence_url": "https://gothicnaturejournal.com/wp-content/uploads/2021/03/1-GN2-TVFilm-Reviews-A-Kniss.pdf",
+      "license": "CC BY 4.0"
+    },
+    {
+      "film": "Dracula (Radu Jude)",
+      "article_title": "Not your vampire: Radu Jude's Dracula and the glitch of AI adaptation — a review",
+      "author": "Lijin Yang",
+      "publisher": "Adaptation / Oxford University Press",
+      "publication_year": 2026,
+      "article_url": "https://academic.oup.com/adaptation/article/19/2/apag013/8675233",
+      "license_evidence_url": "https://academic.oup.com/adaptation/article/19/2/apag013/8675233",
+      "license": "CC BY 4.0"
+    },
+    {
+      "film": "Barbarian Invasion",
+      "article_title": "An Empathetic Odyssey: A Film Review of Barbarian Invasion (2021) by Tan Chui Mui",
+      "author": "Sheau-Shi Ngo",
+      "publisher": "Wacana Seni / Universiti Sains Malaysia",
+      "publication_year": 2024,
+      "article_url": "https://ejournal.usm.my/wacanaseni/article/download/ws_vol23-2024_8/pdf/6437",
+      "license_evidence_url": "https://ejournal.usm.my/wacanaseni/article/download/ws_vol23-2024_8/pdf/6437",
+      "license": "CC BY 4.0"
+    },
+    {
+      "film": "Ghostlight",
+      "article_title": "Ghostlight",
+      "author": "Christopher R. Deacy",
+      "publisher": "Journal of Religion & Film / University of Nebraska Omaha",
+      "publication_year": 2024,
+      "article_url": "https://digitalcommons.unomaha.edu/jrf/vol28/iss1/4/",
+      "license_evidence_url": "https://digitalcommons.unomaha.edu/jrf/vol28/iss1/4/",
+      "license": "CC BY 4.0"
+    },
+    {
+      "film": "Hit Man",
+      "article_title": "Hit Man",
+      "author": "Christopher R. Deacy",
+      "publisher": "Journal of Religion & Film / University of Nebraska Omaha",
+      "publication_year": 2024,
+      "article_url": "https://digitalcommons.unomaha.edu/jrf/vol28/iss1/15/",
+      "license_evidence_url": "https://digitalcommons.unomaha.edu/jrf/vol28/iss1/15/",
+      "license": "CC BY 4.0"
+    }
+  ]
+}

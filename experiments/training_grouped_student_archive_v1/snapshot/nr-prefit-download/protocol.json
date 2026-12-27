@@ -1,0 +1,496 @@
+{
+  "arch": {
+    "dropout": 0.12,
+    "heads": 4,
+    "layers": 2,
+    "lexical": 32,
+    "max_len": 64,
+    "vocab_size": 30522,
+    "width": 64
+  },
+  "base": "8300039993b851443c2954937e7c1fd6b98653f7",
+  "batch": 192,
+  "cap": 180.0,
+  "decay": 0.02,
+  "draws": 20000,
+  "epochs": 4,
+  "folds": {
+    "1": {
+      "extra_drops": 2,
+      "fit": 56718,
+      "fit_hash": "d7eca3e517f9aa4e0a2b443f70a13cd57e6b0be0a6d233912c1d5c36d1ea7554",
+      "fit_roots": 4803,
+      "fold": 1,
+      "inner": {
+        "assignment": "f6ae257e794d6efd4e808f9a90af247c8d5b07d2834faa5d11bf75299c26f275",
+        "bag_links": 26,
+        "contained_pairs": 146561,
+        "distinct_components": 18591,
+        "folds": [
+          {
+            "fit": 45374,
+            "fit_hash": "c8615ee061b69f8537a7d27640b3e4a7417e3616082e043e9ea18105aaded05c",
+            "fold": 0,
+            "query": 11344,
+            "query_hash": "86ce3164f8c408c2e81ab4b21a636ac93e9cdadb8b714d3eec163802e02e34fa"
+          },
+          {
+            "fit": 45374,
+            "fit_hash": "50ae0bf1a8123d3d5d198a15b0e171dcee752a2440ce2be6c54151a73932f44f",
+            "fold": 1,
+            "query": 11344,
+            "query_hash": "2c445d9c65df245840973487b237759e9b52a1a176b6f35e0d1f7e97f740de68"
+          },
+          {
+            "fit": 45374,
+            "fit_hash": "53b6ccb2882e829ca5dc89e31fe2a4530cc065180a608884271400333362bcd8",
+            "fold": 2,
+            "query": 11344,
+            "query_hash": "bfb0b236c21b383497ae19e3138278ce2a03e22f181498c54257a62acdccbf0a"
+          },
+          {
+            "fit": 45375,
+            "fit_hash": "d44d238df1969f4f6851582be25b63e56a25f6d0163b742059360a48a13bc058",
+            "fold": 3,
+            "query": 11343,
+            "query_hash": "f3c0420a33035d156b295d21e2f9002568d1e91b7f62ce215563f8784a1a33c2"
+          },
+          {
+            "fit": 45375,
+            "fit_hash": "47b70ac8f3f205603c88517f332047742b229e81c6f61d2e497c1a46f0f1a054",
+            "fold": 4,
+            "query": 11343,
+            "query_hash": "9458d63c3e7169c728de961f816d7d6418ec225217d6309dd12d1682adb52347"
+          }
+        ],
+        "largest": 199,
+        "rows": 56718,
+        "singletons": 13300,
+        "sizes": [
+          11344,
+          11344,
+          11344,
+          11343,
+          11343
+        ]
+      },
+      "labels_digest": "e58479a60ad54ece14a445c7cdb9b71a456f5773a83b7737eb749d5af6a4a199",
+      "lengths_digest": "df194436d146ade1922a30076e0245ec678edaf6d28ea1649fe9984f8dbfddf4",
+      "ordered_hash": "cdd2ff36a822bb581f5727bc3060a64aa45db18662eab8072bee51dfede7a32e",
+      "positions": 732986,
+      "queries": 1244,
+      "query_hash": "d45a6596b11a2990042f705ec2216d4c6f5237b6e710e5ba3c745acef43413d0",
+      "role_digest": "f96e416282ec667da2f67eff75a055c5a30763a155e5f9356700beb455453629",
+      "rotation": {
+        "groups": 1070,
+        "movable": 56606,
+        "rotation": "746473e08a9fff9087c2993d22c0d2c95b029c9a00282d74b9a4c16c54d78ebb",
+        "singleton_groups": 112
+      },
+      "schedules": {
+        "601": {
+          "passes": [
+            "1fbf6abd1a7c7659a6c58f2e6d076b15388afd01839478e220ff8a74436ce50a",
+            "6b2547fc635944118cae8720dead3516485aa279bc6ddc6d6d3ef208b05dc18d",
+            "3602f90d35cafcf279868681995f03a7506578d122ab62ebe5982ae44d0f6514",
+            "986af6728c4f01e0eea601a6b02a3979cee6f769c03eb4886cd3712963b581ee"
+          ],
+          "per_epoch": 296,
+          "updates": 1184
+        },
+        "607": {
+          "passes": [
+            "089299debd3a38e9620063a5cf41defd977253f3e3d6ed230bde95cdfda9fb85",
+            "a7aea6f42757e02e1a3efee8f9b1f44150bace32beda3a317032793670b88965",
+            "638ea8f83c557d859d5e6ecb38f38262d620cc7310f4d8e59701c370eafd6147",
+            "0a2b07dbccdd731eaccba5a1d6d486bc8110e624fae761a73b2c4cc83b85017b"
+          ],
+          "per_epoch": 296,
+          "updates": 1184
+        }
+      },
+      "token_commitment": "d6247b3d6ba51d4daa1bad5dbee1a8a81d50e1799b64105d00f564cbc50553bd"
+    },
+    "2": {
+      "extra_drops": 2,
+      "fit": 57225,
+      "fit_hash": "8be31f17365ac8304b37f34ef26e8ae3329a5d7c03bf246ddba42955cd07125a",
+      "fit_roots": 4842,
+      "fold": 2,
+      "inner": {
+        "assignment": "bd3802852dda68a61ad00a30d77b968ddb484606b648b82b4183e1292219e5c0",
+        "bag_links": 25,
+        "contained_pairs": 149972,
+        "distinct_components": 18575,
+        "folds": [
+          {
+            "fit": 45780,
+            "fit_hash": "f56b948eaff0e5933f101cee9e4f044ab80aa69287879df565c70559dd50d5a2",
+            "fold": 0,
+            "query": 11445,
+            "query_hash": "e2dc0dc4481e69cbdc5a42d55a9712c6e78330112ac45582d7bcae9ebb74cf80"
+          },
+          {
+            "fit": 45780,
+            "fit_hash": "7daf9352b95a94583f4962d15c7efbf652b6bfdfbff36e80825d7e04a7d95d7f",
+            "fold": 1,
+            "query": 11445,
+            "query_hash": "146081fe091adc389232b46a02b7f09d6308237145060007f8c24bebebba1f53"
+          },
+          {
+            "fit": 45780,
+            "fit_hash": "a31ac8af79e70dc6e5b555711bf2a87d3a6291b8aef13ff09a9aa2a5b1174a95",
+            "fold": 2,
+            "query": 11445,
+            "query_hash": "f238ceafc985b92fa7bf207c532f3ae8aecf0444230405922f81c1b24e18b505"
+          },
+          {
+            "fit": 45780,
+            "fit_hash": "e13d1ee5f1d540d7320cd29831080b92b86a6a362a098a6b7802811028719b05",
+            "fold": 3,
+            "query": 11445,
+            "query_hash": "f0f0218f8fa1367eea4f75d0e737d3974b633fd7f35565f9c7550240aa58ba0a"
+          },
+          {
+            "fit": 45780,
+            "fit_hash": "792ab4489b6f56ee17949b70b384e90c5e9c65243f0b2d3a1229e0e6c2c0dff4",
+            "fold": 4,
+            "query": 11445,
+            "query_hash": "c77cd85cac5e4ba9ff0e72a44cfd876051b2ba235e3335398d6f081abd9b2de2"
+          }
+        ],
+        "largest": 270,
+        "rows": 57225,
+        "singletons": 13300,
+        "sizes": [
+          11445,
+          11445,
+          11445,
+          11445,
+          11445
+        ]
+      },
+      "labels_digest": "8b41227cab19f63d22e31ca45a7cb78b106659e8b02ceafb3dd01db21c2b55e3",
+      "lengths_digest": "40e013d5a8ced5ec6e5a57739f1dd2e81c7c2775ba418fb3c7a8dcbd999b9ef5",
+      "ordered_hash": "81cf3bf9757aa3edfd227d378786cba7789f73bc24f904d8cf3c84113bdcff60",
+      "positions": 742558,
+      "queries": 1205,
+      "query_hash": "383acdccab5017a069fd648cf01ed161db52c9b95214c26143869e512fa83cb6",
+      "role_digest": "1224edd2371d81758dae1b304aba7da0e9100b2e2c263e8da022eb67f3bd1161",
+      "rotation": {
+        "groups": 1056,
+        "movable": 57143,
+        "rotation": "c3549a34f2b76be7a9249f12ac57b6e92d1558ecff45594bcb4b96d83856b3c6",
+        "singleton_groups": 82
+      },
+      "schedules": {
+        "601": {
+          "passes": [
+            "d54e0671636c88b2187545dcc9da23958d310bbaac99f94542dbcf140ecf6724",
+            "335180887eaf689f5af3909418466182f4d9b279c974653f11e4c8b79e9c68a6",
+            "cfda6da405add87aff079b65003f4b87908f6e092fc9efb6869ee985ec5f7d71",
+            "77b18f22c5acf75e04e057d4243cc6181f4bf5df831398d5b415e1952f6e4920"
+          ],
+          "per_epoch": 299,
+          "updates": 1196
+        },
+        "607": {
+          "passes": [
+            "1d62efef06fe5499a210f5221031a2bd01fc69b5c7caafab41ecea332a049f87",
+            "dddaf142ab42480cf81f669c85f34eadd614f39ae16b155d4126144a309fc5b4",
+            "df153fe23f1e48c140d9b63321f6c777c08b3501fe30c45a3f33e11b89be4bfd",
+            "849bd5ac05fc0c2c4c133176748b261725d92b68c60103aa1e153bf453f96bd3"
+          ],
+          "per_epoch": 299,
+          "updates": 1196
+        }
+      },
+      "token_commitment": "6d4784b3bc9dddbe6b73ed19aa87c48c9c1b191b3d8ac0ccab2f0f40998678c7"
+    },
+    "3": {
+      "extra_drops": 1,
+      "fit": 56964,
+      "fit_hash": "86d7b83d54ac94422e380d16298ab5e39ffe963fec129c6bf57e09922e0d6634",
+      "fit_roots": 4838,
+      "fold": 3,
+      "inner": {
+        "assignment": "82123fe8314edfeaf7982bc4ec3f5ec25226937323c245c576838f5ef8525fa1",
+        "bag_links": 26,
+        "contained_pairs": 147922,
+        "distinct_components": 18597,
+        "folds": [
+          {
+            "fit": 45571,
+            "fit_hash": "952c1fcd6be618074f98e519a7bcee7f8fc7079981e0544480d2205e2d291229",
+            "fold": 0,
+            "query": 11393,
+            "query_hash": "92363ffdbba39d146b231a670e73dce2c2971137935050b36eb1ccc6bc744032"
+          },
+          {
+            "fit": 45571,
+            "fit_hash": "07e21b9a68d4dc3480a302a7a9e4f3bef332991264757f323482e7b1c3fad7b1",
+            "fold": 1,
+            "query": 11393,
+            "query_hash": "b1dd5b1ff14406de918c51908513b61d826d4dc7e080cb192f78c78a4a9ef1d8"
+          },
+          {
+            "fit": 45571,
+            "fit_hash": "1d8567c1dafcf008e06b5031480b3b1c50e4584fbd5d40e644f29037dfa0d08b",
+            "fold": 2,
+            "query": 11393,
+            "query_hash": "09e988fa8dedd5785bc197d33d34f05f14c7b568505a4e66a72e2bca66aa05c9"
+          },
+          {
+            "fit": 45571,
+            "fit_hash": "06ceeec6274ba2644c0f72fd5d42b0efd7bc4d31ae7e902700805361f72c6ffb",
+            "fold": 3,
+            "query": 11393,
+            "query_hash": "e5b84a9b5d70cc9b029ad2004b408addaa2f39ae1f3d170d325d0f17b12e90e5"
+          },
+          {
+            "fit": 45572,
+            "fit_hash": "74631afa1e0bee0e596634d4572d5b4e44e12faed392deb57ab4fab35b3f7e03",
+            "fold": 4,
+            "query": 11392,
+            "query_hash": "cf2eb9b734fcdb0da1ea949e8c337481d043359334e873d4007def5d51f98cd4"
+          }
+        ],
+        "largest": 186,
+        "rows": 56964,
+        "singletons": 13304,
+        "sizes": [
+          11393,
+          11393,
+          11393,
+          11393,
+          11392
+        ]
+      },
+      "labels_digest": "f04dbd156ce5bdb2ba2e88f921b19dcf15f967c37faa78640b344603ae570465",
+      "lengths_digest": "014d7b3de5b91d8c21a4c5755d7fc37314efe14afacc18c9d34061b479ec34dc",
+      "ordered_hash": "139cc744e4e6a01f69d07c9dc665f2449820476255ce939c7fd79c0d44ff0060",
+      "positions": 735790,
+      "queries": 1209,
+      "query_hash": "a6d97712859eeccad9b311a133f2d86d26f5336483112861930dd1ae0f37ef4b",
+      "role_digest": "a6b1afb260e957c0165061a0c54e252f8b78fc56b9b649ff440476923e943b08",
+      "rotation": {
+        "groups": 1063,
+        "movable": 56869,
+        "rotation": "30945bbabc377f33638a0a90c653e9e59b21a4cfe6665ce05032898742b170f2",
+        "singleton_groups": 95
+      },
+      "schedules": {
+        "601": {
+          "passes": [
+            "8074dc9bf49e853ed0b6d585841a1d45fa02c059c1bf04fa705531baa569e3a2",
+            "f4884843491f5aaad5e2d342539dff37cfb0f447c2ba0004457a3bed6f3d55ff",
+            "4cac2241c5fc0d65d9c7a46bda1610827d5b3856af6439259efcccd3eda57e6e",
+            "856be0ec9b40e875f9675573382e44be710f4b16531a57d8f89697fe23492b26"
+          ],
+          "per_epoch": 297,
+          "updates": 1188
+        },
+        "607": {
+          "passes": [
+            "4285a1d9abcf9a7994ba1fde5868ab36432baf2edee54f42404535862c6f59e0",
+            "bd3a688b1a3c7246f038a72979a74db5b32dd918126951ce57c15f655e9fa28c",
+            "4ef5de2e15853a3751d86993645499b60e53ac7f20364ae833c0ee9921c01004",
+            "adf55a71b1809ab1d7b411b27f1acf2629e72936d43b541386e3f8579974a9c0"
+          ],
+          "per_epoch": 297,
+          "updates": 1188
+        }
+      },
+      "token_commitment": "2c84dee1d599db45664e98597973f3f81bc42b8850fa7d0634cc53911dd0f6a0"
+    },
+    "4": {
+      "extra_drops": 1,
+      "fit": 56863,
+      "fit_hash": "053cd54c2b9681772e17e0012225684ede335411f1ad6bc8bb6004168224b461",
+      "fit_roots": 4833,
+      "fold": 4,
+      "inner": {
+        "assignment": "741c276cb8c7f6b63ca93851defb35de25f183ebfd3aa476c2db3f40943c486d",
+        "bag_links": 22,
+        "contained_pairs": 147227,
+        "distinct_components": 18578,
+        "folds": [
+          {
+            "fit": 45490,
+            "fit_hash": "ff21c35e70dd5afce643322e0994c00a75f4f27eb180689e38b83179867d9830",
+            "fold": 0,
+            "query": 11373,
+            "query_hash": "481047ac0596918cd949dc1ba5cd07c84ae9dde18bd90f3b5fae118f5e5b0504"
+          },
+          {
+            "fit": 45490,
+            "fit_hash": "2b25607628ec58606f296a0898b9461f2df14a86cf3f222f056adcbc2e9d581a",
+            "fold": 1,
+            "query": 11373,
+            "query_hash": "6011b651ca32c0638059607f8a37abcb7000981f7ca2262a44b43648b57b8803"
+          },
+          {
+            "fit": 45490,
+            "fit_hash": "61c69d0ce2d65490865c9b542681cedc790c9f9d4bdd80b3f27a863360495881",
+            "fold": 2,
+            "query": 11373,
+            "query_hash": "f3d2947b33878d9ca7fc8c5a76b26d4e3f301cd9a927308c6f73cd9911b9f6ea"
+          },
+          {
+            "fit": 45491,
+            "fit_hash": "0f83caaf554a95d32ad74c57fbcc75bde45a5728001b70a24d882fee5562c05c",
+            "fold": 3,
+            "query": 11372,
+            "query_hash": "50afa71fe809e829bea16cf094a63216791d3c97ff988ccfd030589d2e75307b"
+          },
+          {
+            "fit": 45491,
+            "fit_hash": "964d8bc20dbe0e2485436d8fcae0d92c668d85ffd7b8a9608b43408da8809899",
+            "fold": 4,
+            "query": 11372,
+            "query_hash": "2b4f941a3b939059c824cef48c768f23e29bf8bcdd4c7cbf8ded8e163b5d8e9e"
+          }
+        ],
+        "largest": 213,
+        "rows": 56863,
+        "singletons": 13298,
+        "sizes": [
+          11373,
+          11373,
+          11373,
+          11372,
+          11372
+        ]
+      },
+      "labels_digest": "f589d80683a00300c9a9cddad0ed2204707b71070a9ac9e0c3203b380febda89",
+      "lengths_digest": "836d6572c339a51d79c4fcd4506864dc9e6e935a25b2bd8be4125d4225223bee",
+      "ordered_hash": "d3286022af4c6ad8d55eaf3418ebaee284c582e92f22fb44d9b41abba52e5834",
+      "positions": 734863,
+      "queries": 1214,
+      "query_hash": "c466591286f8290fcc9f5e17ab222f86b754b49344e6d84edbeb71ec969c5e58",
+      "role_digest": "d253c16eedd88a8b0f21593c560919ede10fc863ef985c3833d5d330c6d7e7b9",
+      "rotation": {
+        "groups": 1060,
+        "movable": 56764,
+        "rotation": "45051a94970a0df4b5479dfddf408053c5c4969aaffe1c669739c4f65b4ddf1e",
+        "singleton_groups": 99
+      },
+      "schedules": {
+        "601": {
+          "passes": [
+            "0b7c9e31e1c3bd0576078f2f34882382df172891d9da17058da6027f47c0fae6",
+            "f6f27e302b50c844b1a69cbffafc3934ac9d71a49222baac2dc1f572afee3475",
+            "67e17bd2391ec6c3fcfaac71bf3b3fb048b3e8d904315b8f88afc142550ef7c1",
+            "071413a30db3cf60bd279281dfe24b3b6bc2a2fe9ebf5aea576cc615c280c27d"
+          ],
+          "per_epoch": 297,
+          "updates": 1188
+        },
+        "607": {
+          "passes": [
+            "e279910d2b6054faa1aeb9510603d2ead85a2b12992602e88b9e3229244802c1",
+            "3a618605fe4fc40d13da5074788631f25632239842fc51a0e79e8030c2c8aaa0",
+            "6b86d195563d2b1ea4edcc57a501bb4a42ff63a83b5e889f7639f6be03302b30",
+            "321f4fa3e0612c8b4ad458982cfb931568699585653be7607fcd48c9822ba20a"
+          ],
+          "per_epoch": 297,
+          "updates": 1188
+        }
+      },
+      "token_commitment": "4fe1f17d9fbdeb05fd89209b9b9a2a969cac465ec0407d84e1ba262cfd9b227e"
+    }
+  },
+  "gate_folds": 3,
+  "gate_net": 98,
+  "incidentals": 32000000,
+  "initial": {
+    "601": "961428fac3545d05ed9ca153e1b78e9d999bd3b021f885f5a15cc59979c9b63b",
+    "607": "67fcbba15465185537aa3948878731e094d9e2811a3c732f789b5f7fc8a31246"
+  },
+  "inner_fits": 20,
+  "lexical": "fcfa8483d10b61a1a5f4c8441092a66e14759283421f2ecf26b3860d14ac50ba",
+  "lexical_fraction": 0.35,
+  "lexical_supervision": true,
+  "name": "nested-student-replication-v1",
+  "nominee": "unchanged seed201",
+  "order": [
+    "1-601-aligned",
+    "1-601-rotated",
+    "1-601-uniform",
+    "1-607-uniform",
+    "1-607-rotated",
+    "1-607-aligned",
+    "2-601-rotated",
+    "2-601-uniform",
+    "2-601-aligned",
+    "2-607-rotated",
+    "2-607-aligned",
+    "2-607-uniform",
+    "3-601-uniform",
+    "3-601-aligned",
+    "3-601-rotated",
+    "3-607-aligned",
+    "3-607-uniform",
+    "3-607-rotated",
+    "4-601-aligned",
+    "4-601-rotated",
+    "4-601-uniform",
+    "4-607-uniform",
+    "4-607-rotated",
+    "4-607-aligned"
+  ],
+  "original_dev_opened": false,
+  "original_test_opened": false,
+  "parameters": 1062786,
+  "peak_lr": 0.002,
+  "pilot": "4f1e018afe57c616a93b3914460b83d3a419cbb28aa8828e2647c41e105e2551",
+  "pretrained_teacher": false,
+  "primary": "aligned_minus_rotated",
+  "queries": 4872,
+  "reservation": 90.0,
+  "rng": 20270110,
+  "runtime": {
+    "cpu": "Intel(R) Xeon(R) Processor @ 2.90GHz",
+    "env": {
+      "MKL_NUM_THREADS": "2",
+      "NUMEXPR_NUM_THREADS": "2",
+      "OMP_NUM_THREADS": "2",
+      "OPENBLAS_NUM_THREADS": "2"
+    },
+    "kernel": "6.18.67",
+    "machine": "x86_64",
+    "numpy_build": "5fffb35eb220f733b8a1e23c4159825c746bd0b0664a11e5efca8a95e16596fa",
+    "packages": {
+      "numpy": "2.0.2",
+      "pyarrow": "19.0.1",
+      "safetensors": "0.5.3",
+      "scikit-learn": "1.6.1",
+      "scipy": "1.13.1",
+      "tokenizers": "0.21.0",
+      "torch": "2.5.1+cpu",
+      "transformers": "4.48.3"
+    },
+    "python": "3.9.25",
+    "torch_build": "ece527338e8b75c5f451a57d5f188b56ebd6a6a3a60075ee1a5c467823127ec0"
+  },
+  "scope": "Standalone Transformers on training folds 1\u20134 only. Neither an independent benchmark nor a release decision.",
+  "seeds": [
+    601,
+    607
+  ],
+  "smoothing": 0.035,
+  "source": {
+    "DESIGN.md": "cc4dbcafb9288a81e3a3e727303b915a060b9e7af425dc547e5e6416d5a5d3bb",
+    "rep_eval.py": "19208545ecdd3c093feea302fa4ad05c9761ead158fb51877377d07b4c52e8ce",
+    "replicate.py": "97e80e791cf65172a133f7724546b8af212373e19c7673765c5590c32fe23527",
+    "rosters.json": "154cb7c81b98e2a8c12b5247634be71f0e8f682d56eb9bf40594d81c3e645df1",
+    "rosters.py": "1ba013a7a0bec597257252c168749202652f358a36d689043c9baf06fa3b2238",
+    "test_rep.py": "46e436928b5a2e4660392640a989426030f0d5357912febc4ac6d8bcd87bc764"
+  },
+  "spare": 1000000000,
+  "sparse": "0473f604b89b8972b08ddff0a65a468be4aefcdd027ef8e3f7f077d6062741fe",
+  "state_cap": 13500000,
+  "student": "4d24320a049f06cda83e8e86a71c46a2537df18d8c44f10a34653b37bf95ca8f",
+  "transfers": 13500000,
+  "updates": 28536
+}

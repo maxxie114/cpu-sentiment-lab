@@ -1,0 +1,4 @@
+source ga-env.sh
+ga_zip="$PWD/sst-grouped-student-adapter-v1.zip"
+ga_hash=1a3e5e80a1b1bd3bb7c60bb8a3606d70b65e2cd60814054fb2685757ff873a35
+ga_protocol=3d5e91994ad96f56d6d9d73a2a30179b10b68f5de0d366d804169b6d103fc08e
