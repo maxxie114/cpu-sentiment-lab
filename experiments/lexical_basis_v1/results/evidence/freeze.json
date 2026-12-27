@@ -1,0 +1,12 @@
+{
+  "execution": "503416f8b166d702d22d388ff2127aae63704f235021baace55d0a3e322dde25",
+  "models": {
+    "601-aligned": "80631aa686b7dc5fc437de4a25ada8d8796044d02607ab21f7d3abd0b346a6d3",
+    "601-rotated": "e88ce22e4fdf9bcbc3676fa3f81a5c9833ba1f1b813d437be2bd275e9757b4ce",
+    "607-aligned": "7a50d6f0b31c4b3ffed45977be6d3b8e053e04fd164c12666ed28de2160d2189",
+    "607-rotated": "a24d87b4f2919b19a5d4eaf4c260258e80216c1e1b0dce89ca2b2a80000ac696"
+  },
+  "original_dev_opened": false,
+  "original_test_opened": false,
+  "protocol": "7f133e46b122c4632ad7f3da3ad94f5d79d5c58881cdfc87130ad71547f5bb8f"
+}

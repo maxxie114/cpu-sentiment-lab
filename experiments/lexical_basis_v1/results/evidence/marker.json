@@ -1,0 +1,11 @@
+{
+  "freeze": "db15c1e434eff5c371ba422add859e154d41a8179d65a45565d4c210cf810635",
+  "original_dev_opened": false,
+  "original_test_opened": false,
+  "prior_caches": {
+    "601": "a06aa57502b4c57c357f66eb4dbe2725bbdd601e70a172a8623243c15fd6ecca",
+    "607": "a2918fa9bc0f345fdfe789be4370bb0f4032245313222de8bf23906e5afbb95c"
+  },
+  "protocol": "7f133e46b122c4632ad7f3da3ad94f5d79d5c58881cdfc87130ad71547f5bb8f",
+  "query_indices": "951ad7f449f82b5f592635930c60f8ab93990d38017589fc545763321ef951a7"
+}
