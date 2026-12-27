@@ -1,0 +1,208 @@
+{
+  "arms": {
+    "0-601-matched_block": {
+      "binding": "b96e774bf72c8572dce519209b2c183f8b809ed20e6069ddd3420c672203ef63",
+      "charged_s": 53.12435415301297,
+      "history": "7f0069fae89647e0b1f2f0e6ec280e0f0ae6f6c82613c9827499cb0b3316f0ec",
+      "initial": "961428fac3545d05ed9ca153e1b78e9d999bd3b021f885f5a15cc59979c9b63b",
+      "model": "3ec6cb71cc60558724725f3d9f819b92ff3a7a711df8eabc5ef4b0cd9575c895",
+      "name": "0-601-matched_block",
+      "steps": 1188,
+      "trace": "c11f67289854eefb3a7fce8055de7ee1b5c54f10a34615187e9b7ba6b90e8851"
+    },
+    "0-601-placebo": {
+      "binding": "df6dd5b9601f71fe9cec29b1484a47dc0fea2366e868b543c1f8483be239894f",
+      "charged_s": 54.48371819399472,
+      "history": "fbe9547e0e47453026bdf3f6f79e5f391f121820eceec7f7978139d6bd53f10c",
+      "initial": "961428fac3545d05ed9ca153e1b78e9d999bd3b021f885f5a15cc59979c9b63b",
+      "model": "461c4619cd9cf68bfd9106972202e5010c6d72ac556d1dac0f0bcd2a8b67ba7e",
+      "name": "0-601-placebo",
+      "steps": 1188,
+      "trace": "c11f67289854eefb3a7fce8055de7ee1b5c54f10a34615187e9b7ba6b90e8851"
+    },
+    "0-607-matched_block": {
+      "binding": "c1594ec285b3e2e5bd1fa99728139bf878bb879648cc48339687c930563e306b",
+      "charged_s": 55.14525070999662,
+      "history": "6830f89cca0234a6dbb5cf0e7287d99892ddf7ce7574d5ac0bc6b16ec54ab164",
+      "initial": "67fcbba15465185537aa3948878731e094d9e2811a3c732f789b5f7fc8a31246",
+      "model": "d9ff4027be494864bab625d978c60c91837f864f7e99df356f65df35a679b2fb",
+      "name": "0-607-matched_block",
+      "steps": 1188,
+      "trace": "1d20b9cf87d4c1324fe7b7926c3930bef7037439f1ccf63e989bd290834a69b6"
+    },
+    "0-607-placebo": {
+      "binding": "ce0efeeb6c5f6a55ee6996c6f3619816a28feea9e2f1141257812f81b85130e6",
+      "charged_s": 63.40147953300038,
+      "history": "f641e61cb069f59e926d079f1d2cc98478098a737e6c62845b45f02f84ca2230",
+      "initial": "67fcbba15465185537aa3948878731e094d9e2811a3c732f789b5f7fc8a31246",
+      "model": "9aa48063b9ebf0b6d30aba71dbf13c757be7c2f1d829e32e2439fd596c06b987",
+      "name": "0-607-placebo",
+      "steps": 1188,
+      "trace": "1d20b9cf87d4c1324fe7b7926c3930bef7037439f1ccf63e989bd290834a69b6"
+    },
+    "1-601-matched_block": {
+      "binding": "f2eed37d41cafd70d37adb32846728047b6d23d619b3298a5c8d9b8d4307771b",
+      "charged_s": 47.810593248999794,
+      "history": "7fe8eace4dbc2e257419b2f069ab073292fa241450177e9f98ce171cbe34f14f",
+      "initial": "961428fac3545d05ed9ca153e1b78e9d999bd3b021f885f5a15cc59979c9b63b",
+      "model": "0cd60fe73f9f7d577329a2b81f0fc0ca63be6721d4febdf713d567e2f4c5ef3c",
+      "name": "1-601-matched_block",
+      "steps": 1184,
+      "trace": "480f3576ba4316ce0684143c9a6b9831e68f8077a6d047075caca04375b76526"
+    },
+    "1-601-placebo": {
+      "binding": "0fedac3df4ee7668db4a056be98d409ad7de09d13a703bb6e23eb0f887922472",
+      "charged_s": 49.52453070899355,
+      "history": "79c6ef8c414e35804adfed35881fbe94db444b87f7f0b1554876fb0daa4b3192",
+      "initial": "961428fac3545d05ed9ca153e1b78e9d999bd3b021f885f5a15cc59979c9b63b",
+      "model": "aceb5b95d48c24a3143cd074c9c63ca532eca15db37dc1d861aca75aafeaf337",
+      "name": "1-601-placebo",
+      "steps": 1184,
+      "trace": "480f3576ba4316ce0684143c9a6b9831e68f8077a6d047075caca04375b76526"
+    },
+    "1-607-matched_block": {
+      "binding": "2f6674cad7415938a75b265d35787a5e7e68848ff4fddf8efabef991c4c5e208",
+      "charged_s": 47.04073407500255,
+      "history": "5023f3b01814bc7e49d476973346c5dc65fe6fa31b0890891b691aa8c9f37124",
+      "initial": "67fcbba15465185537aa3948878731e094d9e2811a3c732f789b5f7fc8a31246",
+      "model": "1dd774ad4f918919a329c500e77fb0374e95ce0c51ff158666fcea4fc73c623f",
+      "name": "1-607-matched_block",
+      "steps": 1184,
+      "trace": "201f66469d7ba402182fa16083a5f502d097a76d1d89d4f5c7518ffab48ba6af"
+    },
+    "1-607-placebo": {
+      "binding": "feebcc85b76fa0f46bfb0d9207baa4192a7840d2872e59e7c1e49d158d099c34",
+      "charged_s": 46.303900232996966,
+      "history": "5019838f040d231dff303220780542fe56ee11dba65417a5a151c05319d07b05",
+      "initial": "67fcbba15465185537aa3948878731e094d9e2811a3c732f789b5f7fc8a31246",
+      "model": "611427f48a8d8d7428242680348c99b8d647eae6b2e72acae8fe4b951418f4ad",
+      "name": "1-607-placebo",
+      "steps": 1184,
+      "trace": "201f66469d7ba402182fa16083a5f502d097a76d1d89d4f5c7518ffab48ba6af"
+    },
+    "2-601-matched_block": {
+      "binding": "6202ca9ad98dc04d1e3e09d99f161d815ba49e66e118c2bb23d59a175c95c657",
+      "charged_s": 46.63095263600553,
+      "history": "9b08ca8cdc99d2cc9a0028d18f4d310705c723b74a1c71b4a62d812c5a3968e3",
+      "initial": "961428fac3545d05ed9ca153e1b78e9d999bd3b021f885f5a15cc59979c9b63b",
+      "model": "15099340f08b756e5fd62efbefd3092363f1e8528329bdadf6b7b28c806f97a7",
+      "name": "2-601-matched_block",
+      "steps": 1196,
+      "trace": "1c3818de7d1a159cf7231b0af12b3c1f73bd55d1fd702940d4a26c34fb872840"
+    },
+    "2-601-placebo": {
+      "binding": "f04f14c0c72e15c8bba4ed39c780c9ae6516e25a6988c53142f5e03792533311",
+      "charged_s": 47.234128256990516,
+      "history": "5acd234b785765abcc53e8404063a4fe5a8ec6d7b5b2d9960c9bb68a4048a8bf",
+      "initial": "961428fac3545d05ed9ca153e1b78e9d999bd3b021f885f5a15cc59979c9b63b",
+      "model": "742ce109fc7d10ba857449827012fe5fbb8a2c9b69bd7764350724a5532f68c9",
+      "name": "2-601-placebo",
+      "steps": 1196,
+      "trace": "1c3818de7d1a159cf7231b0af12b3c1f73bd55d1fd702940d4a26c34fb872840"
+    },
+    "2-607-matched_block": {
+      "binding": "d61615ceda80ca1ffcd799520f5d4f2a6841c7f2dd01d35d33646672a0121539",
+      "charged_s": 46.60689794800419,
+      "history": "00449a403187e3a2cf4b6cd1f697d336e2243bb819a62ec5f2cb2c5556d11fe2",
+      "initial": "67fcbba15465185537aa3948878731e094d9e2811a3c732f789b5f7fc8a31246",
+      "model": "62a33d57a51f666692c13a48b35d63c73dc1075ad8d7f4c974497a8fd3bcd38c",
+      "name": "2-607-matched_block",
+      "steps": 1196,
+      "trace": "febece6fde9053b9c1435fcb070885ed1813a8fb94bac6514f4b1974bdea2c4c"
+    },
+    "2-607-placebo": {
+      "binding": "f381f677a600dcea20cc35b05c608b83c1f02202f86e8beb7cdf4a7d45d5667e",
+      "charged_s": 46.54856739100069,
+      "history": "8c0f640bcfa683e785140a25cec6464168b4bad21d5f714d19b0b44c5b05ee19",
+      "initial": "67fcbba15465185537aa3948878731e094d9e2811a3c732f789b5f7fc8a31246",
+      "model": "a76ca113ae0231b79d19c4173bdc02fff154e5a5d1e2c2cd8596b23ff00c55e3",
+      "name": "2-607-placebo",
+      "steps": 1196,
+      "trace": "febece6fde9053b9c1435fcb070885ed1813a8fb94bac6514f4b1974bdea2c4c"
+    },
+    "3-601-matched_block": {
+      "binding": "84f055a117b4d454957200e3b8636e38b36f1906860bf2bd126523652f5908ff",
+      "charged_s": 45.15212597500795,
+      "history": "97eeb0ca090244b5d52e15a2a829ee5ebd7ad62b544733a8d9789ec0c3d42c15",
+      "initial": "961428fac3545d05ed9ca153e1b78e9d999bd3b021f885f5a15cc59979c9b63b",
+      "model": "83588b98754a5fb5e55e36da6c6a7032d48c413293bc2dce184fa4cc269a26e2",
+      "name": "3-601-matched_block",
+      "steps": 1188,
+      "trace": "5f780f32dc3b84f299d48be469033a527f6560e1852538f55db7e3db74ce0848"
+    },
+    "3-601-placebo": {
+      "binding": "83fb648493d0045c59d28128524bdd060af13a7c2bf31d09bd102ccc134bd33f",
+      "charged_s": 45.917567727999995,
+      "history": "71731dce20c58d395416d05e41c90d0e687e294fb6aa3807806a0aa5be96ca73",
+      "initial": "961428fac3545d05ed9ca153e1b78e9d999bd3b021f885f5a15cc59979c9b63b",
+      "model": "a0b90a8ba2871ce50b1676f3a385448547ee016d0c2de73d4296efeca8a78416",
+      "name": "3-601-placebo",
+      "steps": 1188,
+      "trace": "5f780f32dc3b84f299d48be469033a527f6560e1852538f55db7e3db74ce0848"
+    },
+    "3-607-matched_block": {
+      "binding": "a8f848acd670bd677b38f575d8856bd5b0794b7a71202cd294568d5cccaad4c1",
+      "charged_s": 48.46939209000266,
+      "history": "f3e75c3d468a8f9498957ca918f0eb9df45940a6cc80c96bcd8ee35c2f0a4be8",
+      "initial": "67fcbba15465185537aa3948878731e094d9e2811a3c732f789b5f7fc8a31246",
+      "model": "0155b5aa4eaf979d139f7ddfead7e770369b96d129bb0eaa2fc97b92b051615c",
+      "name": "3-607-matched_block",
+      "steps": 1188,
+      "trace": "aa29f1380f27da91cbbfe85cfd044c115a02ff1520a1e4b3ab923e2f35b29aef"
+    },
+    "3-607-placebo": {
+      "binding": "c6f8c72a1ac92ef59718aa1d11e4e825113009fb3cafb5f269fd79e156d7b082",
+      "charged_s": 45.479078103002394,
+      "history": "1e3ce1dc9f166a445c590beff67ede651cfc563df7c0bcdd2d4e164e1d067c41",
+      "initial": "67fcbba15465185537aa3948878731e094d9e2811a3c732f789b5f7fc8a31246",
+      "model": "ee6d7400c9c34d7c1b3241865d42ae177f8e44221e301605d4f31448ef523dad",
+      "name": "3-607-placebo",
+      "steps": 1188,
+      "trace": "aa29f1380f27da91cbbfe85cfd044c115a02ff1520a1e4b3ab923e2f35b29aef"
+    },
+    "4-601-matched_block": {
+      "binding": "ecfb86bad2c8eff6f7cccc826f433c4060b8c4e8ef8aaccfe149d6d7267d0014",
+      "charged_s": 44.95516518000659,
+      "history": "4e2e9960f03a8cfccfcfb14b53090a7f955db4d0771ccf5e2db0ecb66044a7ea",
+      "initial": "961428fac3545d05ed9ca153e1b78e9d999bd3b021f885f5a15cc59979c9b63b",
+      "model": "4fe85c541198cfa391a8da6dbcd7cbf82e098c9e226549f991f5f9e6d663c54c",
+      "name": "4-601-matched_block",
+      "steps": 1188,
+      "trace": "04f94d1286454cc326687f341eff120e83cd016615e3781682d880efbcfd41a9"
+    },
+    "4-601-placebo": {
+      "binding": "b01f403311d07b8a2fb546a5251e31bfc4a9dfe3b8aea018d421be2831c94015",
+      "charged_s": 49.33911119199911,
+      "history": "06b872f7fdec1a96d301b0163454db380c3af6817184ba3fe9d02fa85307a714",
+      "initial": "961428fac3545d05ed9ca153e1b78e9d999bd3b021f885f5a15cc59979c9b63b",
+      "model": "29384237da6f2e74ce51e0848baf5720ead79cbb7a2cd9c862e502b5b070bb15",
+      "name": "4-601-placebo",
+      "steps": 1188,
+      "trace": "04f94d1286454cc326687f341eff120e83cd016615e3781682d880efbcfd41a9"
+    },
+    "4-607-matched_block": {
+      "binding": "92b0d84a9ef5b1ef24ddccb291c202953d968014a435763ed06c39939181dcf0",
+      "charged_s": 46.538642956998956,
+      "history": "fd9fbd14a813c936b5fbc708f2d120fd0b8fde2139a15cfbe6128b351dd06f00",
+      "initial": "67fcbba15465185537aa3948878731e094d9e2811a3c732f789b5f7fc8a31246",
+      "model": "f0212db0c9ef9f6adcb95c79649042fb3cf558e8535f81a39689fb058d720f5e",
+      "name": "4-607-matched_block",
+      "steps": 1188,
+      "trace": "7473f40fe4db11f113c6f682d216fdf8e0df51e42515a545d8bd094806f4d969"
+    },
+    "4-607-placebo": {
+      "binding": "1c3d078cff7d895487c314d97e4e4a602ef085bd096d4c8217dfad2c641780c8",
+      "charged_s": 45.52107872199849,
+      "history": "95e1e0da6859a732867ed017bac42cb0ba5eec282224f1b3c24c60219c2613c9",
+      "initial": "67fcbba15465185537aa3948878731e094d9e2811a3c732f789b5f7fc8a31246",
+      "model": "ae9cc254e00406e34443c446ead0e1594ea9553219d6ff1ac19c15c21a4593ff",
+      "name": "4-607-placebo",
+      "steps": 1188,
+      "trace": "7473f40fe4db11f113c6f682d216fdf8e0df51e42515a545d8bd094806f4d969"
+    }
+  },
+  "nominee": "unchanged seed201",
+  "original_dev_opened": false,
+  "original_test_opened": false,
+  "protocol": "4d24320a049f06cda83e8e86a71c46a2537df18d8c44f10a34653b37bf95ca8f"
+}
