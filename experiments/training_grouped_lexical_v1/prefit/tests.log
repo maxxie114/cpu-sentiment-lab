@@ -1,0 +1,30 @@
+test_bad_delta (test_grouped.Artificial) ... ok
+test_bad_label_set (test_grouped.Artificial) ... ok
+test_bad_margin (test_grouped.Artificial) ... ok
+test_empty (test_grouped.Artificial) ... ok
+test_flip_direction (test_grouped.Artificial) ... ok
+test_gap_in_order (test_grouped.Artificial) ... ok
+test_independent_counts (test_grouped.Artificial) ... ok
+test_joined_groups (test_grouped.Artificial) ... ok
+test_missing_block (test_grouped.Artificial) ... ok
+test_no_duplicate_fit (test_grouped.Artificial) ... ok
+test_no_padding (test_grouped.Artificial) ... ok
+test_no_query_dictionary (test_grouped.Artificial) ... ok
+test_no_query_scale (test_grouped.Artificial) ... ok
+test_order (test_grouped.Artificial) ... ok
+test_partial_freeze (test_grouped.Artificial) ... ok
+test_partial_parent (test_grouped.Artificial) ... ok
+test_presence (test_grouped.Artificial) ... ok
+test_query_vs_held (test_grouped.Artificial) ... ok
+test_repeat (test_grouped.Artificial) ... ok
+test_resample (test_grouped.Artificial) ... ok
+test_reserve (test_grouped.Artificial) ... ok
+test_root_denominator (test_grouped.Artificial) ... ok
+test_stability (test_grouped.Artificial) ... ok
+test_threshold (test_grouped.Artificial) ... ok
+test_ties (test_grouped.Artificial) ... ok
+
+----------------------------------------------------------------------
+Ran 25 tests in 0.010s
+
+OK

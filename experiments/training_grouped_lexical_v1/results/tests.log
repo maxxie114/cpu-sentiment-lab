@@ -1,0 +1,48 @@
+Checked fixed design, split margins and source commitments.
+Verified 10 cells, 20 new array commitments, two empirical distributions and 25 numerical rows.
+PR63 historical purged counts and losses, PR72 partition, and the component membership receipt agree.
+ratio net -67 on 4872 delta pp -1.3752 component interval pp [-2.1057, -0.5788]
+plain net -54 on 4872 delta pp -1.1084 component interval pp [-1.9975, -0.225]
+Primary material-drop flag: True (training-only sparse comparison)
+test_accuracy (test_results.Results) ... ok
+test_bad_hist (test_results.Results) ... ok
+test_balance (test_results.Results) ... ok
+test_ce (test_results.Results) ... ok
+test_clean (test_results.Results) ... ok
+test_crossing (test_results.Results) ... ok
+test_delta_sign (test_results.Results) ... ok
+test_deviation (test_results.Results) ... ok
+test_duplicate (test_results.Results) ... ok
+test_duplicate_fit (test_results.Results) ... ok
+test_features (test_results.Results) ... ok
+test_freeze (test_results.Results) ... ok
+test_intersection (test_results.Results) ... ok
+test_interval (test_results.Results) ... ok
+test_ledger (test_results.Results) ... ok
+test_missing (test_results.Results) ... ok
+test_net_criterion (test_results.Results) ... ok
+test_odd_size (test_results.Results) ... ok
+test_partial (test_results.Results) ... ok
+test_pilot (test_results.Results) ... ok
+test_ratio_equality (test_results.Results) ... ok
+test_reassigned (test_results.Results) ... ok
+test_retained_totals (test_results.Results) ... ok
+test_seed (test_results.Results) ... ok
+test_sign_bound (test_results.Results) ... ok
+test_solver_gap (test_results.Results) ... ok
+test_spare (test_results.Results) ... ok
+test_stationarity (test_results.Results) ... ok
+test_swapped (test_results.Results) ... ok
+test_tallies (test_results.Results) ... ok
+test_unknown_block (test_results.Results) ... ok
+test_unweighted (test_results.Results) ... ok
+test_wrong_count (test_results.Results) ... ok
+
+----------------------------------------------------------------------
+Ran 33 tests in 1.164s
+
+OK
+Verified 10 cells, 20 new array commitments, two empirical distributions and 25 numerical rows.
+ratio net -67 on 4872 delta pp -1.3752 component interval pp [-2.1057, -0.5788]
+plain net -54 on 4872 delta pp -1.1084 component interval pp [-1.9975, -0.225]
+Primary material-drop flag: True (training-only sparse comparison)
