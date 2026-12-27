@@ -1,0 +1,61 @@
+{
+  "components": {
+    "assignment": "0b10a643254a76e3e9514d81df5160c82ba88ff8a7cad80cd8ec9b6405ec68cd",
+    "bag_links": 26,
+    "contained_pairs": 146750,
+    "distinct_components": 18611,
+    "folds": [
+      {
+        "fit": 45490,
+        "fit_hash": "c96499f754f1ff00d43897cebc61eaa50a519296bdf17abc7522cab1d59a267e",
+        "fold": 0,
+        "query": 11373,
+        "query_hash": "5762dd5167e53b6a045b602bfff501a81f9aae9577eb0fca8bba37b9fd4222bf"
+      },
+      {
+        "fit": 45490,
+        "fit_hash": "350d3dbb564aeabae8fb183d93b18987ae5c55532a18395638f6b04248b9732b",
+        "fold": 1,
+        "query": 11373,
+        "query_hash": "f44eca938b558b8cf7b272d9a1548698956156c1b920bec92dcd0b715fe00f16"
+      },
+      {
+        "fit": 45490,
+        "fit_hash": "0a9715878d7b8e5fe87479683a48c6cc0ebcd4e06f7060cb27e5c10595f92136",
+        "fold": 2,
+        "query": 11373,
+        "query_hash": "fb40696a0a670b090523f9fe304197cca976d5a4f596b8d8d07cf80888a85278"
+      },
+      {
+        "fit": 45491,
+        "fit_hash": "60f193318b6b83b0579e7425b48f9cc879f9c835e35332f494efdecdb2c41849",
+        "fold": 3,
+        "query": 11372,
+        "query_hash": "d207279fbcb5a291e301858c1cb38bdc21a52c36a6b14e6964435379907a1acc"
+      },
+      {
+        "fit": 45491,
+        "fit_hash": "36abb81f967a1e9caca96de43a856c5bb4bf7b6579b6700baf89f1f0841417c2",
+        "fold": 4,
+        "query": 11372,
+        "query_hash": "0eb7bf2dc71bcb981d0d54fd81fc584da47c8d496311d37d74faebcd9326e615"
+      }
+    ],
+    "largest": 182,
+    "rows": 56863,
+    "singletons": 13311,
+    "sizes": [
+      11373,
+      11373,
+      11373,
+      11372,
+      11372
+    ]
+  },
+  "rotation": {
+    "groups": 1066,
+    "movable": 56766,
+    "rotation": "51f63d2cb58dc077e3dc12f152c184b6540e231c9ee16e045af9ccecf2471252",
+    "singleton_groups": 97
+  }
+}
