@@ -1,0 +1,26 @@
+Prior protocol, freeze and execution match.
+Checked 28 group/epoch summaries, 280 distances and 448 matrix entries. No inference or accuracy calculation.
+71 D cosine 0.790606 G fraction 0.855075 A fraction 0.044868 retained 0.982669
+142 D cosine 0.855083 G fraction 0.786828 A fraction 0.135245 retained 0.957862
+213 D cosine 0.870902 G fraction 0.768701 A fraction 0.167253 retained 0.951611
+284 D cosine 0.876209 G fraction 0.767305 A fraction 0.173212 retained 0.953572
+Eligible only for separate study: True
+test_directions (test_geometry.Direct) ... ok
+test_distance_polarization (test_geometry.Direct) ... ok
+test_nonfinite (test_geometry.Direct) ... ok
+test_norm_group (test_geometry.Direct) ... ok
+test_rule_boundaries (test_geometry.Direct) ... ok
+test_scalar_parallel_fails (test_geometry.Direct) ... ok
+test_zero (test_geometry.Direct) ... ok
+test_changed_distance (test_geometry.Evidence) ... ok
+test_changed_gram (test_geometry.Evidence) ... ok
+test_counts (test_geometry.Evidence) ... ok
+test_gate_substitute (test_geometry.Evidence) ... ok
+test_mixed_order (test_geometry.Evidence) ... ok
+test_omitted (test_geometry.Evidence) ... ok
+test_public (test_geometry.Evidence) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 0.018s
+
+OK

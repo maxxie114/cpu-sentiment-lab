@@ -1,0 +1,68 @@
+{
+  "design": "beccc8414c2e3e982d1fdd5353c053eeed0f39f49f5a6d2cec9b7ec02fdf0b6c",
+  "historic": {
+    "caches": {
+      "broad-l2sp-461": "28ad123ca5375715dc324e81ac1ae6ed7bacf8101febe140795024928b66f19c",
+      "broad-l2sp-467": "505ec97f1857acb986b88bad54af6b2fc654057d5822b1e0b5aaa60210598e4a",
+      "broad-sham-461": "cc230a145344360c28805bd00830c248f1a1313342b19fa354666ab23feec03c",
+      "broad-sham-467": "984c0311b7014665b0f013c2bf6e8630200cab6aad3da18d5c372e7680063c72",
+      "old-l2sp-461": "d690e74f6b7a2f4424513fc49320ba80ab95e15695e58931cb626cb6673083a8",
+      "old-l2sp-467": "46a0bfc8eb14530ce859a0717cc639a16cfe61fa83f4cf54562dc94434338f43",
+      "old-sham-461": "261ceb120c4b7813f82db6ecbbde08e8028445278dde5bec9397ab61e6aa78f2",
+      "old-sham-467": "32c550c6b6a9bc16a7b336613582a700f0317e7e5d93a72e3eb2afb9cf26713a"
+    },
+    "freeze": "cf19e88b8bddef919e9cbb70838b33e93ea5e7a064074f1a906d35d61b7a303b",
+    "marker": "2df46c5d5cc879fab519c50e3b4702e606c4156b0566196aa3b308df1f4c841e",
+    "report": "6850f66248e53ead27c069faef0510b8f5cf836fe0cfc9efb1f6a54af65373bc"
+  },
+  "studies": {
+    "confidence": {
+      "audit": "f4802d99f1dff40cbb2e54abbc8ca466b963a6347c363fe3db7e12c7a95cc949",
+      "freeze": "e0b79f49aa7731fe75afed3360aae9defdfd5b422f0273d01690fc474cf76295",
+      "marker": "cf9c03f25b748fc18e4e8484023b1202655dfc9a3a968b35481798f4fc7ed42e",
+      "protocol": "2802244c6a219f0f71c4fe9f9648028b1db56eb43d5084314eec70041d47822b",
+      "receipt": "af50c6a0fc45dd15840c9f5d933ae75f5d8d4b2befe9fd8c307c745844011ed6",
+      "report": "85514bf1645ce67b9f30b5a12edebed8f95189a093c6fc07ae97b459171309ce"
+    },
+    "context": {
+      "audit": "bd5eec4e2d392002ce7a0d199d35a703c1224fa04b77634056c8b0f439210474",
+      "freeze": "23259b37a82da1fbb8018b0726358908c61eb13179c87a95e9addc0a4c5c20bf",
+      "marker": "b917f67794e2cb7979a2d94041dc67f130d7a610b1727d1af8658c78079a22ef",
+      "protocol": "0797810f9223f9051acb62d4b7987ea12702ce7931b751e3ccf11b1cae4497be",
+      "receipt": "b04c8bdc9ffd4c65798984ea10e4f676dd4faf5a5d6bbe32fc8bd4c9efd61b97",
+      "report": "b0affbaeb2216053441614107a38d523e3d151e9c6f50cbb1d814721eeb7436c"
+    },
+    "depth": {
+      "audit": "dbbc033deac41d8ebc4173acefd62ef945ccb60ff04658b21f9dc0bdf1836bf3",
+      "freeze": "75bfe222ecb6e5697fd102fc4c9f2b39bceb4f401143bafd804ac671fa10a3d5",
+      "marker": "8727f40186a1006c284b65f507eb881f5a961a60c481f8dc751e51482cfdfe84",
+      "protocol": "867dafff986f89998faf34a57c022cdff3ec79951dee4588abd72601840ff599",
+      "receipt": "e8cf771df486aec377bf511d2f1d31f0542590052313ab449643c5f85ddc343d",
+      "report": "94b7e01583eb59cb92dd03f4abd9cfdb6ccda4f9310d474505de425a11a5ca2a"
+    },
+    "fresh": {
+      "audit": "21ea6435b0300589ab2c4e66ceb0f239491eda7aabe5bc0d8451ab7b29fa478c",
+      "freeze": "39ee9553a4c8c1fe9592e0542aa49afd9e9035e53d0799db3d5b7cb4b49eee08",
+      "marker": "7c9b5e3914ef46212e126b562ce153d63cc7dc6687e8f297fe049d70c587e04a",
+      "protocol": "7a4a04d28e2d1c830746a6ce47f48756b3245c5d23faa5309dd8078e2f5d7920",
+      "receipt": "40dcdc328d4c9b16bb904276ca50fdb1411b9f065da16e5ca8903bf9f784e7d2",
+      "report": "504f4ff03b2f62d00c71c86697bb8661284706c36607d15b9f04e42d3116a144"
+    },
+    "prime": {
+      "audit": "f850a424e916153e881d561d14d8a78de307138c885da4cf1c2b0fd91b35b675",
+      "freeze": "f6288a405b86e32f37ff83e348398d3425917c0ef1bdb3e91352a60efb8c20d1",
+      "marker": "7f6e4eac51f387a47c2e5baf7700b19ecba2d642fa5706ae01d87626c9007c6c",
+      "protocol": "7325816fd3b85b58c963db764bf154c45079937760ecf97ed8175a731ded6753",
+      "receipt": "aee0a4966d7524e242fd738916f63af00781fb189d45f51e071a68fd4f8d77e5",
+      "report": "2ddf24df66d2f8dc8081752a37f110096f393555acf8720de51641fe0a2afb08"
+    },
+    "transport": {
+      "audit": "f0e61fc38116e47e1ed2c7c7cae3e632583f72c160f31bc64e571c177d61d7fb",
+      "freeze": "c2beed90a2d4eee08508c43b09a2b51d816382c9581185c9bce469a3229bad02",
+      "marker": "8f73be084f3e62ccc06af9da923f9da924d2af4486dc3b38861879537d4540d0",
+      "protocol": "22e54a5d6e9fc667f9f08756a714b9b4529bd701a90e792859f11a3c5026052f",
+      "receipt": "be94d15e2accf349b3e3e4e0d36668e1ec02e151b77413decc91d3fbc489f949",
+      "report": "f873ebf12541c2a99649ad4901c22fedacae57ba3e0ba0c41d72090bc6c16403"
+    }
+  }
+}
