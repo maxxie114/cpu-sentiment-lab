@@ -1,0 +1,44 @@
+Verified lineage, decision totals, paired orientations, coverage and score sums; training folds only.
+Strict: coarsened (privacy rule).
+opposite 401 roots; retained minus blocked (hard, score) pp: -11.9701 -10.8047
+same 5373 roots; retained minus blocked (hard, score) pp: 12.5442 11.718
+none 273 roots; retained minus blocked (hard, score) pp: -0.9158 -0.8884
+direct phrase reference 5774 roots; retained minus blocked (hard, score) pp: 12.5043 11.6546
+test_all_edges (test_polarity.Rules) ... ok
+test_both_suppressed (test_polarity.Rules) ... ok
+test_boundaries (test_polarity.Rules) ... ok
+test_compatibility (test_polarity.Rules) ... ok
+test_complement (test_polarity.Rules) ... ok
+test_defined_labels (test_polarity.Rules) ... ok
+test_duplicate_positions (test_polarity.Rules) ... ok
+test_empty_mixed (test_polarity.Rules) ... ok
+test_folds (test_polarity.Rules) ... ok
+test_integer_only (test_polarity.Rules) ... ok
+test_match_pools (test_polarity.Rules) ... ok
+test_nonfinite (test_polarity.Rules) ... ok
+test_only_exchanged (test_polarity.Rules) ... ok
+test_pair_sign (test_polarity.Rules) ... ok
+test_small_mixed (test_polarity.Rules) ... ok
+test_tie_and_order (test_polarity.Rules) ... ok
+test_tie_break_argmax (test_polarity.Rules) ... ok
+test_weighting (test_polarity.Rules) ... ok
+test_all_pins (test_public.Public) ... ok
+test_bad_score (test_public.Public) ... ok
+test_class_reversed (test_public.Public) ... ok
+test_common_effect (test_public.Public) ... ok
+test_decision_count (test_public.Public) ... ok
+test_direct_scores (test_public.Public) ... ok
+test_disclosed_tiny_band (test_public.Public) ... ok
+test_external_history (test_public.Public) ... ok
+test_floats (test_public.Public) ... ok
+test_impossible_pairs (test_public.Public) ... ok
+test_involution (test_public.Public) ... ok
+test_old_seeds (test_public.Public) ... ok
+test_original_test (test_public.Public) ... ok
+test_suppression (test_public.Public) ... ok
+test_unequal_weights (test_public.Public) ... ok
+
+----------------------------------------------------------------------
+Ran 33 tests in 0.008s
+
+OK

@@ -1,0 +1,294 @@
+{
+  "all_roots": {
+    "roots": 6047,
+    "seeds": {
+      "601": {
+        "blocked": 4872,
+        "blocked_score": 4744.602884159507,
+        "fixed": 756,
+        "lost": 131,
+        "retained": 5497,
+        "retained_score": 5331.219628198599
+      },
+      "607": {
+        "blocked": 4875,
+        "blocked_score": 4743.261163384727,
+        "fixed": 754,
+        "lost": 132,
+        "retained": 5497,
+        "retained_score": 5324.355404675869
+      }
+    }
+  },
+  "by_coverage": {
+    "at_least_90": {
+      "opposite": {
+        "roots": 59,
+        "seeds": {
+          "601": {
+            "blocked": 27,
+            "blocked_score": 28.55924953654846,
+            "fixed": 9,
+            "lost": 15,
+            "retained": 21,
+            "retained_score": 20.390935772599303
+          },
+          "607": {
+            "blocked": 25,
+            "blocked_score": 26.90884600943113,
+            "fixed": 7,
+            "lost": 12,
+            "retained": 20,
+            "retained_score": 21.35437190405535
+          }
+        }
+      },
+      "same": {
+        "roots": 2217,
+        "seeds": {
+          "601": {
+            "blocked": 1810,
+            "blocked_score": 1767.4708971656225,
+            "fixed": 354,
+            "lost": 9,
+            "retained": 2155,
+            "retained_score": 2084.9161654674213
+          },
+          "607": {
+            "blocked": 1831,
+            "blocked_score": 1772.0616028412514,
+            "fixed": 338,
+            "lost": 8,
+            "retained": 2161,
+            "retained_score": 2088.376047496182
+          }
+        }
+      }
+    },
+    "below_half": {
+      "opposite": {
+        "roots": 90,
+        "seeds": {
+          "601": {
+            "blocked": 57,
+            "blocked_score": 54.038192322340656,
+            "fixed": 5,
+            "lost": 11,
+            "retained": 51,
+            "retained_score": 50.533847383274946
+          },
+          "607": {
+            "blocked": 56,
+            "blocked_score": 55.73396827196223,
+            "fixed": 7,
+            "lost": 8,
+            "retained": 55,
+            "retained_score": 53.299057493681396
+          }
+        }
+      },
+      "same": {
+        "roots": 407,
+        "seeds": {
+          "601": {
+            "blocked": 341,
+            "blocked_score": 327.5087855950305,
+            "fixed": 26,
+            "lost": 16,
+            "retained": 351,
+            "retained_score": 344.37962093566233
+          },
+          "607": {
+            "blocked": 332,
+            "blocked_score": 325.0702987026731,
+            "fixed": 40,
+            "lost": 10,
+            "retained": 362,
+            "retained_score": 348.63125695578054
+          }
+        }
+      }
+    },
+    "half_to_90": {
+      "opposite": {
+        "roots": 252,
+        "seeds": {
+          "601": {
+            "blocked": 143,
+            "blocked_score": 141.90316510903926,
+            "fixed": 9,
+            "lost": 42,
+            "retained": 110,
+            "retained_score": 112.41159690865612
+          },
+          "607": {
+            "blocked": 140,
+            "blocked_score": 142.69110923145948,
+            "fixed": 11,
+            "lost": 56,
+            "retained": 95,
+            "retained_score": 105.19109877066387
+          }
+        }
+      },
+      "same": {
+        "roots": 2749,
+        "seeds": {
+          "601": {
+            "blocked": 2264,
+            "blocked_score": 2201.7669503608395,
+            "fixed": 343,
+            "lost": 26,
+            "retained": 2581,
+            "retained_score": 2497.4968233511468
+          },
+          "607": {
+            "blocked": 2263,
+            "blocked_score": 2201.1754920316976,
+            "fixed": 341,
+            "lost": 25,
+            "retained": 2579,
+            "retained_score": 2490.4694098040122
+          }
+        }
+      }
+    }
+  },
+  "checks": {
+    "caches": 20,
+    "decisions": 24188,
+    "fit_sets": 10,
+    "matched": 40364,
+    "roots": 6047,
+    "unmatched": 6
+  },
+  "design": "50283c6a7398daaad016c4e415bc9e6c6207efd49a1c81e18e9dbf6984c7e380",
+  "minimum_roots": 30,
+  "none": {
+    "roots": 273,
+    "seeds": {
+      "601": {
+        "blocked": 230,
+        "blocked_score": 223.35564407008604,
+        "fixed": 10,
+        "lost": 12,
+        "retained": 228,
+        "retained_score": 221.0906383798382
+      },
+      "607": {
+        "blocked": 228,
+        "blocked_score": 219.6198462962524,
+        "fixed": 10,
+        "lost": 13,
+        "retained": 225,
+        "retained_score": 217.03416225149422
+      }
+    }
+  },
+  "note": "Post hoc on training folds only; no new prediction, selection or model evaluation.",
+  "phrase_reference": {
+    "roots": 5774,
+    "seeds": {
+      "601": {
+        "blocked": 4589,
+        "blocked_score": 4473.246026153564,
+        "fixed": 791,
+        "lost": 74,
+        "retained": 5306,
+        "retained_score": 5144.4562296897
+      },
+      "607": {
+        "blocked": 4606,
+        "blocked_score": 4473.97347006277,
+        "fixed": 795,
+        "lost": 68,
+        "retained": 5333,
+        "retained_score": 5148.632186087574
+      }
+    }
+  },
+  "prior": {
+    "audit": "cd0acf480589b10564763c0d53e100ff96ad81e80a9b409f5155f494068a69ab",
+    "protocol": "4d24320a049f06cda83e8e86a71c46a2537df18d8c44f10a34653b37bf95ca8f",
+    "report": "fcf2f4ca03cfd026f4ed5b2931efd89bf91a6e7aa2807530348f07ddc65ad38b",
+    "strata": "bc3f773ef6d7a15b2aedba1036f0a2d32743f208bc03091dfdb53d973da64c5e"
+  },
+  "source": "c7536158e1d8376edcf8405e1b3fbda38e9f2cca667e03bfa29339e007681e31",
+  "standardized": {
+    "effects": {
+      "opposite": {
+        "effect": -0.12052957143984719,
+        "score_delta": -0.1177655446285237
+      },
+      "same": {
+        "effect": 0.12407651470951957,
+        "score_delta": 0.11592058351311538
+      }
+    },
+    "roots": 5774,
+    "weights": {
+      "at_least_90": 2276,
+      "below_half": 497,
+      "half_to_90": 3001
+    }
+  },
+  "strict": {
+    "groups": {
+      "opposite": {
+        "effect_whole_pp": -12,
+        "roots_nearest_100": 400,
+        "score_change_whole_pp": -11
+      },
+      "same": {
+        "effect_whole_pp": 13,
+        "roots_nearest_100": 5400,
+        "score_change_whole_pp": 12
+      }
+    },
+    "mode": "coarsened"
+  },
+  "tie_resolved": {
+    "opposite": {
+      "roots": 401,
+      "seeds": {
+        "601": {
+          "blocked": 227,
+          "blocked_score": 224.50060696792838,
+          "fixed": 23,
+          "lost": 68,
+          "retained": 182,
+          "retained_score": 183.33638006453037
+        },
+        "607": {
+          "blocked": 221,
+          "blocked_score": 225.33392351285283,
+          "fixed": 25,
+          "lost": 76,
+          "retained": 170,
+          "retained_score": 179.84452816840061
+        }
+      }
+    },
+    "same": {
+      "roots": 5373,
+      "seeds": {
+        "601": {
+          "blocked": 4415,
+          "blocked_score": 4296.746633121493,
+          "fixed": 723,
+          "lost": 51,
+          "retained": 5087,
+          "retained_score": 4926.79260975423
+        },
+        "607": {
+          "blocked": 4426,
+          "blocked_score": 4298.307393575622,
+          "fixed": 719,
+          "lost": 43,
+          "retained": 5102,
+          "retained_score": 4927.476714255975
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "aggregate": "b213defdad387376f819bff53cc369b0222e18e229995c55f8ee6ccb3ed27dc6",
+  "audit": "cd0acf480589b10564763c0d53e100ff96ad81e80a9b409f5155f494068a69ab",
+  "decisions": 24188,
+  "fit_index_sets": 10,
+  "max_mean_discrepancy": 2.220446049250313e-16,
+  "pr53_source": "67414c962d04e527b5f75ac0a6f37e7d68ff82769a9533360741826b6ba3a6d6",
+  "roots": 6047,
+  "score_means_checked": 44,
+  "source": "5c9bede27944ac34d63d0f40e9bad1f0535d333e64defb20680365431afec347",
+  "strict_disclosure_checked": true
+}
