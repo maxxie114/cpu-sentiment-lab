@@ -1,0 +1,16 @@
+{
+  "arm": "broad",
+  "bundle_sha256": {
+    "model.json": "48f726a65ad1a905af61f321ccad743f2d3f738c54d47fd8173d5acf5975fff5",
+    "model.safetensors": "b4ed03e0958ea7e7214fd2c9b8733239880585acd2d90c0881dfd3b75987b3b9",
+    "vocab.txt": "07eced375cec144d27c900241f3e339478dec958f92fddbc551f295c992038a3"
+  },
+  "peak_process_rss_mib": 874.61,
+  "protocol_sha256": "1fd276c8f691440f44811c0c8df1b19062f4df46f98040544c61dad4b9930b47",
+  "seconds": 0.7191508479991171,
+  "seed": 461,
+  "source_steps": [
+    16,
+    24
+  ]
+}

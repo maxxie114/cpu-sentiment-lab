@@ -1,0 +1,63 @@
+........................................................................ [ 50%]
+.................................................FF...................   [100%]
+=================================== FAILURES ===================================
+___________ test_resume_and_inference_bundle_match_uninterrupted[ce] ___________
+
+tmp_path = PosixPath('/tmp/pytest-of-vercel-sandbox/pytest-49/test_resume_and_inference_bund0')
+method = 'ce'
+
+    @pytest.mark.parametrize('method', ['ce', 'grpo-ce'])
+    def test_resume_and_inference_bundle_match_uninterrupted(tmp_path, method):
+        m, vocab, meta, rows = toy()
+>       conf = json.loads((Path(__file__).parents[1] / 'configs/rft-prespecified.json').read_text())
+
+tests/test_rft.py:110: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+/usr/lib64/python3.9/pathlib.py:1194: in read_text
+    with self.open(mode='r', encoding=encoding, errors=errors) as f:
+/usr/lib64/python3.9/pathlib.py:1180: in open
+    return io.open(self, mode, buffering, encoding, errors, newline,
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = PosixPath('/agent/workspace/recovery/average-replay-study/configs/rft-prespecified.json')
+name = '/agent/workspace/recovery/average-replay-study/configs/rft-prespecified.json'
+flags = 524288, mode = 438
+
+    def _opener(self, name, flags, mode=0o666):
+        # A stub for the opener argument to built-in open()
+>       return self._accessor.open(self, flags, mode)
+E       FileNotFoundError: [Errno 2] No such file or directory: '/agent/workspace/recovery/average-replay-study/configs/rft-prespecified.json'
+
+/usr/lib64/python3.9/pathlib.py:1038: FileNotFoundError
+________ test_resume_and_inference_bundle_match_uninterrupted[grpo-ce] _________
+
+tmp_path = PosixPath('/tmp/pytest-of-vercel-sandbox/pytest-49/test_resume_and_inference_bund1')
+method = 'grpo-ce'
+
+    @pytest.mark.parametrize('method', ['ce', 'grpo-ce'])
+    def test_resume_and_inference_bundle_match_uninterrupted(tmp_path, method):
+        m, vocab, meta, rows = toy()
+>       conf = json.loads((Path(__file__).parents[1] / 'configs/rft-prespecified.json').read_text())
+
+tests/test_rft.py:110: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+/usr/lib64/python3.9/pathlib.py:1194: in read_text
+    with self.open(mode='r', encoding=encoding, errors=errors) as f:
+/usr/lib64/python3.9/pathlib.py:1180: in open
+    return io.open(self, mode, buffering, encoding, errors, newline,
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = PosixPath('/agent/workspace/recovery/average-replay-study/configs/rft-prespecified.json')
+name = '/agent/workspace/recovery/average-replay-study/configs/rft-prespecified.json'
+flags = 524288, mode = 438
+
+    def _opener(self, name, flags, mode=0o666):
+        # A stub for the opener argument to built-in open()
+>       return self._accessor.open(self, flags, mode)
+E       FileNotFoundError: [Errno 2] No such file or directory: '/agent/workspace/recovery/average-replay-study/configs/rft-prespecified.json'
+
+/usr/lib64/python3.9/pathlib.py:1038: FileNotFoundError
+=========================== short test summary info ============================
+FAILED tests/test_rft.py::test_resume_and_inference_bundle_match_uninterrupted[ce]
+FAILED tests/test_rft.py::test_resume_and_inference_bundle_match_uninterrupted[grpo-ce]
+2 failed, 140 passed in 18.36s
