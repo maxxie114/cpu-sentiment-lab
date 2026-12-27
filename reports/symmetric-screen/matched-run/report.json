@@ -1,0 +1,64 @@
+{
+  "caveat": "Post-prior-dev adaptive symmetric source selection, reused dev, two seeds share one base; source sets differ in content and difficulty.",
+  "freeze_sha256": "4e3d1b14a24bf13bec3694ab534498d39534832207682fdc675aebf4915d6f78",
+  "original_test_opened": false,
+  "paired": [
+    {
+      "broad_minus_old": -0.0045871559633027525,
+      "corrected": 3,
+      "newly_wrong": 7,
+      "seed": 461
+    },
+    {
+      "broad_minus_old": 0.0011467889908256881,
+      "corrected": 7,
+      "newly_wrong": 6,
+      "seed": 467
+    }
+  ],
+  "paired_group_bootstrap_95": [
+    -0.007454128440366973,
+    0.0034403669724770644
+  ],
+  "primary": "binary accuracy",
+  "primary_mean_broad_minus_old": -0.0017201834862385322,
+  "results": {
+    "broad-461": {
+      "accuracy": 0.8371559381484985,
+      "correct": 730,
+      "cross_entropy": 0.5815969109535217,
+      "dev_rows_sha256": "afdac0539efed194fef3b65cd6e9f62e1b1f2227f92f63bbe4f6ee839bc89b7f",
+      "model_sha256": "ba2261bfc40fda020a7df06f5b39b2b1882ef5f185df1a5f33a2a84662dd17ca",
+      "n": 872,
+      "name": "broad-461"
+    },
+    "broad-467": {
+      "accuracy": 0.8428899049758911,
+      "correct": 735,
+      "cross_entropy": 0.5767078399658203,
+      "dev_rows_sha256": "afdac0539efed194fef3b65cd6e9f62e1b1f2227f92f63bbe4f6ee839bc89b7f",
+      "model_sha256": "1bc4850c6ee7f8eec0ce647b1fa046b7642da1717a4e754f3ea1fadae27ad414",
+      "n": 872,
+      "name": "broad-467"
+    },
+    "old-461": {
+      "accuracy": 0.8417431116104126,
+      "correct": 734,
+      "cross_entropy": 0.5965306758880615,
+      "dev_rows_sha256": "afdac0539efed194fef3b65cd6e9f62e1b1f2227f92f63bbe4f6ee839bc89b7f",
+      "model_sha256": "122e3dc824072cf5b507e4e3815e19dbae1a82021550a0f3cdf5d121050b6c4f",
+      "n": 872,
+      "name": "old-461"
+    },
+    "old-467": {
+      "accuracy": 0.8417431116104126,
+      "correct": 734,
+      "cross_entropy": 0.5783675909042358,
+      "dev_rows_sha256": "afdac0539efed194fef3b65cd6e9f62e1b1f2227f92f63bbe4f6ee839bc89b7f",
+      "model_sha256": "0d70491423b908146ab3d14c1620f87620cae3517181d59cc2b29740fa07ec1c",
+      "n": 872,
+      "name": "old-467"
+    }
+  },
+  "split": "original repeatedly reused SST dev"
+}
