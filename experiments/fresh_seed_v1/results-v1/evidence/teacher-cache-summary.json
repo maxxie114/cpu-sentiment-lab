@@ -1,0 +1,33 @@
+{
+  "array_bytes": 444995552,
+  "attempts": 1,
+  "charged_wall_s": 465.78042774100004,
+  "cpu_s": 846.75884389,
+  "edits": 8534,
+  "lock_sha256": "a8fa2f4cd5b30a852e9576d0392b0498b1bbd1b7adedb007cc2a727be8457b3d",
+  "manifest_sha256": "c91b02b08f41fad26327bc4293764f7fddb6d313b93cef4c0b67bb304fea0d5a",
+  "original_test_opened": false,
+  "peak_mib": 1444.46,
+  "root_rows": 6047,
+  "sample_replay_exact_rows": 1184,
+  "shards": 37,
+  "shift": {
+    "changed": 26,
+    "clean_teacher_positive": 4758,
+    "clean_teacher_vs_source_gold_disagreements": 86,
+    "edit_teacher_positive": 4768,
+    "edited_gold_labels": 0,
+    "mean_absolute_margin_change": 0.17009085979172317,
+    "mean_signed_margin_change": 0.009105857885609645,
+    "median_absolute_margin_change": 0.07820117473602295,
+    "neg_to_pos": 18,
+    "pairs": 8534,
+    "pos_to_neg": 8,
+    "selection_by_teacher": false
+  },
+  "study": "sst-fresh-seed-teacher-v1",
+  "teacher": "distilbert/distilbert-base-uncased-finetuned-sst-2-english",
+  "teacher_revision": "714eb0fa89d2f80546fda750413ed43d93601a13",
+  "training_rows": 66215,
+  "wall_s": 465.78042371699985
+}

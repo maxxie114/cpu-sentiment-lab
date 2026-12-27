@@ -1,0 +1,12 @@
+Verified aggregate bindings, nine endpoints, 225 checkpoint records by count and paired arithmetic.
+edit_minus_replay -0.2676 pp
+anneal_minus_edit +0.4205 pp
+Checking inference, tensors and exact bootstrap draws requires private evidence.
+test_invalid_pattern_symbol (test_verify_results.PublicRecords) ... ok
+test_pattern_direction_is_not_interchangeable (test_verify_results.PublicRecords) ... ok
+test_study (test_verify_results.PublicRecords) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.001s
+
+OK
