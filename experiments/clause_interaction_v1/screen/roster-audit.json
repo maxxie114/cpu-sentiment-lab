@@ -1,0 +1,8 @@
+{
+  "protocol": "21c75f111dca16ae0a0d107872da2ffef4985bb884b18c3534d79e35759f8a15",
+  "reserved_digest": "92d46e3950512b682601edc55a692f771161c7822a8548117b96105894aaad52",
+  "source_overlap": 0,
+  "training_digest": "2d3d324b62a253e2cab7d1be48c49cf6b4593a4866df4de876bac868a7a11cb4",
+  "unique_inputs": 5668,
+  "used_roots": 2834
+}

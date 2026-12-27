@@ -1,0 +1,89 @@
+{
+  "arch": {
+    "dropout": 0.12,
+    "heads": 4,
+    "layers": 3,
+    "max_len": 64,
+    "vocab_size": 30522,
+    "width": 256
+  },
+  "batch": 32,
+  "cap_s": 450,
+  "criteria": {
+    "headroom": 0.05,
+    "teacher_mean": 0.1,
+    "teacher_positive": 0.7
+  },
+  "name": "clause-interaction-screen-v1",
+  "nominee": "unchanged seed201",
+  "original_test_opened": false,
+  "parent": "cf19e88b8bddef919e9cbb70838b33e93ea5e7a064074f1a906d35d61b7a303b",
+  "roster": {
+    "cache": "c91b02b08f41fad26327bc4293764f7fddb6d313b93cef4c0b67bb304fea0d5a",
+    "candidates": 3094,
+    "check_files": {
+      "stsa.binary.dev": "02fedc82855dbdcabe82c65ed1af6c6570788eaac51073cdb35ee8c7784426d1",
+      "stsa.binary.train": "71c04bcc41291fa47454dd670df701b14ee9249156babeaac404cfe2c8d74338",
+      "stsa.fine.dev": "b2f76c62b960f9fda5c6d751edb125abab4f878eb94a8754239b7f4af647f4c3",
+      "stsa.fine.train": "9b52b5f686ed438d4d0274c385369251b3d579b578fddd340ba8a9bae2ca4bee"
+    },
+    "max_width": 59,
+    "min_width": 15,
+    "overlap": 0,
+    "pairs": 1417,
+    "reserved_digest": "92d46e3950512b682601edc55a692f771161c7822a8548117b96105894aaad52",
+    "reserved_pairs": 284,
+    "source_count": 2834,
+    "source_order": "1e033eefb3561c28898fc22a57321b97a067681d4e5689f0ef02ee76d868f7d6",
+    "synthetic_labels": 0,
+    "training_digest": "2d3d324b62a253e2cab7d1be48c49cf6b4593a4866df4de876bac868a7a11cb4",
+    "training_pairs": 1133
+  },
+  "runtime": {
+    "cpu": "Intel(R) Xeon(R) Processor @ 2.90GHz",
+    "env": {
+      "MKL_NUM_THREADS": "2",
+      "NUMEXPR_NUM_THREADS": "2",
+      "OMP_NUM_THREADS": "2",
+      "OPENBLAS_NUM_THREADS": "2"
+    },
+    "kernel": "6.18.67",
+    "machine": "x86_64",
+    "numpy_build": "5fffb35eb220f733b8a1e23c4159825c746bd0b0664a11e5efca8a95e16596fa",
+    "packages": {
+      "numpy": "2.0.2",
+      "pyarrow": "19.0.1",
+      "safetensors": "0.5.3",
+      "scikit-learn": "1.6.1",
+      "scipy": "1.13.1",
+      "tokenizers": "0.21.0",
+      "torch": "2.5.1+cpu",
+      "transformers": "4.48.3"
+    },
+    "python": "3.9.25",
+    "torch_build": "ece527338e8b75c5f451a57d5f188b56ebd6a6a3a60075ee1a5c467823127ec0"
+  },
+  "scope": "Artificial training combinations; no human labels on new examples; no SST dev scores or evaluation file inference.",
+  "source": {
+    "DESIGN.md": "b53b086036807e243624b633235dfcfb666cd9b2e85db8d575f110fa4ff3912c",
+    "clause_data.py": "edbb9fafc8ed576d5c8d4e0755cea6cfe2eb79b3e38fcf5eb1f7b077ec86d76d",
+    "clause_metrics.py": "4ee20e9335f2c032b70fbed9d51ddc454e877df1aa86ef1c74437b54709b6571",
+    "clause_run.py": "6f4af93756e3801dd65437c70bd2d0bfd60364affe41b8d1028d2c31f692200e",
+    "test_clause.py": "5384b2bd34324b0e4d0be385e9d0323c68b867d63c229939bdd118c6f7997dda"
+  },
+  "student": "old-l2sp-461",
+  "student_assets": {
+    "model.json": "cb4eb75a76aa6932f2423e0e6de901d167c4fe69ff9ca0a53a47d02071170edc",
+    "model.safetensors": "573582a9d01f1dd3465937e51277601bd64b17d65168233bcd93618f011997f7",
+    "vocab.txt": "07eced375cec144d27c900241f3e339478dec958f92fddbc551f295c992038a3"
+  },
+  "teacher_assets": {
+    "README.md": "75f17282923fea5b541df92640e2d8646c4ff5e8e3e16ed0a7e4e50ee7588851",
+    "config.json": "582122c8f414793d131e10022ce9ba04e3811a9da6389137ee2f18665b4f4d15",
+    "model.safetensors": "7c3919835e442510166d267fe7cbe847e0c51cd26d9ba07b89a57b952b49b8aa",
+    "tokenizer_config.json": "5ab9097b4149371c5fd52b2d6e26cb6f9c07c0d19fcfdda895b1adad6b57c3e0",
+    "vocab.txt": "07eced375cec144d27c900241f3e339478dec958f92fddbc551f295c992038a3"
+  },
+  "teacher_revision": "714eb0fa89d2f80546fda750413ed43d93601a13",
+  "temperature": 2.5
+}
