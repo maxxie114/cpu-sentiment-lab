@@ -1,0 +1,16 @@
+{
+  "endpoint_reductions": 90,
+  "max_abs_error": 1.7453520739785233e-08,
+  "neighbour_table": [
+    [
+      555,
+      140
+    ],
+    [
+      133,
+      976
+    ]
+  ],
+  "non_special_rows": 182508,
+  "report": "52726e3baf957d58324a7055b96680f3bee30d004b21d646f3bb5be2fc29a128"
+}
