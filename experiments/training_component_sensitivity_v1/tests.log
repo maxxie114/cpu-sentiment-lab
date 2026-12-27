@@ -1,0 +1,53 @@
+Verified full / largest / remainder accounting, 16 table rows and 20,000 resamples per contrast.
+Matched both public parent chains, query order, component size profile, prior endpoint totals and intervals.
+Rotation remainder (pp) 1.4987 group interval (pp) [+0.861, +2.026] positive deletions 4232
+Ordinary remainder (pp) 1.0879 group interval (pp) [+0.498, +1.594] positive deletions 4232
+test_count_mismatch (test_clusters.Bootstrap) ... ok
+test_impossible_omission (test_clusters.Bootstrap) ... ok
+test_invalid_net (test_clusters.Bootstrap) ... ok
+test_odd_denom (test_clusters.Bootstrap) ... ok
+test_quantile_ranks (test_clusters.Bootstrap) ... ok
+test_signed_tie (test_clusters.Bootstrap) ... ok
+test_weighting (test_clusters.Bootstrap) ... ok
+test_all (test_clusters.Evidence) ... ok
+test_audit_size (test_clusters.Evidence) ... ok
+test_bad_denominator_count (test_clusters.Evidence) ... ok
+test_census_pin (test_clusters.Evidence) ... ok
+test_copies (test_clusters.Evidence) ... ok
+test_count_groups (test_clusters.Evidence) ... ok
+test_duplicate_max (test_clusters.Evidence) ... ok
+test_false_quantile (test_clusters.Evidence) ... ok
+test_group_recombination (test_clusters.Evidence) ... ok
+test_loss_floor (test_clusters.Evidence) ... ok
+test_missing_start (test_clusters.Evidence) ... ok
+test_omission_count (test_clusters.Evidence) ... ok
+test_omitted_roots (test_clusters.Evidence) ... ok
+test_point_criterion (test_clusters.Evidence) ... ok
+test_range_limits (test_clusters.Evidence) ... ok
+test_rng (test_clusters.Evidence) ... ok
+test_scope (test_clusters.Evidence) ... ok
+test_single_parent (test_clusters.Evidence) ... ok
+test_unpaired_seed (test_clusters.Evidence) ... ok
+test_wrong_denominator (test_clusters.Evidence) ... ok
+test_wrong_sign (test_clusters.Evidence) ... ok
+test_bad_index (test_operator.Toy) ... ok
+test_binding (test_operator.Toy) ... ok
+test_cross_fold (test_operator.Toy) ... ok
+test_denominator (test_operator.Toy) ... ok
+test_draws (test_operator.Toy) ... ok
+test_inconsistent_hits (test_operator.Toy) ... ok
+test_no_denominator (test_operator.Toy) ... ok
+test_omissions (test_operator.Toy) ... ok
+test_opposite_starts (test_operator.Toy) ... ok
+test_out_of_range (test_operator.Toy) ... ok
+test_reproducible (test_operator.Toy) ... ok
+test_tied_largest (test_operator.Toy) ... ok
+test_zero_changes (test_operator.Toy) ... ok
+
+----------------------------------------------------------------------
+Ran 41 tests in 1.818s
+
+OK
+Verified full / largest / remainder accounting, 16 table rows and 20,000 resamples per contrast.
+Rotation remainder (pp) 1.4987 group interval (pp) [+0.861, +2.026] positive deletions 4232
+Ordinary remainder (pp) 1.0879 group interval (pp) [+0.498, +1.594] positive deletions 4232
