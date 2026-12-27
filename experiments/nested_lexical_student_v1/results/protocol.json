@@ -1,0 +1,251 @@
+{
+  "alpha": 0.25,
+  "arch": {
+    "dropout": 0.12,
+    "heads": 4,
+    "layers": 2,
+    "lexical": 32,
+    "max_len": 64,
+    "vocab_size": 30522,
+    "width": 64
+  },
+  "base": "8300039993b851443c2954937e7c1fd6b98653f7",
+  "batch": 192,
+  "cap": 180.0,
+  "controls": {
+    "601": {
+      "cache": "a06aa57502b4c57c357f66eb4dbe2725bbdd601e70a172a8623243c15fd6ecca",
+      "model": "3ec6cb71cc60558724725f3d9f819b92ff3a7a711df8eabc5ef4b0cd9575c895",
+      "name": "0-601-matched_block",
+      "prefixes": [
+        {
+          "rng": "148a10165f77e60bc5f440abd6769cb4826525f6a825c4a14bb939928d20e5c2",
+          "step": 594,
+          "trace": "21a271334c8d87b235e91f2a0c22e83a910a930d68d2b64f8c365b975c8379e1"
+        },
+        {
+          "rng": "42b9f7724e2b46bec76d2b7804e7e163495706d0df1708a592e3c7ef6b4d19dc",
+          "step": 1188,
+          "trace": "c11f67289854eefb3a7fce8055de7ee1b5c54f10a34615187e9b7ba6b90e8851"
+        }
+      ]
+    },
+    "607": {
+      "cache": "a2918fa9bc0f345fdfe789be4370bb0f4032245313222de8bf23906e5afbb95c",
+      "model": "d9ff4027be494864bab625d978c60c91837f864f7e99df356f65df35a679b2fb",
+      "name": "0-607-matched_block",
+      "prefixes": [
+        {
+          "rng": "b53549e81df5166f26d11eba4b21cb925a94138cbd9a82824d9059a38b1e213c",
+          "step": 594,
+          "trace": "b82fc1d8dc6d096605c5b7af18693a8942c424f33bb41efa281be35346338969"
+        },
+        {
+          "rng": "dddb912a62295dbd522943669e4f2ab78f2d3595628ac6ffe26082fe91612ac3",
+          "step": 1188,
+          "trace": "1d20b9cf87d4c1324fe7b7926c3930bef7037439f1ccf63e989bd290834a69b6"
+        }
+      ]
+    }
+  },
+  "decay": 0.02,
+  "draws": 20000,
+  "epochs": 4,
+  "gate_net": 24,
+  "incidentals": 12000000,
+  "initial": {
+    "601": "961428fac3545d05ed9ca153e1b78e9d999bd3b021f885f5a15cc59979c9b63b",
+    "607": "67fcbba15465185537aa3948878731e094d9e2811a3c732f789b5f7fc8a31246"
+  },
+  "lexical_fraction": 0.35,
+  "lexical_protocol": "fcfa8483d10b61a1a5f4c8441092a66e14759283421f2ecf26b3860d14ac50ba",
+  "lexical_source": "fdb2d7bf72952a36ac2110f7ce6558f1576fefcf0bea641ef2ce9c2bd0d594b4",
+  "name": "nested-lexical-student-v1",
+  "nominee": "unchanged seed201",
+  "order": [
+    "601-aligned",
+    "601-rotated",
+    "607-rotated",
+    "607-aligned"
+  ],
+  "original_dev_opened": false,
+  "original_test_opened": false,
+  "parameters": 1062786,
+  "parent": {
+    "audit": "cd0acf480589b10564763c0d53e100ff96ad81e80a9b409f5155f494068a69ab",
+    "execution": "2ab0523f2daf1eb15dfa5d8519aefb3695b6ce48a5dd9198db75936df3c73d2e",
+    "freeze": "5676565a3c83a56bfa965ee201e73a0dcfe5ac552b084cd1546966f3726cdd01",
+    "marker": "3268c467e11e0ed57d7082d7232f8839586463c43fb5508cfc4032f927812839",
+    "protocol": "4d24320a049f06cda83e8e86a71c46a2537df18d8c44f10a34653b37bf95ca8f",
+    "receipt": "fc938d31c18440b279f83c7e6c58c002f05f5bbdd6422949d30b6dea7af747c9",
+    "report": "fcf2f4ca03cfd026f4ed5b2931efd89bf91a6e7aa2807530348f07ddc65ad38b"
+  },
+  "peak_lr": 0.002,
+  "plans": {
+    "601": {
+      "checkpoints": [
+        594,
+        1188
+      ],
+      "epoch_digests": [
+        "0d2922ed44a35860e84af6d30ea5472d62d1c1fd075e05c255a40af905825643",
+        "6bed3ff4dbe1b4579eb18ca5a4da7e23b307707bf55f4fd649659b0b6563a5f1",
+        "89b912f277fdb54f5580066b95dc967633b0951c577b466330530bbde5bc5ab0",
+        "60802209b3ca3a5c6d80fa01957f0a717f23f23e7faa4edc52dfb73403bb301a"
+      ],
+      "per_epoch": 297,
+      "steps": 1188
+    },
+    "607": {
+      "checkpoints": [
+        594,
+        1188
+      ],
+      "epoch_digests": [
+        "3624b4a15e92f370d1c2a1f35a8c6968cb4f8d6167e71769e828d033586238c2",
+        "77283ea9fcec4a1862fcec3811b9632db8edb5551fc314ec5812689ba7aa4317",
+        "7e6193a735aa933d71257db46a52cbb7c174f0975bbe263cf9a8ce2d16f9e700",
+        "1de6952900328e52296048e6af854d046389a35bce1027a3b67989af6628d0a7"
+      ],
+      "per_epoch": 297,
+      "steps": 1188
+    }
+  },
+  "pretrained_teacher": false,
+  "primary": "aligned_minus_rotated",
+  "prior_protocol": "4e4d37bbd565cba7772ccaf7dd5847fd642bb9eb650d688b97986cca596e70c2",
+  "reservation": 90.0,
+  "rng": 20270109,
+  "runtime": {
+    "cpu": "Intel(R) Xeon(R) Processor @ 2.90GHz",
+    "env": {
+      "MKL_NUM_THREADS": "2",
+      "NUMEXPR_NUM_THREADS": "2",
+      "OMP_NUM_THREADS": "2",
+      "OPENBLAS_NUM_THREADS": "2"
+    },
+    "kernel": "6.18.67",
+    "machine": "x86_64",
+    "numpy_build": "5fffb35eb220f733b8a1e23c4159825c746bd0b0664a11e5efca8a95e16596fa",
+    "packages": {
+      "numpy": "2.0.2",
+      "pyarrow": "19.0.1",
+      "safetensors": "0.5.3",
+      "scikit-learn": "1.6.1",
+      "scipy": "1.13.1",
+      "tokenizers": "0.21.0",
+      "torch": "2.5.1+cpu",
+      "transformers": "4.48.3"
+    },
+    "python": "3.9.25",
+    "torch_build": "ece527338e8b75c5f451a57d5f188b56ebd6a6a3a60075ee1a5c467823127ec0"
+  },
+  "sample": {
+    "fold": 0,
+    "labels_digest": "635da91a8d720a28b1606dfc4dc7a73fa846a73a2b307ca49b4cf42ef95ecd2c",
+    "lengths_digest": "938b68d83ea1de6893334c1878cae42b5dfe8e5cea5fe38830cfe8cf7af5c84d",
+    "matched": 8172,
+    "methods": {
+      "matched_block": {
+        "exposed_phrases_left": 0,
+        "fit_hash": "1c760551a118501c2d2f440a13a56fdae673a5450c6cc296708b27a0dfe2126c",
+        "n": 56863,
+        "ordered_hash": "85cce96fe6c22d7b14c3247e10e12cfed9a34ade059f1a39a1f238b059f7023b",
+        "positions": 735362,
+        "positive": 31951
+      },
+      "placebo": {
+        "exposed_phrases_left": 8172,
+        "fit_hash": "ec943f4e47ddb54e7d4cb184beaf33771758784edf45a0a1b654370039c22196",
+        "n": 56863,
+        "ordered_hash": "8f3f8e84086af37164da8a9128f3979d642a6c13928fe58ed84b9be525104bc6",
+        "positions": 735362,
+        "positive": 31951
+      }
+    },
+    "overlap_roots": 1128,
+    "query_count": 1175,
+    "query_indices": "951ad7f449f82b5f592635930c60f8ab93990d38017589fc545763321ef951a7"
+  },
+  "scope": "Exploratory training fold 0 only. Random student with pretrained WordPiece segmentation and nested linear training targets. No independent validation.",
+  "smoothing": 0.035,
+  "source": {
+    "DESIGN.md": "6a248a5246f91082694778cb12f247417c38c9f978c388a7f379146c216f6953",
+    "components.py": "2d8c4c012752dd64043a048d86c5d21711d9bdedcba59bc8eabf4d4eaa0550d2",
+    "nested.py": "9d9fafd1983edea7d52937670fde9a8fc0dd1951e3a46806400792e3d4488863",
+    "nested_eval.py": "88f53dae0dc58315adc7599b261b54478a54702cf08b1b04ca14cee6cbc7fb7c",
+    "precheck.py": "3d86e20141cd4874c8540827c3000413539d6c286cf9c771e085ef3d4b4315be",
+    "structure.json": "7342196fb9ebc5089743e79ce99e8d6ec7e647b7541270c522c8bf652bddb023",
+    "test_nested.py": "046e53f3c29d8a3aac910b51d1489d29f3d0f8e44fd8d2c3857350fe68332219",
+    "timing.json": "9c64668f5b3ce77bf3bc0b7eefd506f990752fa7885423d6dca2fbabbb992e71",
+    "transfer.py": "2abac61bc33f1a9f3a0fa5e170e1b657ce8bba0a88dba5bbe16fcf63176ae422"
+  },
+  "spare": 1000000000,
+  "sparse": "0473f604b89b8972b08ddff0a65a468be4aefcdd027ef8e3f7f077d6062741fe",
+  "state_cap": 13500000,
+  "states": 4,
+  "structure": {
+    "components": {
+      "assignment": "0b10a643254a76e3e9514d81df5160c82ba88ff8a7cad80cd8ec9b6405ec68cd",
+      "bag_links": 26,
+      "contained_pairs": 146750,
+      "distinct_components": 18611,
+      "folds": [
+        {
+          "fit": 45490,
+          "fit_hash": "c96499f754f1ff00d43897cebc61eaa50a519296bdf17abc7522cab1d59a267e",
+          "fold": 0,
+          "query": 11373,
+          "query_hash": "5762dd5167e53b6a045b602bfff501a81f9aae9577eb0fca8bba37b9fd4222bf"
+        },
+        {
+          "fit": 45490,
+          "fit_hash": "350d3dbb564aeabae8fb183d93b18987ae5c55532a18395638f6b04248b9732b",
+          "fold": 1,
+          "query": 11373,
+          "query_hash": "f44eca938b558b8cf7b272d9a1548698956156c1b920bec92dcd0b715fe00f16"
+        },
+        {
+          "fit": 45490,
+          "fit_hash": "0a9715878d7b8e5fe87479683a48c6cc0ebcd4e06f7060cb27e5c10595f92136",
+          "fold": 2,
+          "query": 11373,
+          "query_hash": "fb40696a0a670b090523f9fe304197cca976d5a4f596b8d8d07cf80888a85278"
+        },
+        {
+          "fit": 45491,
+          "fit_hash": "60f193318b6b83b0579e7425b48f9cc879f9c835e35332f494efdecdb2c41849",
+          "fold": 3,
+          "query": 11372,
+          "query_hash": "d207279fbcb5a291e301858c1cb38bdc21a52c36a6b14e6964435379907a1acc"
+        },
+        {
+          "fit": 45491,
+          "fit_hash": "36abb81f967a1e9caca96de43a856c5bb4bf7b6579b6700baf89f1f0841417c2",
+          "fold": 4,
+          "query": 11372,
+          "query_hash": "0eb7bf2dc71bcb981d0d54fd81fc584da47c8d496311d37d74faebcd9326e615"
+        }
+      ],
+      "largest": 182,
+      "rows": 56863,
+      "singletons": 13311,
+      "sizes": [
+        11373,
+        11373,
+        11373,
+        11372,
+        11372
+      ]
+    },
+    "rotation": {
+      "groups": 1066,
+      "movable": 56766,
+      "rotation": "51f63d2cb58dc077e3dc12f152c184b6540e231c9ee16e045af9ccecf2471252",
+      "singleton_groups": 97
+    }
+  },
+  "training_lexical_targets": true,
+  "transfers": 13500000,
+  "updates": 4752
+}

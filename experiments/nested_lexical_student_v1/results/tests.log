@@ -1,0 +1,40 @@
+Verified training-only histories: {'teacher_s': 23.1400098410013, 'teacher_cpu': 45.078446459999995, 'peak_inner_mib': 480.29, 'max_gap': 1.60120833925248e-06, 'steps': 4752, 'states': 4, 'bytes': 51711840, 'charges': 203.49305385700427, 'segment_s': 202.18964379099634, 'cpu_s': 398.28456829000004, 'peak_mib': 606.71, 'closures': 12}
+aligned_minus_rotated net: 36 pp: 1.53191 draws: [0.17021, 2.85106] convolution: [0.17021, 2.89362]
+aligned_minus_uniform net: 44 pp: 1.87234 draws: [0.68085, 3.06383] convolution: [0.68085, 3.06383]
+rotated_minus_uniform net: 8 pp: 0.34043 draws: [-0.76596, 1.44681] convolution: [-0.76596, 1.44681]
+7,050 training-root decisions; consider replication: True
+test_admission (test_nested_results.Records) ... ok
+test_between_gate_thresholds (test_nested_results.Records) ... ok
+test_changed_policy (test_nested_results.Records) ... ok
+test_complete (test_nested_results.Records) ... ok
+test_convolution (test_nested_results.Records) ... ok
+test_coverage (test_nested_results.Records) ... ok
+test_delta (test_nested_results.Records) ... ok
+test_distribution (test_nested_results.Records) ... ok
+test_gate (test_nested_results.Records) ... ok
+test_historical_cache (test_nested_results.Records) ... ok
+test_loss (test_nested_results.Records) ... ok
+test_margins (test_nested_results.Records) ... ok
+test_membership (test_nested_results.Records) ... ok
+test_midpoint_mutation (test_nested_results.Records) ... ok
+test_midpoint_not_checkpoint (test_nested_results.Records) ... ok
+test_nomination (test_nested_results.Records) ... ok
+test_original_test (test_nested_results.Records) ... ok
+test_patterns (test_nested_results.Records) ... ok
+test_prior_endpoint (test_nested_results.Records) ... ok
+test_repeated_predictions (test_nested_results.Records) ... ok
+test_seeds (test_nested_results.Records) ... ok
+test_solvers (test_nested_results.Records) ... ok
+test_state_parent (test_nested_results.Records) ... ok
+test_target_count (test_nested_results.Records) ... ok
+test_target_separation (test_nested_results.Records) ... ok
+test_target_stream (test_nested_results.Records) ... ok
+test_time (test_nested_results.Records) ... ok
+test_trace (test_nested_results.Records) ... ok
+test_unclosed (test_nested_results.Records) ... ok
+test_variation (test_nested_results.Records) ... ok
+
+----------------------------------------------------------------------
+Ran 30 tests in 0.311s
+
+OK

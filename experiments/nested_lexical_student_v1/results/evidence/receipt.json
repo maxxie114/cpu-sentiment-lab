@@ -1,0 +1,10 @@
+{
+  "caches": {
+    "601-aligned": "cd0a72dc163df1afb46b9d27829bd3e01e094ac2efe41ce9d3173d7a7779a40b",
+    "601-rotated": "20189885cbc2145fcd95cd9bb3a6006cde39e96e436385da132050a567492b78",
+    "607-aligned": "367ef35d7daf503b7de269c1069f6a84a81d618740fb19a3040a7bd45f16f5f3",
+    "607-rotated": "51712144dec4bdd60570a9a9aaeff6c888ce21c8acd1b24162fee679a795bd5e"
+  },
+  "marker": "4311533fbc80196fb0509541bef88e080ef6833df6c6141e73cd36c92b5c4d2c",
+  "report": "f78fdf3e18722b0ec0c32dbe49f072af8cdb7db70bee0014f66f91a37d0f9eb1"
+}
