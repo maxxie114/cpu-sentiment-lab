@@ -1,0 +1,90 @@
+5 outer blocks, 25 inner splits, 40 pass layouts, 30 planned students and 33,120 proposed updates. No fits.
+Disk at snapshot: 1067802624 required before teachers: 1458500000 before students: 1450500000
+Design only; no automatic launch.
+PR54/63/64/66/72 pins, original source functions, timing and five outer memberships verified.
+5 outer blocks, 25 inner splits, 40 pass layouts, 30 planned students and 33,120 proposed updates. No fits.
+Disk at snapshot: 1067802624 required before teachers: 1458500000 before students: 1450500000
+Design only; no automatic launch.
+test_boundary (test_contracts.Decision) ... ok
+test_contradiction (test_contracts.Decision) ... ok
+test_loss (test_contracts.Decision) ... ok
+test_low_one (test_contracts.Decision) ... ok
+test_one_seed (test_contracts.Decision) ... ok
+test_three_blocks (test_contracts.Decision) ... ok
+test_alternate_order (test_contracts.Planning) ... ok
+test_bad_index (test_contracts.Planning) ... ok
+test_budgets (test_contracts.Planning) ... ok
+test_byte_order (test_contracts.Planning) ... ok
+test_cap (test_contracts.Planning) ... ok
+test_counts (test_contracts.Planning) ... ok
+test_floor_boundary (test_contracts.Planning) ... ok
+test_full_debit (test_contracts.Planning) ... ok
+test_grid (test_contracts.Planning) ... ok
+test_large_rate (test_contracts.Planning) ... ok
+test_last_index (test_contracts.Planning) ... ok
+test_no_freeze_on_prefix (test_contracts.Planning) ... ok
+test_no_negative_budget (test_contracts.Planning) ... ok
+test_no_pilot_index_reuse (test_contracts.Planning) ... ok
+test_no_reset (test_contracts.Planning) ... ok
+test_out_of_order (test_contracts.Planning) ... ok
+test_overdue (test_contracts.Planning) ... ok
+test_parameters (test_contracts.Planning) ... ok
+test_partial (test_contracts.Planning) ... ok
+test_rate (test_contracts.Planning) ... ok
+test_shift_fraction (test_contracts.Planning) ... ok
+test_short_batch_shuffled (test_contracts.Planning) ... ok
+test_short_tail (test_contracts.Planning) ... ok
+test_slot_bounds (test_contracts.Planning) ... ok
+test_steps (test_contracts.Planning) ... ok
+test_stray (test_contracts.Planning) ... ok
+test_timing_guard (test_contracts.Planning) ... ok
+test_two_votes (test_contracts.Planning) ... ok
+test_assignment_corruption (test_preflight.Receipt) ... ok
+test_bad_outer (test_preflight.Receipt) ... ok
+test_clean (test_preflight.Receipt) ... ok
+test_contact (test_preflight.Receipt) ... ok
+test_cut_group (test_preflight.Receipt) ... ok
+test_double_counted_edge (test_preflight.Receipt) ... ok
+test_epoch_reused (test_preflight.Receipt) ... ok
+test_false_movable (test_preflight.Receipt) ... ok
+test_future_recovery_budget (test_preflight.Receipt) ... ok
+test_gate_inherited (test_preflight.Receipt) ... ok
+test_hardcoded_fold (test_preflight.Receipt) ... ok
+test_implicit_rootless_addback (test_preflight.Receipt) ... ok
+test_lost_inner_root (test_preflight.Receipt) ... ok
+test_memory (test_preflight.Receipt) ... ok
+test_missing_pass (test_preflight.Receipt) ... ok
+test_missing_receiver (test_preflight.Receipt) ... ok
+test_no_fold_zero (test_preflight.Receipt) ... ok
+test_no_staging (test_preflight.Receipt) ... ok
+test_nonzero_runs (test_preflight.Receipt) ... ok
+test_old_fold_gate (test_preflight.Receipt) ... ok
+test_order_mismatch (test_preflight.Receipt) ... ok
+test_partial_refs (test_preflight.Receipt) ... ok
+test_pristine (test_preflight.Receipt) ... ok
+test_projected (test_preflight.Receipt) ... ok
+test_promote (test_preflight.Receipt) ... ok
+test_repeated_ordinal_tag (test_preflight.Receipt) ... ok
+test_seed_mismatch (test_preflight.Receipt) ... ok
+test_short_batch_last_pass (test_preflight.Receipt) ... ok
+test_source (test_preflight.Receipt) ... ok
+test_storage (test_preflight.Receipt) ... ok
+test_teacher_edge (test_preflight.Receipt) ... ok
+test_timing_memory (test_preflight.Receipt) ... ok
+test_workload (test_preflight.Receipt) ... ok
+test_wrong_number (test_preflight.Receipt) ... ok
+test_wrong_panel (test_preflight.Receipt) ... ok
+test_cuts (test_operator.LocalGlobal) ... ok
+test_duplicates (test_operator.LocalGlobal) ... ok
+test_local (test_operator.LocalGlobal) ... ok
+test_missing (test_operator.LocalGlobal) ... ok
+test_receipt (test_operator.LocalGlobal) ... ok
+test_reverse (test_operator.LocalGlobal) ... ok
+
+----------------------------------------------------------------------
+Ran 75 tests in 0.177s
+
+OK
+5 outer blocks, 25 inner splits, 40 pass layouts, 30 planned students and 33,120 proposed updates. No fits.
+Disk at snapshot: 1067802624 required before teachers: 1458500000 before students: 1450500000
+Design only; no automatic launch.
