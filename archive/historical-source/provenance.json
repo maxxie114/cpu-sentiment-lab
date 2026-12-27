@@ -1,0 +1,44 @@
+[
+  {
+    "file": "pretext/scripts/package_pretext_followon.py",
+    "source_archive": "pretext/sst-transformer-pretext-dev-source.zip",
+    "source_member": "sst-transformer-pretext-dev/scripts/package_pretext_followon.py",
+    "sha256": "f107a2f92c436d055e5bc197c1a935c3ca7af6596dfc921d4f0af377655e9fe0"
+  },
+  {
+    "file": "representation90/scripts/package_repr.py",
+    "source_archive": "representation90/cpu-sentiment-lab-v0.5.0-source.zip",
+    "source_member": "cpu-sentiment-lab-v0.5.0-source/scripts/package_repr.py",
+    "sha256": "88e5f7765b28cf97b84acaa8df705b2cc431692675c01f4e383e9ef4afc70ba7"
+  },
+  {
+    "file": "scratch80/scripts/package_scratch_plus.py",
+    "source_archive": "scratch80/cpu-sentiment-scratch-plus-source.zip",
+    "source_member": "cpu-sentiment-scratch-plus/scripts/package_scratch_plus.py",
+    "sha256": "cd67206177623a9b34536cb924ae09f4022b2a86559ba845ac6f0608a2fcb977"
+  },
+  {
+    "file": "scratch80/scripts/report_scratch_plus.py",
+    "source_archive": "scratch80/cpu-sentiment-scratch-plus-source.zip",
+    "source_member": "cpu-sentiment-scratch-plus/scripts/report_scratch_plus.py",
+    "sha256": "eaaf04a497604760ed49d2c4a6e9ebbb950d72c90725dc4639ae37b05a62dc73"
+  },
+  {
+    "file": "transfer/validate_roster.py",
+    "source_archive": "transfer/independent-sentiment-evaluation-protocol.zip",
+    "source_member": "evaluation-protocol/validate_roster.py",
+    "sha256": "4aa03e52248639255f103a066ad1d28584013bcbb26039434bd80157329189f5"
+  },
+  {
+    "file": "transfer/test_validate_roster.py",
+    "source_archive": "transfer/independent-sentiment-evaluation-protocol.zip",
+    "source_member": "evaluation-protocol/test_validate_roster.py",
+    "sha256": "e1747fdd58d1e4b87852140371bbde02086522ef2729c12b0fd7a3421f26e662"
+  },
+  {
+    "file": "transfer/package_protocol.py",
+    "source_archive": "transfer/independent-sentiment-evaluation-protocol.zip",
+    "source_member": "evaluation-protocol/package_protocol.py",
+    "sha256": "283f5f2d16502de28ae72a8e3d3b86545d6119463dcb6ac17bcac1e2dc51f4d3"
+  }
+]

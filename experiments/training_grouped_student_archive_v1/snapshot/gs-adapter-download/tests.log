@@ -1,0 +1,106 @@
+Full grid implementation: 25 planned teachers, 30 planned students. Synthetic: 30 tiny models, 17 rejection scenarios, 36,282 generated decisions in the separate scale test. No SST fits or results.
+Recorded admission: BLOCKED. Check present space separately. Protocol SHA-256: 3d5e91994ad96f56d6d9d73a2a30179b10b68f5de0d366d804169b6d103fc08e
+PR76 evidence and source bindings match.
+Verified PR54/63/64/66/72 sources and contracts.
+Full grid implementation: 25 planned teachers, 30 planned students. Synthetic: 30 tiny models, 17 rejection scenarios, 36,282 generated decisions in the separate scale test. No SST fits or results.
+Recorded admission: BLOCKED. Check present space separately. Protocol SHA-256: 3d5e91994ad96f56d6d9d73a2a30179b10b68f5de0d366d804169b6d103fc08e
+----------------------------------------------------------------------
+Ran 45 tests in 0.015s
+
+OK
+test_after_teachers (test_guards.Budget) ... ok
+test_credit_order (test_guards.Budget) ... ok
+test_duplicate (test_guards.Budget) ... ok
+test_fail_before_writer (test_guards.Budget) ... ok
+test_full_cap (test_guards.Budget) ... ok
+test_initial (test_guards.Budget) ... ok
+test_invalid_resume (test_guards.Budget) ... ok
+test_missing_close_debits_full (test_guards.Budget) ... ok
+test_nan (test_guards.Budget) ... ok
+test_no_credit_stray (test_guards.Budget) ... ok
+test_no_negative (test_guards.Budget) ... ok
+test_overrun (test_guards.Budget) ... ok
+test_per_terminal (test_guards.Budget) ... ok
+test_protected_overlap (test_guards.Budget) ... ok
+test_readonly_admit (test_guards.Budget) ... ok
+test_recovered (test_guards.Budget) ... ok
+test_require_buffer (test_guards.Budget) ... ok
+test_short_one (test_guards.Budget) ... ok
+test_stage_no_credit (test_guards.Budget) ... ok
+test_bad_quantity (test_guards.Evidence) ... ok
+test_disjoint_evaluation (test_guards.Evidence) ... ok
+test_duplicate_fault (test_guards.Evidence) ... ok
+test_false_real_result (test_guards.Evidence) ... ok
+test_forecast_not_authority (test_guards.Evidence) ... ok
+test_incomplete_draws (test_guards.Evidence) ... ok
+test_missing_copy (test_guards.Evidence) ... ok
+test_parent_subset (test_guards.Evidence) ... ok
+test_projected_space (test_guards.Evidence) ... ok
+test_snapshot (test_guards.Evidence) ... ok
+test_synthetic (test_guards.Evidence) ... ok
+test_wrong_fixture (test_guards.Evidence) ... ok
+test_cache_only_audit (test_guards.States) ... ok
+test_duplicate_score_refused (test_guards.States) ... ok
+test_hash_exact (test_guards.States) ... ok
+test_hash_short (test_guards.States) ... ok
+test_incomplete_targets (test_guards.States) ... ok
+test_invalid_restore_before_credit (test_guards.States) ... ok
+test_no_filename_credit (test_guards.States) ... ok
+test_no_subset (test_guards.States) ... ok
+test_no_witness_skip (test_guards.States) ... ok
+test_old_treatment (test_guards.States) ... ok
+test_run_path_guard (test_guards.States) ... ok
+test_same_model (test_guards.States) ... ok
+test_syntax (test_guards.States) ... ok
+test_unsupported_arm (test_guards.States) ... ok
+test_bad_loss_match (test_analysis.Paired) ... ok
+test_boolean (test_analysis.Paired) ... ok
+test_compare_corrupt_draw (test_analysis.Paired) ... ok
+test_count (test_analysis.Paired) ... ok
+test_duplicated_response (test_analysis.Paired) ... ok
+test_float (test_analysis.Paired) ... ok
+test_gates (test_analysis.Paired) ... ok
+test_group_split (test_analysis.Paired) ... ok
+test_label (test_analysis.Paired) ... ok
+test_loss (test_analysis.Paired) ... ok
+test_loss_gate (test_analysis.Paired) ... ok
+test_marker (test_analysis.Paired) ... ok
+test_match (test_analysis.Paired) ... ok
+test_missing_endpoint (test_analysis.Paired) ... ok
+test_no_nonpositive_den (test_analysis.Paired) ... ok
+test_positive_tie (test_analysis.Paired) ... ok
+test_reordered_query (test_analysis.Paired) ... ok
+test_repeated_largest (test_analysis.Paired) ... ok
+test_sample_ranks (test_analysis.Paired) ... ok
+test_two_votes (test_analysis.Paired) ... ok
+test_variable_denominator (test_analysis.Paired) ... ok
+test_wrong_arm (test_analysis.Paired) ... ok
+test_wrong_model (test_analysis.Paired) ... ok
+test_zero_net_integer (test_analysis.Paired) ... ok
+test_actual_block (test_runtime.Slots) ... ok
+test_arm_instances (test_runtime.Slots) ... ok
+test_duplicate_ordinal (test_runtime.Slots) ... ok
+test_five_blocks (test_runtime.Slots) ... ok
+test_group_across_blocks (test_runtime.Slots) ... ok
+test_historical_timing (test_runtime.Slots) ... ok
+test_labels_not_in_fold (test_runtime.Slots) ... ok
+test_parent_arguments (test_runtime.Slots) ... ok
+test_reference_phase_identity (test_runtime.Slots) ... ok
+test_remapped_slot (test_runtime.Slots) ... ok
+test_treatment_streams_bound (test_runtime.Slots) ... ok
+test_unexpected_fold (test_runtime.Slots) ... ok
+test_acceptable (test_runtime.Strata) ... ok
+test_changed_trace (test_runtime.Strata) ... ok
+test_content (test_runtime.Strata) ... ok
+test_label_preservation (test_runtime.Strata) ... ok
+test_mixed_inner (test_runtime.Strata) ... ok
+test_permutation (test_runtime.Strata) ... ok
+test_required_shift (test_runtime.Strata) ... ok
+test_roles (test_runtime.Strata) ... ok
+test_same_stream (test_runtime.Strata) ... ok
+test_special (test_runtime.Strata) ... ok
+
+----------------------------------------------------------------------
+Ran 91 tests in 0.087s
+
+OK

@@ -1,0 +1,27 @@
+{
+  "arch": {
+    "dropout": 0.12,
+    "heads": 4,
+    "layers": 2,
+    "lexical": 32,
+    "max_len": 64,
+    "vocab_size": 30522,
+    "width": 64
+  },
+  "endpoint_step": 1104,
+  "id2label": {
+    "0": "negative",
+    "1": "positive"
+  },
+  "initialization": "random",
+  "kind": "grouped_wordpiece_transformer_v1",
+  "max_length": 64,
+  "model_class": "Student",
+  "parameters": 1062786,
+  "pretrained_neural_supervision": false,
+  "pretrained_neural_weights": false,
+  "pretrained_segmentation": true,
+  "protocol_sha256": "3d5e91994ad96f56d6d9d73a2a30179b10b68f5de0d366d804169b6d103fc08e",
+  "recommended": false,
+  "status": "UNEVALUATED"
+}

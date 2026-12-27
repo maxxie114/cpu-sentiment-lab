@@ -1,0 +1,426 @@
+{
+  "entries": [
+    {
+      "block": 0,
+      "bytes": 4254160,
+      "evaluated": false,
+      "file": "weights/0-601-uniform.safetensors",
+      "model_digest": "da2286e79925b03328e4d4cd727c337ba95e8478e3412b73beb94d643195d86d",
+      "seed": 601,
+      "sha256": "9ae71fa3541b1a89e12fc1359feb1fe8841c800c1d77cf586977a1bb97350270",
+      "treatment": "uniform"
+    },
+    {
+      "block": 0,
+      "bytes": 4254160,
+      "evaluated": false,
+      "file": "weights/0-601-aligned.safetensors",
+      "model_digest": "83a170eb426c7299a39732a7567a553c0b6df43a9e11b4d60b27b57933616621",
+      "seed": 601,
+      "sha256": "bb33dee7ea34a9aec75e632f330305fbe2a1f5088285959df1dcf34641fa06f8",
+      "treatment": "aligned"
+    },
+    {
+      "block": 0,
+      "bytes": 4254160,
+      "evaluated": false,
+      "file": "weights/0-601-rotated.safetensors",
+      "model_digest": "74cfa0c0ce5d90c0e6e33035c8813dfc9b1a3064cc4acc9da5aa0ba3c0368e64",
+      "seed": 601,
+      "sha256": "302336fca573afb5062f7926d693abd8f9b3db2eeea09bd423506b6a35e9edc8",
+      "treatment": "rotated"
+    },
+    {
+      "block": 0,
+      "bytes": 4254160,
+      "evaluated": false,
+      "file": "weights/0-607-aligned.safetensors",
+      "model_digest": "9ef727f1b4634ad52c5e718dcd1ccb78ddcac51a68d2d69665140e36b8cee63e",
+      "seed": 607,
+      "sha256": "9bddfe1b7aaeecaaad101f65aa7c26a5ad4d6e1f4abd9a04b4361a6a3253daca",
+      "treatment": "aligned"
+    },
+    {
+      "block": 0,
+      "bytes": 4254160,
+      "evaluated": false,
+      "file": "weights/0-607-uniform.safetensors",
+      "model_digest": "f035ae08444e358ac765c0e67e451ad9a116aed4bb9b4312f0641b3c7d899cdd",
+      "seed": 607,
+      "sha256": "a138c341865591e30701eb7fa4823240dcf87fa2fb45fa005810a046d4858f15",
+      "treatment": "uniform"
+    },
+    {
+      "block": 0,
+      "bytes": 4254160,
+      "evaluated": false,
+      "file": "weights/0-607-rotated.safetensors",
+      "model_digest": "51de6b2325072bf5fcb67e9e94bd098ef04ce853aa34ce4f74b7d1c4e94f124d",
+      "seed": 607,
+      "sha256": "14bd9f997c84ea49c58666659e057a2fa60c2d269c355a72f9998fbbb0474ce2",
+      "treatment": "rotated"
+    },
+    {
+      "block": 1,
+      "bytes": 4254160,
+      "evaluated": false,
+      "file": "weights/1-601-aligned.safetensors",
+      "model_digest": "08784c321e41585b613680cf327c9a338d8fe271500bc4fcb0fbde3f27c870a2",
+      "seed": 601,
+      "sha256": "f6663a25809c1acfc7164bcfd8717de88b46a198a71d6c381d99e777b7775505",
+      "treatment": "aligned"
+    },
+    {
+      "block": 1,
+      "bytes": 4254160,
+      "evaluated": false,
+      "file": "weights/1-601-rotated.safetensors",
+      "model_digest": "92b4766415b9d6deb6f434695e7ad3d60732637da9bf477b6f9ae6eed4309e02",
+      "seed": 601,
+      "sha256": "db70865d1b894b7d824b2af6ed19abfc576ea1c66ddaa878166109ed6c365e92",
+      "treatment": "rotated"
+    },
+    {
+      "block": 1,
+      "bytes": 4254160,
+      "evaluated": false,
+      "file": "weights/1-601-uniform.safetensors",
+      "model_digest": "51f503629b597c7d5e7f1af7b5afe474f235634c913dad4463f74f3d2fda65ec",
+      "seed": 601,
+      "sha256": "bf184cd8de3f2ade302468bd10c932dcf0df4bc514a64223ce11b561017a4b18",
+      "treatment": "uniform"
+    },
+    {
+      "block": 1,
+      "bytes": 4254160,
+      "evaluated": false,
+      "file": "weights/1-607-uniform.safetensors",
+      "model_digest": "7a442547135f7b47edd77029f5849ba422157cdadae52a7e6f91c83034c32414",
+      "seed": 607,
+      "sha256": "5aa4f2f84ff11d1e73a33d670c2fbdb56f8fe80861d8d5bd600269b0da6501f3",
+      "treatment": "uniform"
+    },
+    {
+      "block": 1,
+      "bytes": 4254160,
+      "evaluated": false,
+      "file": "weights/1-607-rotated.safetensors",
+      "model_digest": "3187944cb8703af0a76af131e33988d13865c0f39b8ad5d8b168b990baf3a5bb",
+      "seed": 607,
+      "sha256": "f00bd541dc6c3f6d4dbcc0dcb1c1deae73bbf7f0b37a96d98dd49c111f19586a",
+      "treatment": "rotated"
+    },
+    {
+      "block": 1,
+      "bytes": 4254160,
+      "evaluated": false,
+      "file": "weights/1-607-aligned.safetensors",
+      "model_digest": "e765444fe2c208345078d6c72eeab863802786ba7ffc7590ae0fd08d5a6206f7",
+      "seed": 607,
+      "sha256": "2517b3239a09531c60a2a5b7364f1db29bae2f652734c3f25523a02817824427",
+      "treatment": "aligned"
+    },
+    {
+      "block": 2,
+      "bytes": 4254160,
+      "evaluated": false,
+      "file": "weights/2-601-rotated.safetensors",
+      "model_digest": "e12bcec8400ac899ae224a082832dec0ca4b6dec3e34e3314a08c4ce1b0ae487",
+      "seed": 601,
+      "sha256": "130c591dae68962644f68b7b6f3bf32267a2f18f3508d938c354b77827719be0",
+      "treatment": "rotated"
+    },
+    {
+      "block": 2,
+      "bytes": 4254160,
+      "evaluated": false,
+      "file": "weights/2-601-uniform.safetensors",
+      "model_digest": "2b48a3a21f81b87104d85c129ac839e09819d907fd5a9c9b9fb6d0161347e57f",
+      "seed": 601,
+      "sha256": "bd968a2874a36a03728b0df34bea935312253e3f782b384cb0ef8d515ab64223",
+      "treatment": "uniform"
+    },
+    {
+      "block": 2,
+      "bytes": 4254160,
+      "evaluated": false,
+      "file": "weights/2-601-aligned.safetensors",
+      "model_digest": "41203389b19e6d7a11a0b16d2598e59a5bdbc51b0496b68d7eb9cbe082061214",
+      "seed": 601,
+      "sha256": "1fa495b5c8d26a3217e2aba853a8ceda41014f5d43230bbd084c5d31483aac91",
+      "treatment": "aligned"
+    },
+    {
+      "block": 2,
+      "bytes": 4254160,
+      "evaluated": false,
+      "file": "weights/2-607-rotated.safetensors",
+      "model_digest": "2a02ad7ab701497e7ee822e070b54ace87dc230d089163b103dc2d4b2dc19464",
+      "seed": 607,
+      "sha256": "9638f2d884a3fe34b15008d2f004a5e9b71ae46c3c19a8a6753218c7f464560c",
+      "treatment": "rotated"
+    },
+    {
+      "block": 2,
+      "bytes": 4254160,
+      "evaluated": false,
+      "file": "weights/2-607-aligned.safetensors",
+      "model_digest": "a5277c7f1bf4da91485dd75176fde17db5b6255281ad75261048a6f64b4caa95",
+      "seed": 607,
+      "sha256": "cf56472e00a663832c4cc57cf63165cec4dc1f323c1396eac07f31d174b91e26",
+      "treatment": "aligned"
+    },
+    {
+      "block": 2,
+      "bytes": 4254160,
+      "evaluated": false,
+      "file": "weights/2-607-uniform.safetensors",
+      "model_digest": "53b681896069abca0e5a957710ed438864a7301ea7b784435cd7a141c075d309",
+      "seed": 607,
+      "sha256": "85089686114846bb1fe719cd88ea6b28eef178bdfd5d4773993ffa3fd573358f",
+      "treatment": "uniform"
+    },
+    {
+      "block": 3,
+      "bytes": 4254160,
+      "evaluated": false,
+      "file": "weights/3-601-uniform.safetensors",
+      "model_digest": "ebddae91c4971a860cb9653face5ac243d7fe6010a7e169a752eb75dc1011699",
+      "seed": 601,
+      "sha256": "a14bb527cec38430e7efc8c504ee4be326b8ef2714e735842ad58a6bc0c4f40f",
+      "treatment": "uniform"
+    },
+    {
+      "block": 3,
+      "bytes": 4254160,
+      "evaluated": false,
+      "file": "weights/3-601-aligned.safetensors",
+      "model_digest": "2ae41c61e79e7f2d63e4f722cb5b2e994da6b672bc1037e5b11d713ca6a33fb9",
+      "seed": 601,
+      "sha256": "1e85a6ecfc3bf1bda397eb5f40e7bbfca4392930a4d6f395d632464b6696b0c8",
+      "treatment": "aligned"
+    },
+    {
+      "block": 3,
+      "bytes": 4254160,
+      "evaluated": false,
+      "file": "weights/3-601-rotated.safetensors",
+      "model_digest": "9e984e9917c7303b05ddb757e2d899b44f956a3a8daa71e2655149e14b86c6ff",
+      "seed": 601,
+      "sha256": "74f5bc9776e1f33f370a59c3cf40b87eb9a99bab2a1f6db6e0546159b37cbdd6",
+      "treatment": "rotated"
+    },
+    {
+      "block": 3,
+      "bytes": 4254160,
+      "evaluated": false,
+      "file": "weights/3-607-aligned.safetensors",
+      "model_digest": "decd897f83955a4450eaec27e52e359d370248674e088832f3ddfd0b0c053a66",
+      "seed": 607,
+      "sha256": "e963ec71f844bac22c5dcbb5c7d8b6c7290bf48654939b5a32370f69baf91f4f",
+      "treatment": "aligned"
+    },
+    {
+      "block": 3,
+      "bytes": 4254160,
+      "evaluated": false,
+      "file": "weights/3-607-uniform.safetensors",
+      "model_digest": "bb9d08e102f6874251d10d7b27a1ce2e5572f054b9d3995f2dc67d5a63f510d6",
+      "seed": 607,
+      "sha256": "e39ea3edaf17a9067cdca82311a5257043490c89314d93deb8d1ccbd7790132f",
+      "treatment": "uniform"
+    },
+    {
+      "block": 3,
+      "bytes": 4254160,
+      "evaluated": false,
+      "file": "weights/3-607-rotated.safetensors",
+      "model_digest": "3828a96237782a0e76447f233e0a6ddbcf9292557c61ae407f824fdf46b1519a",
+      "seed": 607,
+      "sha256": "83eb0c8d8fe7de204b0ac7a6349838d7171fb0950fe64834141ff99d487b24ef",
+      "treatment": "rotated"
+    },
+    {
+      "block": 4,
+      "bytes": 4254160,
+      "evaluated": false,
+      "file": "weights/4-601-aligned.safetensors",
+      "model_digest": "c46d3caeb4e873ddb372e5821f2531422d5084761b26b719cb0ecba549daf2b3",
+      "seed": 601,
+      "sha256": "5a4f4a2e2d41baafb4c3594696c4a8f2e1b6b15f29441482063e55be35d5d16f",
+      "treatment": "aligned"
+    },
+    {
+      "block": 4,
+      "bytes": 4254160,
+      "evaluated": false,
+      "file": "weights/4-601-rotated.safetensors",
+      "model_digest": "aee546e1254f8c6317fed29907a4fdfa97877c1497b0015a26140238f8365e9a",
+      "seed": 601,
+      "sha256": "25089a5e979c4bab717312886d70c025079e430e3cb6983c6ed9de90ef4813ab",
+      "treatment": "rotated"
+    },
+    {
+      "block": 4,
+      "bytes": 4254160,
+      "evaluated": false,
+      "file": "weights/4-601-uniform.safetensors",
+      "model_digest": "9586554d622dc5152f33fd30affc0b2962235e71fc6c0422ac748c3a6532a97f",
+      "seed": 601,
+      "sha256": "a52a769ad8265228ac43a6910e9e7181a5dfd54e1169dbbdf5c97a40af53d51a",
+      "treatment": "uniform"
+    },
+    {
+      "block": 4,
+      "bytes": 4254160,
+      "evaluated": false,
+      "file": "weights/4-607-uniform.safetensors",
+      "model_digest": "5b451f120633f641f31dd21be34c012c2df29f362306b4c85db39aab4c534a2f",
+      "seed": 607,
+      "sha256": "656ec0a8259ecad54919e72be7ce1dc6308eb70abac7661fc553ade65212186d",
+      "treatment": "uniform"
+    },
+    {
+      "block": 4,
+      "bytes": 4254160,
+      "evaluated": false,
+      "file": "weights/4-607-rotated.safetensors",
+      "model_digest": "0fb8b9ea9e3bbcbbc562e4ddc45a8286d19b1174a67f7ffd9d0b8b58788862b9",
+      "seed": 607,
+      "sha256": "e12b51996845ba94df8d7078a18c78ebc7136db19d2c1ffe54757b5d0c55121f",
+      "treatment": "rotated"
+    },
+    {
+      "block": 4,
+      "bytes": 4254160,
+      "evaluated": false,
+      "file": "weights/4-607-aligned.safetensors",
+      "model_digest": "1958f93f0f26d0bf8e609110a5f909daa151e042a61c537f9695d7afcbde11d2",
+      "seed": 607,
+      "sha256": "d3e22270a19c7ece73d7651608d0640d3e0acd2a63a9133df404bb977ab0930c",
+      "treatment": "aligned"
+    }
+  ],
+  "shapes": {
+    "classifier.0.bias": [
+      192
+    ],
+    "classifier.0.weight": [
+      192
+    ],
+    "classifier.1.bias": [
+      64
+    ],
+    "classifier.1.weight": [
+      64,
+      192
+    ],
+    "classifier.4.bias": [
+      2
+    ],
+    "classifier.4.weight": [
+      2,
+      64
+    ],
+    "layers.0.linear1.bias": [
+      128
+    ],
+    "layers.0.linear1.weight": [
+      128,
+      64
+    ],
+    "layers.0.linear2.bias": [
+      64
+    ],
+    "layers.0.linear2.weight": [
+      64,
+      128
+    ],
+    "layers.0.norm1.bias": [
+      64
+    ],
+    "layers.0.norm1.weight": [
+      64
+    ],
+    "layers.0.norm2.bias": [
+      64
+    ],
+    "layers.0.norm2.weight": [
+      64
+    ],
+    "layers.0.self_attn.in_proj_bias": [
+      192
+    ],
+    "layers.0.self_attn.in_proj_weight": [
+      192,
+      64
+    ],
+    "layers.0.self_attn.out_proj.bias": [
+      64
+    ],
+    "layers.0.self_attn.out_proj.weight": [
+      64,
+      64
+    ],
+    "layers.1.linear1.bias": [
+      128
+    ],
+    "layers.1.linear1.weight": [
+      128,
+      64
+    ],
+    "layers.1.linear2.bias": [
+      64
+    ],
+    "layers.1.linear2.weight": [
+      64,
+      128
+    ],
+    "layers.1.norm1.bias": [
+      64
+    ],
+    "layers.1.norm1.weight": [
+      64
+    ],
+    "layers.1.norm2.bias": [
+      64
+    ],
+    "layers.1.norm2.weight": [
+      64
+    ],
+    "layers.1.self_attn.in_proj_bias": [
+      192
+    ],
+    "layers.1.self_attn.in_proj_weight": [
+      192,
+      64
+    ],
+    "layers.1.self_attn.out_proj.bias": [
+      64
+    ],
+    "layers.1.self_attn.out_proj.weight": [
+      64,
+      64
+    ],
+    "norm.bias": [
+      64
+    ],
+    "norm.weight": [
+      64
+    ],
+    "positions.weight": [
+      64,
+      64
+    ],
+    "tokens.0.weight": [
+      30522,
+      32
+    ],
+    "tokens.1.weight": [
+      64,
+      32
+    ]
+  },
+  "status": "UNEVALUATED",
+  "tensors_per_state": 35
+}

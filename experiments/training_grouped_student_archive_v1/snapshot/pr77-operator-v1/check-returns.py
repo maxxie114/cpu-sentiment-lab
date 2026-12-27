@@ -1,0 +1,13 @@
+from panel import *
+from collections import Counter
+N=int(sys.argv[1]);assert N in range(1,31);freeze_barrier();g.exact(R/'witnesses',{n+'.json' for n in names[:N]});g.exact(P/'custody',{f'{i:02d}'+suffix for i in range(N) for suffix in ('.json','.transfer.json','.revoked','.denial.json')});idx=rd(P/'storage-index.json','f559e93cf82c5f78d168ba58d5144ebf46b8413f76e50dfa2af0b18216e0d56e');assert idx['source_manifest']==H(P/'terminal-inventory.json');meta=idx['rows'];assert [x['arm'] for x in meta]==names;out={};tags=set();records={};proofs={};denied=Counter();sizes=[];peaks=[];ff=[]
+for i,k in enumerate(names[:N]):
+ n=f'{i:02d}';v=meta[i];assert rd(P/'ids'/(n+'.json'))==v and v['reference']==g.hx(v['stored_id'].encode()) and v['reference'] not in tags;tags.add(v['reference']);assert not list(Path(os.environ['PRIVATE_RETURN_DIRECTORY']).glob(v['stored_id']+'_*'));assert v['arm']==k and v['number']==i
+ d=P/'custody';w=rd(d/(n+'.json'));t=rd(d/(n+'.transfer.json'),w['private_return_sha']);q=rd(d/(n+'.denial.json'),w['revocation_receipt']);a=rd(R/'witnesses'/(k+'.json'),w['witness']);assert w['number']==i and w['name']==q['arm']==t['arm']==k and q['status']==404 and t['http']==200 and t['max_chunk']<=4096 and t['verified_before_final_byte'] and t['data_chunks']>0 and t['redirects'] in (0,1)
+ assert t['sha256']==w['state_hash']==v['payload']==a['payload'] and a['done']==v['done'] and 0<t['bytes']==w['bytes']==v['bytes']==a['bytes']<=13500000
+ assert v['reference']==q['reference']==w['reference']==t['reference']==a['private_reference_digest']==(d/(n+'.revoked')).read_text().strip();assert not any(b'https://' in f.read_bytes() for f in d.glob(n+'.*'))
+ base='witness-'+n;assert (P/(base+'.status')).read_text().strip()=='0' and H(P/(base+'.log'))==w['receiver'];z=rd(P/(base+'.elapsed'));assert z['exit']==0;peaks.append(z['rss_KiB']);ff.append(z['seconds']);records[k]=inspect(k);proofs[k]=w['witness'];out[k]=dict(verification=H(d/(n+'.json')),evidence=w['witness'],delivery=w['private_return_sha'],denial=w['revocation_receipt']);sizes.append(a['bytes']);denied[q['status']]+=1
+assert g.witnesses(R,records,True)==proofs and len(tags)==N;print('Receipt prefix',N,'distinct returned bytes',sum(sizes),'denial checks',dict(denied),'mean witness sec',round(sum(ff)/N,3),'max KiB',max(peaks),'free',g.stage_guard(R,30));print('No matching stored downloads; no freeze or scoring marker.')
+if N==30:
+ assert len(records)==30 and len({v['done']['model'] for v in records.values()})==30 and sum(sizes)==387564240 and denied=={404:30}
+ h=g.save(P/'witness-index.json',dict(run=run,targets=tg,storage_index=H(P/'storage-index.json'),total_bytes=sum(sizes),max_bytes=max(sizes),verified=out,denied_count=30));print('Witness index SHA',h)

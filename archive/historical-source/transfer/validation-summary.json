@@ -1,0 +1,15 @@
+{
+  "distinct_films": 7,
+  "lead_counts_by_publisher": {
+    "Adaptation / Oxford University Press": 1,
+    "Anthropology & Aging / University of Pittsburgh": 1,
+    "Gothic Nature": 1,
+    "Journal of Religion & Film / University of Nebraska Omaha": 2,
+    "Slovo / UCL Press": 1,
+    "Wacana Seni / Universiti Sains Malaysia": 1
+  },
+  "passes_metadata_count_checks_only": false,
+  "publishers": 6,
+  "source_leads": 7,
+  "warning": "Passing counts alone would not establish rights, source independence, full sampling eligibility, or human sentiment labels."
+}

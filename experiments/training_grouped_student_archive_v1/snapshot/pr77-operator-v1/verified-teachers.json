@@ -1,0 +1,40 @@
+{
+  "arrays": 50,
+  "blocks": [
+    {
+      "block": 0,
+      "changed": 52853,
+      "mean_absolute_shift": 0.2448445989917676,
+      "n": 52968
+    },
+    {
+      "block": 1,
+      "changed": 52844,
+      "mean_absolute_shift": 0.2456618500876985,
+      "n": 52968
+    },
+    {
+      "block": 2,
+      "changed": 52864,
+      "mean_absolute_shift": 0.2485298116169023,
+      "n": 52968
+    },
+    {
+      "block": 3,
+      "changed": 52858,
+      "mean_absolute_shift": 0.24547785530835536,
+      "n": 52968
+    },
+    {
+      "block": 4,
+      "changed": 52864,
+      "mean_absolute_shift": 0.24745323405669842,
+      "n": 52968
+    }
+  ],
+  "free_at_check": 1481375744,
+  "receiving_slots": 264840,
+  "run": "03b02fe6832e6b46c9d1c0de701c04901100de64eeed5c4a4279f607b7b38feb",
+  "seal": "1a6d330482c92b1cd11c09891e6f56c8cf30c3d6b80d330bbd4489ecb9beb571",
+  "teachers": 25
+}

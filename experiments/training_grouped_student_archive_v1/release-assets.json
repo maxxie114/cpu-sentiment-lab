@@ -1,0 +1,23 @@
+{
+  "cpu-sentiment-ce-v0.4.0.zip": "https://pub.hyperagent.com/api/published/pbf01MAT1V770_2F38QV6CQ04Y943X/cpu-sentiment-ce-v0.4.0.zip",
+  "cpu-sentiment-kd-v0.4.0.zip": "https://pub.hyperagent.com/api/published/pbf01MAT1V6YM_RC1QGVA1F25HHEB2/cpu-sentiment-kd-v0.4.0.zip",
+  "cpu-sentiment-lab-v0.4.0-source.zip": "https://pub.hyperagent.com/api/published/pbf01MAT1V6R1_JKCGFE8KG170FXXC/cpu-sentiment-lab-v0.4.0-source.zip",
+  "cpu-sentiment-lab-v0.5.0-source.zip": "https://pub.hyperagent.com/api/published/pbf01MAT6RJZE_R51FWBTYMMD35W65/cpu-sentiment-lab-v0.5.0-source.zip",
+  "cpu-sentiment-repr-ce-v0.5.0.zip": "https://pub.hyperagent.com/api/published/pbf01MAT6RM0A_D5XZ11P8NXFAMYGJ/cpu-sentiment-repr-ce-v0.5.0.zip",
+  "cpu-sentiment-repr-continuation-v0.5.0.zip": "https://pub.hyperagent.com/api/published/pbf01MAT6RK76_0B0PNRZNE0S4BXYN/cpu-sentiment-repr-continuation-v0.5.0.zip",
+  "cpu-sentiment-repr-feature-v0.5.0.zip": "https://pub.hyperagent.com/api/published/pbf01MAT6RMM0_EQHZ8FP1TNHWRKMR/cpu-sentiment-repr-feature-v0.5.0.zip",
+  "cpu-sentiment-repr-logit-v0.5.0.zip": "https://pub.hyperagent.com/api/published/pbf01MAT6RN8R_0QCMN79MTWXK9A68/cpu-sentiment-repr-logit-v0.5.0.zip",
+  "sentiment-research-classical-v0.6.0.zip": "https://pub.hyperagent.com/api/published/pbf01MATAKXBE_1M65JYH3WST0XYCS/sentiment-research-classical-v0.6.0.zip",
+  "sentiment-research-neural-v0.6.0.zip": "https://pub.hyperagent.com/api/published/pbf01MATAKXK8_GDPBEVH53AG2SY99/sentiment-research-neural-v0.6.0.zip",
+  "sentiment-research-sst-dev-only-v0.6.0.zip": "https://pub.hyperagent.com/api/published/pbf01MATAKXYQ_R1X359KD1MS24KXM/sentiment-research-sst-dev-only-v0.6.0.zip",
+  "sentiment-research-v0.6.0-source.zip": "https://pub.hyperagent.com/api/published/pbf01MATAKX3W_X4VB8RMK0N651T2Z/sentiment-research-v0.6.0-source.zip",
+  "sst-cad-dev-model.zip": "https://pub.hyperagent.com/api/published/pbf01MATETZ9H_5JZ7KR8WGRXT9WJW/sst-cad-dev-model.zip",
+  "sst-confidence-dev-supplement.zip": "https://pub.hyperagent.com/api/published/pbf01MATB1HPD_VR705JXQ2971D7W7/sst-confidence-dev-supplement.zip",
+  "sst-confidence-experimental-best.zip": "https://pub.hyperagent.com/api/published/pbf01MATB1HX9_T427V7CR2B7YZN9Y/sst-confidence-experimental-best.zip",
+  "sst-hardteach-dev-model.zip": "https://pub.hyperagent.com/api/published/pbf01MATETYPR_K1B950YYZV5CXMXN/sst-hardteach-dev-model.zip",
+  "sst-local-context-dev-source.zip": "https://pub.hyperagent.com/api/published/pbf01MATETXPG_FAEXJ8QMQMJ4222R/sst-local-context-dev-source.zip",
+  "sst-local-order-dev-model.zip": "https://pub.hyperagent.com/api/published/pbf01MATETY13_X3FBXFDHJM25CK5V/sst-local-order-dev-model.zip",
+  "sst-transformer-pretext-dev-model.zip": "https://pub.hyperagent.com/api/published/pbf01MATCFM0K_FSQG8H9NTHDAAKFW/sst-transformer-pretext-dev-model.zip",
+  "sst-transformer-pretext-dev-source.zip": "https://pub.hyperagent.com/api/published/pbf01MATCFKSH_9R4QZE6P6P8VA1PG/sst-transformer-pretext-dev-source.zip",
+  "sst-transformer-tree-dev-model.zip": "https://pub.hyperagent.com/api/published/pbf01MATCFMEN_QHPDJTD9EJVYM1ZA/sst-transformer-tree-dev-model.zip"
+}

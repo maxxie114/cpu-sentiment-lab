@@ -1,0 +1,243 @@
+{
+  "base": "8300039993b851443c2954937e7c1fd6b98653f7",
+  "controls": {
+    "0-601-matched_block": {
+      "cache": "a06aa57502b4c57c357f66eb4dbe2725bbdd601e70a172a8623243c15fd6ecca",
+      "earlier": {
+        "accuracy": 0.7753191489361703,
+        "correct": 911,
+        "cross_entropy": 0.6111350655555725,
+        "n": 1175
+      },
+      "model": "3ec6cb71cc60558724725f3d9f819b92ff3a7a711df8eabc5ef4b0cd9575c895"
+    },
+    "0-607-matched_block": {
+      "cache": "a2918fa9bc0f345fdfe789be4370bb0f4032245313222de8bf23906e5afbb95c",
+      "earlier": {
+        "accuracy": 0.7940425531914893,
+        "correct": 933,
+        "cross_entropy": 0.5504748225212097,
+        "n": 1175
+      },
+      "model": "d9ff4027be494864bab625d978c60c91837f864f7e99df356f65df35a679b2fb"
+    },
+    "1-601-matched_block": {
+      "cache": "864df9a5a17c96a445fb1215a5b14cd17a486e8f5e06e79e12a4012cc77280ea",
+      "earlier": {
+        "accuracy": 0.795016077170418,
+        "correct": 989,
+        "cross_entropy": 0.5492777228355408,
+        "n": 1244
+      },
+      "model": "0cd60fe73f9f7d577329a2b81f0fc0ca63be6721d4febdf713d567e2f4c5ef3c"
+    },
+    "1-607-matched_block": {
+      "cache": "5d8f74a704e44a3f906fda731254167da98f22f344afffbbeccf879a317e8ceb",
+      "earlier": {
+        "accuracy": 0.7966237942122186,
+        "correct": 991,
+        "cross_entropy": 0.5377546548843384,
+        "n": 1244
+      },
+      "model": "1dd774ad4f918919a329c500e77fb0374e95ce0c51ff158666fcea4fc73c623f"
+    },
+    "2-601-matched_block": {
+      "cache": "fee1533187329f5ac86baed48fb073602b9e4cb03d9ad8b6b4c8815b763b781a",
+      "earlier": {
+        "accuracy": 0.8182572614107884,
+        "correct": 986,
+        "cross_entropy": 0.5050832629203796,
+        "n": 1205
+      },
+      "model": "15099340f08b756e5fd62efbefd3092363f1e8528329bdadf6b7b28c806f97a7"
+    },
+    "2-607-matched_block": {
+      "cache": "e8351959a3add2eda5d14c9622a79a3f51e3af535bb3e4c1712091b9381747bd",
+      "earlier": {
+        "accuracy": 0.8016597510373444,
+        "correct": 966,
+        "cross_entropy": 0.546794593334198,
+        "n": 1205
+      },
+      "model": "62a33d57a51f666692c13a48b35d63c73dc1075ad8d7f4c974497a8fd3bcd38c"
+    },
+    "3-601-matched_block": {
+      "cache": "6036c24bb5fd0acd15d521e23b00c5428d998ba8f3a20f63cc3e96b79864f174",
+      "earlier": {
+        "accuracy": 0.8064516129032258,
+        "correct": 975,
+        "cross_entropy": 0.5324974060058594,
+        "n": 1209
+      },
+      "model": "83588b98754a5fb5e55e36da6c6a7032d48c413293bc2dce184fa4cc269a26e2"
+    },
+    "3-607-matched_block": {
+      "cache": "34d4b522e0e956b79517eac272dd2febbc9a7f166aa54c6ed0d254858298930f",
+      "earlier": {
+        "accuracy": 0.8039702233250621,
+        "correct": 972,
+        "cross_entropy": 0.5022837519645691,
+        "n": 1209
+      },
+      "model": "0155b5aa4eaf979d139f7ddfead7e770369b96d129bb0eaa2fc97b92b051615c"
+    },
+    "4-601-matched_block": {
+      "cache": "9e5eb2c43cafb29321972fa21f8c2e83ea08c61ed3a60e07f88ca5106e0d545a",
+      "earlier": {
+        "accuracy": 0.8327841845140033,
+        "correct": 1011,
+        "cross_entropy": 0.44640445709228516,
+        "n": 1214
+      },
+      "model": "4fe85c541198cfa391a8da6dbcd7cbf82e098c9e226549f991f5f9e6d663c54c"
+    },
+    "4-607-matched_block": {
+      "cache": "9eb812d27b706ec837bc7917a9e95264433ce2c8e7f103f48ab718fa52196139",
+      "earlier": {
+        "accuracy": 0.8344316309719935,
+        "correct": 1013,
+        "cross_entropy": 0.42893245816230774,
+        "n": 1214
+      },
+      "model": "f0212db0c9ef9f6adcb95c79649042fb3cf558e8535f81a39689fb058d720f5e"
+    }
+  },
+  "dependency": "67414c962d04e527b5f75ac0a6f37e7d68ff82769a9533360741826b6ba3a6d6",
+  "draws": 20000,
+  "folds": [
+    {
+      "fold": 0,
+      "indices": "951ad7f449f82b5f592635930c60f8ab93990d38017589fc545763321ef951a7",
+      "methods": {
+        "matched_block": {
+          "excluded": 8172,
+          "fit_hash": "1c760551a118501c2d2f440a13a56fdae673a5450c6cc296708b27a0dfe2126c",
+          "n_fit": 56863,
+          "residual": 0
+        },
+        "purged": {
+          "excluded": 8172,
+          "fit_hash": "1c760551a118501c2d2f440a13a56fdae673a5450c6cc296708b27a0dfe2126c",
+          "n_fit": 56863,
+          "residual": 0
+        }
+      },
+      "n": 1175
+    },
+    {
+      "fold": 1,
+      "indices": "d45a6596b11a2990042f705ec2216d4c6f5237b6e710e5ba3c745acef43413d0",
+      "methods": {
+        "matched_block": {
+          "excluded": 8246,
+          "fit_hash": "7ef43e514988a1b6b62c3cb4291a3d76806b0a8c17dce0caff896699a1fe17ab",
+          "n_fit": 56720,
+          "residual": 2
+        },
+        "purged": {
+          "excluded": 8248,
+          "fit_hash": "d7eca3e517f9aa4e0a2b443f70a13cd57e6b0be0a6d233912c1d5c36d1ea7554",
+          "n_fit": 56718,
+          "residual": 0
+        }
+      },
+      "n": 1244
+    },
+    {
+      "fold": 2,
+      "indices": "383acdccab5017a069fd648cf01ed161db52c9b95214c26143869e512fa83cb6",
+      "methods": {
+        "matched_block": {
+          "excluded": 7778,
+          "fit_hash": "1a74aa2c4c5125b0d5294fd695390a14eb4898254851ee58ce12b15d1611bb35",
+          "n_fit": 57227,
+          "residual": 2
+        },
+        "purged": {
+          "excluded": 7780,
+          "fit_hash": "8be31f17365ac8304b37f34ef26e8ae3329a5d7c03bf246ddba42955cd07125a",
+          "n_fit": 57225,
+          "residual": 0
+        }
+      },
+      "n": 1205
+    },
+    {
+      "fold": 3,
+      "indices": "a6d97712859eeccad9b311a133f2d86d26f5336483112861930dd1ae0f37ef4b",
+      "methods": {
+        "matched_block": {
+          "excluded": 8036,
+          "fit_hash": "b7fe2738b9088c0a2deaefb7e138a0f820c8614fc857e8be069d0d8de6bf1f0e",
+          "n_fit": 56965,
+          "residual": 1
+        },
+        "purged": {
+          "excluded": 8037,
+          "fit_hash": "86d7b83d54ac94422e380d16298ab5e39ffe963fec129c6bf57e09922e0d6634",
+          "n_fit": 56964,
+          "residual": 0
+        }
+      },
+      "n": 1209
+    },
+    {
+      "fold": 4,
+      "indices": "c466591286f8290fcc9f5e17ab222f86b754b49344e6d84edbeb71ec969c5e58",
+      "methods": {
+        "matched_block": {
+          "excluded": 8132,
+          "fit_hash": "e424703acb6a267cc7d1bca08a1c62805a3aed2fb1491a151aae9a0d2cb0f273",
+          "n_fit": 56864,
+          "residual": 1
+        },
+        "purged": {
+          "excluded": 8133,
+          "fit_hash": "053cd54c2b9681772e17e0012225684ede335411f1ad6bc8bb6004168224b461",
+          "n_fit": 56863,
+          "residual": 0
+        }
+      },
+      "n": 1214
+    }
+  ],
+  "gate_net": 121,
+  "manifest": "c91b02b08f41fad26327bc4293764f7fddb6d313b93cef4c0b67bb304fea0d5a",
+  "name": "teacher-free-complement-v1",
+  "original_dev_opened": false,
+  "original_test_opened": false,
+  "penalty": 0.25,
+  "pins": {
+    "audit": "cd0acf480589b10564763c0d53e100ff96ad81e80a9b409f5155f494068a69ab",
+    "freeze": "5676565a3c83a56bfa965ee201e73a0dcfe5ac552b084cd1546966f3726cdd01",
+    "marker": "3268c467e11e0ed57d7082d7232f8839586463c43fb5508cfc4032f927812839",
+    "protocol": "4d24320a049f06cda83e8e86a71c46a2537df18d8c44f10a34653b37bf95ca8f",
+    "receipt": "fc938d31c18440b279f83c7e6c58c002f05f5bbdd6422949d30b6dea7af747c9",
+    "report": "fcf2f4ca03cfd026f4ed5b2931efd89bf91a6e7aa2807530348f07ddc65ad38b"
+  },
+  "primary": "ratio_pool_minus_student",
+  "prior": "0473f604b89b8972b08ddff0a65a468be4aefcdd027ef8e3f7f077d6062741fe",
+  "rng": 20270108,
+  "runtime": {
+    "numpy": "2.0.2",
+    "python": "3.9.25",
+    "scipy": "1.13.1"
+  },
+  "seed_order": [
+    601,
+    607
+  ],
+  "source": {
+    "DESIGN.md": "b1483c98cfc80725eedf31c31b405489540a2b77db7fdc3400ab6bac2a4e81da",
+    "analyze.py": "d19434fe17d494dc65bd922cc31e9f1cff2081701e9204989eb1061ccd2e280a",
+    "linear.py": "fdb2d7bf72952a36ac2110f7ce6558f1576fefcf0bea641ef2ce9c2bd0d594b4",
+    "nb_trial.py": "5121aedf1467ff19127e1940eb24b920514e213a960fdf122d8e080ab7f58347",
+    "test_screen.py": "6b6e230a52be7dc5f7cd6550f7e9ab8621d4adca3120ef09d55266d8dc7404ed"
+  },
+  "teacher_outputs": false,
+  "unique_fits": 18,
+  "views": [
+    "ratio",
+    "plain"
+  ]
+}

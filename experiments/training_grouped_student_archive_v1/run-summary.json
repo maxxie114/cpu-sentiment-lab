@@ -1,0 +1,52 @@
+{
+  "accuracy": null,
+  "archive_sha256": "6ee29d5d761e7e192ca47f6779cc70b18cd260330865e3fbc4754d1ec098b5cb",
+  "blocks": 5,
+  "closed_reservations": 90,
+  "independent_accuracy": null,
+  "joint_freeze": false,
+  "phase_times": {
+    "fit": {
+      "exit": 0,
+      "rss_KiB": 876808,
+      "seconds": 1372.7993609270052,
+      "utc": "2026-12-27T18:05:22.979150+00:00"
+    },
+    "lock": {
+      "exit": 0,
+      "rss_KiB": 574772,
+      "seconds": 31.75145386999793,
+      "utc": "2026-12-27T17:39:52.088919+00:00"
+    },
+    "targets": {
+      "exit": 0,
+      "rss_KiB": 665768,
+      "seconds": 146.97275309399993,
+      "utc": "2026-12-27T17:42:22.246719+00:00"
+    }
+  },
+  "private_storage_objects": 30,
+  "protocol_sha256": "3d5e91994ad96f56d6d9d73a2a30179b10b68f5de0d366d804169b6d103fc08e",
+  "public_model_release_recommendation": "unchanged v0.5.0",
+  "run_sha256": "03b02fe6832e6b46c9d1c0de701c04901100de64eeed5c4a4279f607b7b38feb",
+  "scored": false,
+  "seeds": [
+    601,
+    607
+  ],
+  "solver_arrays": 50,
+  "status": "CANCELLED AFTER FIT; UNEVALUATED",
+  "steps_per_student": 1104,
+  "students": 30,
+  "supervision_slots": 264840,
+  "targets_sha256": "1a6d330482c92b1cd11c09891e6f56c8cf30c3d6b80d330bbd4489ecb9beb571",
+  "teachers": 25,
+  "terminal_bytes": 387564240,
+  "treatments": [
+    "uniform",
+    "aligned",
+    "rotated"
+  ],
+  "updates": 33120,
+  "verified_returns_at_stop": 16
+}
