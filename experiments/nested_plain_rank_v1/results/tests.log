@@ -1,0 +1,37 @@
+Training fold 1 only. Two new students, six cached controls.
+{'teacher_s': 29.16741382699547, 'teacher_cpu': 57.010667397999995, 'teacher_peak': 495.7, 'changed': 52951, 'mean': 0.07010146301473627, 'relative': 0.29156942394600005, 'steps': 2368, 'closures': 6, 'bytes': 25855152, 'charged': 98.65897690800193, 'training_s': 97.13536041200132, 'cpu_s': 191.37143308399996, 'peak': 623.57}
+plain-ranked minus aligned net -1 pp -0.0402 paired bounds [-0.8842, 0.8039]
+plain-ranked minus rotated net 29 pp 1.1656 paired bounds [0.1206, 2.2508]
+plain-ranked minus uniform net 10 pp 0.4019 paired bounds [-0.6833, 1.4871]
+test_all (test_rank_results.TestRecords) ... ok
+test_alternate_shift (test_rank_results.TestRecords) ... ok
+test_bound (test_rank_results.TestRecords) ... ok
+test_control (test_rank_results.TestRecords) ... ok
+test_exhaustive (test_rank_results.TestRecords) ... ok
+test_fold (test_rank_results.TestRecords) ... ok
+test_inner_holdout (test_rank_results.TestRecords) ... ok
+test_joint (test_rank_results.TestRecords) ... ok
+test_ledger (test_rank_results.TestRecords) ... ok
+test_logloss (test_rank_results.TestRecords) ... ok
+test_midpoint (test_rank_results.TestRecords) ... ok
+test_no_pilot (test_rank_results.TestRecords) ... ok
+test_no_ratio_scale (test_rank_results.TestRecords) ... ok
+test_no_resume (test_rank_results.TestRecords) ... ok
+test_no_test (test_rank_results.TestRecords) ... ok
+test_payload (test_rank_results.TestRecords) ... ok
+test_per_start (test_rank_results.TestRecords) ... ok
+test_quantile_guard (test_rank_results.TestRecords) ... ok
+test_recount (test_rank_results.TestRecords) ... ok
+test_selection (test_rank_results.TestRecords) ... ok
+test_singletons (test_rank_results.TestRecords) ... ok
+test_smaller_threshold (test_rank_results.TestRecords) ... ok
+test_sparse_target (test_rank_results.TestRecords) ... ok
+test_stability (test_rank_results.TestRecords) ... ok
+test_storage (test_rank_results.TestRecords) ... ok
+test_swapped_signs (test_rank_results.TestRecords) ... ok
+test_two_states (test_rank_results.TestRecords) ... ok
+
+----------------------------------------------------------------------
+Ran 27 tests in 0.797s
+
+OK
