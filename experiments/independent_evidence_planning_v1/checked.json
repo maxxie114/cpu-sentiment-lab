@@ -1,0 +1,10 @@
+{
+  "analysis": "07f94d472c2528e1d17cfdd918a365eecb22f866a235c38dcad0bac83a8f12ca",
+  "checker": "edb4c187051588b6e515f452e230e93411954ed90f614816baa9b5f610bd9004",
+  "comparisons": 655,
+  "grouped_scenarios": 13,
+  "independent_sizes": 60,
+  "max_abs_error": 1.6431300764452317e-14,
+  "one_sided_bounds": 16,
+  "scipy": "1.13.1"
+}
