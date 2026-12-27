@@ -1,0 +1,16 @@
+Cross-checked 25 records, three-block control traces and all 32 openings including 2 unclosed against PR37.
+Seed 503: 5082/5082, charged 2394.592706 s, left 5.407294 s. No accuracy result.
+test_complete (test_verify_seed503.Continuation) ... ok
+test_endpoint (test_verify_seed503.Continuation) ... ok
+test_export_beyond_limit (test_verify_seed503.Continuation) ... ok
+test_log (test_verify_seed503.Continuation) ... ok
+test_missing_export (test_verify_seed503.Continuation) ... ok
+test_payload (test_verify_seed503.Continuation) ... ok
+test_prior_cost_not_reset (test_verify_seed503.Continuation) ... ok
+test_skip_a_checkpoint (test_verify_seed503.Continuation) ... ok
+test_swap_control (test_verify_seed503.Continuation) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.007s
+
+OK

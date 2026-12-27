@@ -1,0 +1,128 @@
+{
+  "0018.closed": {
+    "elapsed": 4.912448438000865,
+    "opening": "cc8a48e6df2a213266c9559a0a7d5bdb4a103d1e9978059cf2809f1f0d0f9912"
+  },
+  "0018.open": {
+    "binding": "371537ccb6ce37ecd0729cbed472ee6f8097854d9b79f8ba67ad8d07bf99c596",
+    "max_s": 180.0,
+    "prior": 1573.608988926997
+  },
+  "0019.closed": {
+    "elapsed": 86.4037014830028,
+    "opening": "0fb8214bb272f9c541624507f37879bad360ebc9acdff4505082e6f04915ad1e"
+  },
+  "0019.open": {
+    "binding": "371537ccb6ce37ecd0729cbed472ee6f8097854d9b79f8ba67ad8d07bf99c596",
+    "max_s": 180.0,
+    "prior": 1578.5214373649978
+  },
+  "0020.closed": {
+    "elapsed": 88.1009047890002,
+    "opening": "26fa1f50ef8b9f2d7b0479bfd177bde5747fb1128d37cf7e4367dab4a76db7df"
+  },
+  "0020.open": {
+    "binding": "371537ccb6ce37ecd0729cbed472ee6f8097854d9b79f8ba67ad8d07bf99c596",
+    "max_s": 180.0,
+    "prior": 1664.9251388480006
+  },
+  "0021.closed": {
+    "elapsed": 86.13572652700168,
+    "opening": "45bf885442a5d9b01fd961a2e041604bba426fb972a7addb2162756e8f197eb9"
+  },
+  "0021.open": {
+    "binding": "371537ccb6ce37ecd0729cbed472ee6f8097854d9b79f8ba67ad8d07bf99c596",
+    "max_s": 180.0,
+    "prior": 1753.0260436370008
+  },
+  "0022.closed": {
+    "elapsed": 89.00485946100162,
+    "opening": "e4f1ae4fc10a57855d6f747a16c65afbcab006ed94b192c54ac674a75b81f12e"
+  },
+  "0022.open": {
+    "binding": "371537ccb6ce37ecd0729cbed472ee6f8097854d9b79f8ba67ad8d07bf99c596",
+    "max_s": 180.0,
+    "prior": 1839.1617701640025
+  },
+  "0023.closed": {
+    "elapsed": 84.73631187800129,
+    "opening": "f339aba37cb363b432fdb4cbf7e2d76bffa15ed87d808eebbb8b1f154b9efc17"
+  },
+  "0023.open": {
+    "binding": "371537ccb6ce37ecd0729cbed472ee6f8097854d9b79f8ba67ad8d07bf99c596",
+    "max_s": 180.0,
+    "prior": 1928.1666296250041
+  },
+  "0024.closed": {
+    "elapsed": 85.79542842700175,
+    "opening": "8adb6c7989634604c0d4ef85c104bd8bd2df965b69e03c03bea4529570d9e24c"
+  },
+  "0024.open": {
+    "binding": "371537ccb6ce37ecd0729cbed472ee6f8097854d9b79f8ba67ad8d07bf99c596",
+    "max_s": 180.0,
+    "prior": 2012.9029415030054
+  },
+  "0025.closed": {
+    "elapsed": 90.04951408100169,
+    "opening": "5aeb8611f0bfc22162a05764efbe90ff01b53bcc5eb8211b8305cb0ea901f54e"
+  },
+  "0025.open": {
+    "binding": "371537ccb6ce37ecd0729cbed472ee6f8097854d9b79f8ba67ad8d07bf99c596",
+    "max_s": 180.0,
+    "prior": 2098.698369930007
+  },
+  "0026.closed": {
+    "elapsed": 96.82421452199924,
+    "opening": "10931eebc8c3137dcfa41ad9ca6607fc98cd18e575b7ef58d74e3d25738e6453"
+  },
+  "0026.open": {
+    "binding": "371537ccb6ce37ecd0729cbed472ee6f8097854d9b79f8ba67ad8d07bf99c596",
+    "max_s": 180.0,
+    "prior": 2188.747884011009
+  },
+  "0027.closed": {
+    "elapsed": 26.299164207001013,
+    "opening": "679f9a0e03aa10ab7027630c0efa4c9050c1d58facff8fc79dd53ec6b77ab463"
+  },
+  "0027.open": {
+    "binding": "371537ccb6ce37ecd0729cbed472ee6f8097854d9b79f8ba67ad8d07bf99c596",
+    "max_s": 114.4279014669919,
+    "prior": 2285.572098533008
+  },
+  "0028.closed": {
+    "elapsed": 28.13648103500236,
+    "opening": "ea16921730cea454bea55723f8ed70e539a01f569119732114b1340cd03be9a3"
+  },
+  "0028.open": {
+    "binding": "371537ccb6ce37ecd0729cbed472ee6f8097854d9b79f8ba67ad8d07bf99c596",
+    "max_s": 88.12873725999088,
+    "prior": 2311.871262740009
+  },
+  "0029.closed": {
+    "elapsed": 26.257740058001218,
+    "opening": "d95d5c0d5b3bddf725eced0a1182db5592cff9f7119225e4e2e1e89a7f37fd0b"
+  },
+  "0029.open": {
+    "binding": "371537ccb6ce37ecd0729cbed472ee6f8097854d9b79f8ba67ad8d07bf99c596",
+    "max_s": 59.99225622498852,
+    "prior": 2340.0077437750115
+  },
+  "0030.closed": {
+    "elapsed": 28.207617899999605,
+    "opening": "946f8c256d2f975df6070538981c1f9cb80ba0ee3522a34972dcd12141dd969c"
+  },
+  "0030.open": {
+    "binding": "371537ccb6ce37ecd0729cbed472ee6f8097854d9b79f8ba67ad8d07bf99c596",
+    "max_s": 33.734516166987305,
+    "prior": 2366.2654838330127
+  },
+  "0031.closed": {
+    "elapsed": 0.11960413899942068,
+    "opening": "df6688aef3a00bf01c12a5745eafd149488284c54db83eaa8813e0db43624008"
+  },
+  "0031.open": {
+    "binding": "371537ccb6ce37ecd0729cbed472ee6f8097854d9b79f8ba67ad8d07bf99c596",
+    "max_s": 5.5268982669877005,
+    "prior": 2394.4731017330123
+  }
+}
