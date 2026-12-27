@@ -1,0 +1,14 @@
+{
+  "folds": [
+    "951ad7f449f82b5f592635930c60f8ab93990d38017589fc545763321ef951a7",
+    "d45a6596b11a2990042f705ec2216d4c6f5237b6e710e5ba3c745acef43413d0",
+    "383acdccab5017a069fd648cf01ed161db52c9b95214c26143869e512fa83cb6",
+    "a6d97712859eeccad9b311a133f2d86d26f5336483112861930dd1ae0f37ef4b",
+    "c466591286f8290fcc9f5e17ab222f86b754b49344e6d84edbeb71ec969c5e58"
+  ],
+  "freeze": "5676565a3c83a56bfa965ee201e73a0dcfe5ac552b084cd1546966f3726cdd01",
+  "original_dev_opened": false,
+  "original_test_opened": false,
+  "protocol": "4d24320a049f06cda83e8e86a71c46a2537df18d8c44f10a34653b37bf95ca8f",
+  "unit": "training roots only"
+}

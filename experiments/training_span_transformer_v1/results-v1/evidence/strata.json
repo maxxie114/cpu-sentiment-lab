@@ -1,0 +1,77 @@
+{
+  "audit": "cd0acf480589b10564763c0d53e100ff96ad81e80a9b409f5155f494068a69ab",
+  "bands": {
+    "at_least_90": {
+      "n": 2276,
+      "results": {
+        "601": {
+          "blocked": 1837,
+          "fixed": 363,
+          "lost": 24,
+          "retained": 2176
+        },
+        "607": {
+          "blocked": 1856,
+          "fixed": 345,
+          "lost": 20,
+          "retained": 2181
+        }
+      }
+    },
+    "below_half": {
+      "n": 497,
+      "results": {
+        "601": {
+          "blocked": 398,
+          "fixed": 31,
+          "lost": 27,
+          "retained": 402
+        },
+        "607": {
+          "blocked": 388,
+          "fixed": 47,
+          "lost": 18,
+          "retained": 417
+        }
+      }
+    },
+    "half_to_90": {
+      "n": 3001,
+      "results": {
+        "601": {
+          "blocked": 2407,
+          "fixed": 352,
+          "lost": 68,
+          "retained": 2691
+        },
+        "607": {
+          "blocked": 2403,
+          "fixed": 352,
+          "lost": 81,
+          "retained": 2674
+        }
+      }
+    },
+    "none": {
+      "n": 273,
+      "results": {
+        "601": {
+          "blocked": 230,
+          "fixed": 10,
+          "lost": 12,
+          "retained": 228
+        },
+        "607": {
+          "blocked": 228,
+          "fixed": 10,
+          "lost": 13,
+          "retained": 225
+        }
+      }
+    }
+  },
+  "policy": "Longest exposed phrase retained in placebo but removed in matched_block divided by capped content length; [0], (0,.5), [.5,.9), [.9,1].",
+  "roots_with_any_span": 5774,
+  "rosters_reconstructed": 10,
+  "scope": "Post hoc on previously scored training roots only. No inference, refit, causal identification or selection."
+}

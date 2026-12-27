@@ -1,0 +1,27 @@
+Verified 10 exact fit memberships, 20 models, 40 states, 60 reservations, and 24,188 summarized training-root decisions.
+Internal exposure effect, pp: 10.3109 seeded: [9.50058, 11.12949] empirical convolution: [9.50885, 11.12122]
+{'charged_s': 975.2272690350146, 'cpu_s': 1923.6992314539998, 'segment_s': 974.3074294869803, 'peak_mib': 713.65, 'bytes': 515826880}
+test_band (test_span_net_results.Evidence) ... ok
+test_band_boundaries (test_span_net_results.Evidence) ... ok
+test_clock (test_span_net_results.Evidence) ... ok
+test_complete (test_span_net_results.Evidence) ... ok
+test_disk (test_span_net_results.Evidence) ... ok
+test_duplicate_model (test_span_net_results.Evidence) ... ok
+test_fold_count (test_span_net_results.Evidence) ... ok
+test_joint_convolution (test_span_net_results.Evidence) ... ok
+test_log_loss (test_span_net_results.Evidence) ... ok
+test_noninteger (test_span_net_results.Evidence) ... ok
+test_order_and_exact_matching (test_span_net_results.Evidence) ... ok
+test_pattern (test_span_net_results.Evidence) ... ok
+test_payload (test_span_net_results.Evidence) ... ok
+test_prior_index (test_span_net_results.Evidence) ... ok
+test_seed (test_span_net_results.Evidence) ... ok
+test_swapped_deltas (test_span_net_results.Evidence) ... ok
+test_trace (test_span_net_results.Evidence) ... ok
+test_unclosed (test_span_net_results.Evidence) ... ok
+test_unmatched_count (test_span_net_results.Evidence) ... ok
+
+----------------------------------------------------------------------
+Ran 19 tests in 0.025s
+
+OK
