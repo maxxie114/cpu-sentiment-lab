@@ -1,0 +1,33 @@
+Verified training-only histories: {'steps': 4752, 'states': 8, 'bytes': 105533056, 'charges': 221.44463248200918, 'segment_s': 220.93161476799287, 'cpu_s': 437.410110939, 'peak_mib': 841.02, 'closures': 12}
+aligned_minus_rotated net: 54 pp: 2.29787 draws: [0.80851, 3.78723] convolution: [0.80851, 3.82979]
+aligned_minus_uniform net: 7 pp: 0.29787 draws: [-1.14894, 1.74468] convolution: [-1.14894, 1.74468]
+rotated_minus_uniform net: -47 pp: -2.0 draws: [-3.40426, -0.59574] convolution: [-3.40426, -0.59574]
+7,050 training-root decisions; consider replication: False
+test_admission (test_basis_results.Records) ... ok
+test_changed_policy (test_basis_results.Records) ... ok
+test_complete (test_basis_results.Records) ... ok
+test_convolution (test_basis_results.Records) ... ok
+test_coverage (test_basis_results.Records) ... ok
+test_delta (test_basis_results.Records) ... ok
+test_distribution (test_basis_results.Records) ... ok
+test_fold_error (test_basis_results.Records) ... ok
+test_gate (test_basis_results.Records) ... ok
+test_historical_cache (test_basis_results.Records) ... ok
+test_loss (test_basis_results.Records) ... ok
+test_original_test (test_basis_results.Records) ... ok
+test_patterns (test_basis_results.Records) ... ok
+test_pretraining_label (test_basis_results.Records) ... ok
+test_prior_endpoint (test_basis_results.Records) ... ok
+test_repeated_predictions (test_basis_results.Records) ... ok
+test_seeds (test_basis_results.Records) ... ok
+test_state_parent (test_basis_results.Records) ... ok
+test_time (test_basis_results.Records) ... ok
+test_trace (test_basis_results.Records) ... ok
+test_unclosed (test_basis_results.Records) ... ok
+test_wrong_student (test_basis_results.Records) ... ok
+test_zero_shared_update (test_basis_results.Records) ... ok
+
+----------------------------------------------------------------------
+Ran 23 tests in 0.321s
+
+OK

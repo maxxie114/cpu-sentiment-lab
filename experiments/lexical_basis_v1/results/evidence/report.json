@@ -1,0 +1,148 @@
+{
+  "consider_replication": false,
+  "contrasts": {
+    "aligned_minus_rotated": {
+      "ce_change": -0.05479608932740887,
+      "difference": 0.02297872340425532,
+      "fixed": 159,
+      "interval": [
+        0.008085106382978723,
+        0.03787234042553191
+      ],
+      "lost": 105,
+      "n": 2350,
+      "seeds": {
+        "601": {
+          "difference": 0.02468085106382979,
+          "fixed": 81,
+          "lost": 52
+        },
+        "607": {
+          "difference": 0.02127659574468085,
+          "fixed": 78,
+          "lost": 53
+        }
+      }
+    },
+    "aligned_minus_uniform": {
+      "ce_change": -0.024825242402994663,
+      "difference": 0.0029787234042553193,
+      "fixed": 131,
+      "interval": [
+        -0.01148936170212766,
+        0.017446808510638297
+      ],
+      "lost": 124,
+      "n": 2350,
+      "seeds": {
+        "601": {
+          "difference": 0.002553191489361702,
+          "fixed": 60,
+          "lost": 57
+        },
+        "607": {
+          "difference": 0.003404255319148936,
+          "fixed": 71,
+          "lost": 67
+        }
+      }
+    },
+    "rotated_minus_uniform": {
+      "ce_change": 0.029970846924414207,
+      "difference": -0.02,
+      "fixed": 98,
+      "interval": [
+        -0.03404255319148936,
+        -0.005957446808510639
+      ],
+      "lost": 145,
+      "n": 2350,
+      "seeds": {
+        "601": {
+          "difference": -0.022127659574468085,
+          "fixed": 40,
+          "lost": 66
+        },
+        "607": {
+          "difference": -0.017872340425531916,
+          "fixed": 58,
+          "lost": 79
+        }
+      }
+    }
+  },
+  "cpu_s": 33.50253301,
+  "draws": 20000,
+  "elapsed_s": 19.823802656996122,
+  "freeze": "db15c1e434eff5c371ba422add859e154d41a8179d65a45565d4c210cf810635",
+  "gate": {
+    "log_loss_both": true,
+    "net_both": false,
+    "strict_both_starts": true
+  },
+  "models": {
+    "601-aligned": {
+      "accuracy": 0.7778723404255319,
+      "ce": 0.5748778045355399,
+      "correct": 914,
+      "n": 1175
+    },
+    "601-rotated": {
+      "accuracy": 0.7531914893617021,
+      "ce": 0.6342116195063987,
+      "correct": 885,
+      "n": 1175
+    },
+    "601-uniform": {
+      "accuracy": 0.7753191489361703,
+      "ce": 0.611134991599374,
+      "correct": 911,
+      "n": 1175
+    },
+    "607-aligned": {
+      "accuracy": 0.7974468085106383,
+      "ce": 0.5370815285693755,
+      "correct": 937,
+      "n": 1175
+    },
+    "607-rotated": {
+      "accuracy": 0.7761702127659574,
+      "ce": 0.5873398922533345,
+      "correct": 912,
+      "n": 1175
+    },
+    "607-uniform": {
+      "accuracy": 0.7940425531914893,
+      "ce": 0.5504748263115307,
+      "correct": 933,
+      "n": 1175
+    }
+  },
+  "original_dev_opened": false,
+  "original_test_opened": false,
+  "pooled": {
+    "aligned": {
+      "accuracy": 0.7876595744680851,
+      "ce": 0.5559796665524577,
+      "correct": 1851,
+      "n": 2350
+    },
+    "rotated": {
+      "accuracy": 0.7646808510638298,
+      "ce": 0.6107757558798665,
+      "correct": 1797,
+      "n": 2350
+    },
+    "uniform": {
+      "accuracy": 0.7846808510638298,
+      "ce": 0.5808049089554523,
+      "correct": 1844,
+      "n": 2350
+    }
+  },
+  "primary": "aligned_minus_rotated",
+  "protocol": "7f133e46b122c4632ad7f3da3ad94f5d79d5c58881cdfc87130ad71547f5bb8f",
+  "rng": 20270107,
+  "roots": 1175,
+  "scope": "Exploratory training fold 0; pretrained SST-2 teacher input table may encode omitted examples. Not independent validation."
+}
