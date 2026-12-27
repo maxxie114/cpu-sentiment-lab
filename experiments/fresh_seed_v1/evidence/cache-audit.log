@@ -1,0 +1,27 @@
+private cache manifest c91b02b08f41fad26327bc4293764f7fddb6d313b93cef4c0b67bb304fea0d5a
+{
+  "manifest_sha256": "c91b02b08f41fad26327bc4293764f7fddb6d313b93cef4c0b67bb304fea0d5a",
+  "all_rows_retokenized": 74749,
+  "ragged_tokens": 1066211,
+  "feature_and_logit_bytes": 410023016,
+  "unique_clean_token_sequences": 66210,
+  "collision_groups": 5,
+  "conflicting_collision_groups": 0,
+  "root_rows_in_collisions": 0,
+  "edit_sources_in_collisions": 0,
+  "held_token_matches": 0,
+  "edits_with_human_labels": 0,
+  "distinct_witnesses": 2177,
+  "witnesses_with_flips": 23,
+  "teacher_flip_fraction": 0.0030466369814858216,
+  "median_absolute_change": 0.07820117473602295,
+  "p95_absolute_change": 0.5975467324256893,
+  "equal_float32_logits": 0,
+  "changed_teacher_class": 26,
+  "teacher_inference_repeated_here": false,
+  "caveat": "Checks row identities, integrity and arithmetic, not independent re-inference or human correctness."
+}
+audit wall 20.28 cpu 20.16
+protocol 7a4a04d28e2d1c830746a6ce47f48756b3245c5d23faa5309dd8078e2f5d7920
+protocol wall 6.38 cpu 6.58
+private cache sealed; protocol only, no fit

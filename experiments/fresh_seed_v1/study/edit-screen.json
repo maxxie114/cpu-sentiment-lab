@@ -1,0 +1,40 @@
+{
+  "distinct_witness_roots": 2177,
+  "edited_human_labels": 0,
+  "eligible_expanded": 66215,
+  "eligible_roots": 6047,
+  "eligible_train_tree_witnesses": 6039,
+  "files": {
+    "repr-prespecified.json": "c4fd68f81261b63fddae1508b1dc8bf489c6048ee181af3fa1798377b54ecfff",
+    "stsa.binary.dev": "02fedc82855dbdcabe82c65ed1af6c6570788eaac51073cdb35ee8c7784426d1",
+    "stsa.binary.train": "71c04bcc41291fa47454dd670df701b14ee9249156babeaac404cfe2c8d74338",
+    "stsa.fine.dev": "b2f76c62b960f9fda5c6d751edb125abab4f878eb94a8754239b7f4af647f4c3",
+    "stsa.fine.train": "9b52b5f686ed438d4d0274c385369251b3d579b578fddd340ba8a9bae2ca4bee",
+    "train-00000-of-00001.parquet": "c7921283b75a42e685f50edecb96798607ea0fcbfd0739ee8975f22c12d55f09",
+    "tree-a.txt": "d6e3d5039319cd2efef820375f600fc154916b47de10dd07fe5494f7ce0559f7",
+    "tree-b.txt": "e2f3f41b0b1e6d4dddc0effe3bfc2d27ed8928079aa9a03d652311614fc5feb7",
+    "vocab.txt": "07eced375cec144d27c900241f3e339478dec958f92fddbc551f295c992038a3"
+  },
+  "held_match_count": 0,
+  "largest_witness_count": 19,
+  "options": 9893,
+  "original_source_label_counts": {
+    "0": 3764,
+    "1": 4770
+  },
+  "original_test_opened": false,
+  "peak_mib": 574.01,
+  "phase": "model-free feasibility; no training or scoring",
+  "raw_expanded": 66215,
+  "rejected_options": {
+    "additional_option": 938,
+    "key_or_wordpiece_match": 4,
+    "not_one_piece_or_unknown": 417
+  },
+  "rows_with_witness": 11909,
+  "scope": "Expanded SST train, historical internal and full dev exclusion; not review-disjoint.",
+  "scored_models": 0,
+  "screen_sha256": "2362922ab5569046ceb13379a14e76da1559dcb40dc306bc0ff57847b655893a",
+  "selected": 8534,
+  "selected_pairs_sha256": "a0b539e356b4c6eef84d9598dd9b16cafc9a219ae482f73af7104eb40e85a643"
+}

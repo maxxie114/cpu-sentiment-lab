@@ -1,0 +1,40 @@
+roster locked a8fa2f4cd5b30a852e9576d0392b0498b1bbd1b7adedb007cc2a727be8457b3d clean 66215 edited 8534
+You're using a DistilBertTokenizerFast tokenizer. Please note that with a fast tokenizer, using the `__call__` method is faster than using a method to encode the text followed by a call to the `pad` method to get a padded encoding.
+part 1/37 rows 2048 elapsed 43.68s peak 1408.30MiB
+part 2/37 rows 4096 elapsed 62.75s peak 1426.91MiB
+part 3/37 rows 6144 elapsed 82.85s peak 1426.91MiB
+part 4/37 rows 8192 elapsed 93.25s peak 1426.91MiB
+part 5/37 rows 10240 elapsed 103.31s peak 1426.91MiB
+part 6/37 rows 12288 elapsed 115.00s peak 1426.91MiB
+part 7/37 rows 14336 elapsed 129.15s peak 1426.91MiB
+part 8/37 rows 16384 elapsed 143.38s peak 1426.91MiB
+part 9/37 rows 18432 elapsed 152.89s peak 1426.91MiB
+part 10/37 rows 20480 elapsed 164.04s peak 1426.91MiB
+part 11/37 rows 22528 elapsed 173.72s peak 1426.91MiB
+part 12/37 rows 24576 elapsed 183.00s peak 1426.91MiB
+part 13/37 rows 26624 elapsed 193.69s peak 1426.91MiB
+part 14/37 rows 28672 elapsed 215.65s peak 1426.91MiB
+part 15/37 rows 30720 elapsed 241.34s peak 1427.36MiB
+part 16/37 rows 32768 elapsed 250.24s peak 1427.39MiB
+part 17/37 rows 34816 elapsed 259.31s peak 1427.39MiB
+part 18/37 rows 36864 elapsed 268.82s peak 1427.62MiB
+part 19/37 rows 38912 elapsed 278.44s peak 1427.93MiB
+part 20/37 rows 40960 elapsed 287.89s peak 1428.44MiB
+part 21/37 rows 43008 elapsed 296.74s peak 1428.44MiB
+part 22/37 rows 45056 elapsed 305.72s peak 1428.44MiB
+part 23/37 rows 47104 elapsed 314.87s peak 1428.88MiB
+part 24/37 rows 49152 elapsed 323.90s peak 1428.88MiB
+part 25/37 rows 51200 elapsed 333.59s peak 1429.27MiB
+part 26/37 rows 53248 elapsed 342.73s peak 1429.50MiB
+part 27/37 rows 55296 elapsed 352.41s peak 1429.50MiB
+part 28/37 rows 57344 elapsed 361.63s peak 1429.50MiB
+part 29/37 rows 59392 elapsed 370.71s peak 1429.50MiB
+part 30/37 rows 61440 elapsed 379.62s peak 1429.50MiB
+part 31/37 rows 63488 elapsed 388.46s peak 1429.50MiB
+part 32/37 rows 65536 elapsed 397.59s peak 1429.50MiB
+part 33/37 rows 67584 elapsed 411.00s peak 1434.10MiB
+part 34/37 rows 69632 elapsed 426.77s peak 1442.08MiB
+part 35/37 rows 71680 elapsed 442.16s peak 1444.46MiB
+part 36/37 rows 73728 elapsed 457.62s peak 1444.46MiB
+part 37/37 rows 74749 elapsed 465.52s peak 1444.46MiB
+complete c91b02b08f41fad26327bc4293764f7fddb6d313b93cef4c0b67bb304fea0d5a
