@@ -1,0 +1,17 @@
+{
+  "assignment": "7924de8ecbca512bea6378eeb50ca9c4f9b0ff96c47209adbd7c0b9f9f7a1ef8",
+  "freeze": "bff5210c16d7030a6a02e58c94ec23c08d5442a20ff9a45e2828d2d0cde2706d",
+  "original_dev_opened": false,
+  "original_test_opened": false,
+  "parent_audit": "35c3e4ee44fdac4a5e299acbb1c041b8ebf5f72f1d0b6de75f7420d416b524f9",
+  "prior_caches": {
+    "1-601-aligned": "1bb6963109f2996c222a8553dc775a53eda9d01c07eff5da6ced80bb30376bd3",
+    "1-601-rotated": "393cda5a9443adeb4888ea7068dfbf1eea6ec61a31bc2718e5379d9bf444e040",
+    "1-601-uniform": "371bf87c6c3c85e6c8adccd57ed70b4f2610614912b91887473ee84a15e3aac8",
+    "1-607-aligned": "70d7460e5c29c9c4d1e27ca75a135eefe44c1d64b45a4bdeceba974ceb61a904",
+    "1-607-rotated": "473ea1dcbb2569f3ad47e86a410b8e7ed31ad1c4d5149c70e89b8e4c7fb98b83",
+    "1-607-uniform": "f3a6ca8ae40503b9b535af93634160d96f3a317a1c3fdb10efbb45cf53a67f0f"
+  },
+  "protocol": "1934ada7f0022774982ef4a0213ed0030c02e2781695f41c3a334ab8ff971a34",
+  "query_hash": "d45a6596b11a2990042f705ec2216d4c6f5237b6e710e5ba3c745acef43413d0"
+}

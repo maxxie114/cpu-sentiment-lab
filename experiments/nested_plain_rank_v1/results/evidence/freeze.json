@@ -1,0 +1,12 @@
+{
+  "assignment": "7924de8ecbca512bea6378eeb50ca9c4f9b0ff96c47209adbd7c0b9f9f7a1ef8",
+  "execution": "d0cc894b8de5aec78c8201e84a9e5665076fce8e31374f5f91c658f90a595b67",
+  "models": {
+    "1-601-plain_rank": "b27178c4ff637a06c61cd5fb472b6afeda9ecee0a6c0a342a9aaf8796ffc4892",
+    "1-607-plain_rank": "05e2bb683f57011535f16693d47d363aab5824d43125ef8ff35a02f990a46633"
+  },
+  "original_dev_opened": false,
+  "original_test_opened": false,
+  "parent": "fb9475b4da08dc02851858b1604bdd59930086545aadff81c4015857ade9f5f6",
+  "protocol": "1934ada7f0022774982ef4a0213ed0030c02e2781695f41c3a334ab8ff971a34"
+}
