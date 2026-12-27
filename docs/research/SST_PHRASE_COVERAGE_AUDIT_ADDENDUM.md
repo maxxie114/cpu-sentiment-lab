@@ -1,0 +1,22 @@
+# Post-run integrity and root-overlap addendum
+
+This addendum was produced **after fitting, freezing and reused-dev scoring**. It does not replace, rewrite, or retroactively strengthen the original feasibility records, cache, study lock, models, freeze, or dev report.
+
+## Reconcile audit stage with run state
+The initial feasibility checks and 119-test local suite were **pre-training**. The later read-only review of the four completed arms, before freeze and dev scoring, checked their checkpoint/bundle bindings and paired RNG traces and found no material blocker. The subsequent freeze and dev evaluation completed; see freeze SHA256 `e3cc777d2e378eb8e48496011b64aaf0020bf6727581c3bddcc51428d68d513a` and the original `report.json`. A separate **post-fit** audit verified all 12 optimizer checkpoint file digests and equality of every tensor between each final checkpoint and its corresponding bundle. The clean PR24 additive-source test passed 123 tests, but is a functional test—not proof of provenance or generalization.
+
+For context only, local filesystem modification times in America/Los_Angeles show: strict feasibility 19:04:32; amended feasibility 19:06:50; reduced feasibility 19:07:57; cohort payload/lock 19:09:34; teacher cache 19:09:57; study lock 19:10:42; first recorded training checkpoint 19:11:21; final arm done 19:13:05; freeze 19:14:22; dev-open marker 19:14:32; report 19:14:41. Tool invocation records corroborate this operational sequence. **Local timestamps and self-generated hashes are mutable and are not an independent timestamp or public pre-registration.** The study lock was assembled locally after the cache and feasibility evidence already existed; its hashes bind the files later used by the frozen run, but there was no independently protected commitment to those evidence/cache bytes before their creation. In particular, do not describe this addendum or a later release as a retroactive pre-fit pin. The operational timing and frozen bindings are evidence of the recorded workflow, not cryptographic proof against earlier substitution.
+
+As additional **post-run content checks**, the training cohorts were independently reconstructed from the pinned train-tree inputs and their generated JSON matched the existing cohort-lock SHA256. The broad train-only DistilBERT teacher logits were recomputed from the pinned teacher assets and token IDs; the resulting tensor matched the original cached tensor exactly. These checks corroborate reproducibility of present contents. They cannot prove historical timing, absence of substitution before the recorded local lock, or an independent preregistration. The train-only replay record is `postfit-teacher-replay.json`, SHA256 `2e4bb2b5d00ffbc581d7dc3f565abe364df04914dd1aca9d951671ae824d6f61`.
+
+## Root/phrase distinction
+A separate post-fit, model-free exact-normalized-key audit found:
+
+- 1,205 distinct selected broad-phrase keys and 1,205 distinct designated broad **witness-root IDs**.
+- Zero selected broad keys overlap the 1,206 selected old-control phrase keys; zero designated broad witness-root IDs overlap the 861 old-selected source-root IDs.
+- Nevertheless, **51 selected broad phrase keys occur as nodes somewhere in 72 of those 861 old-source trees**. Those occurrences need not be the particular selected old-control phrases or designated new witnesses.
+
+Therefore, the *designated witnesses* and selected phrase-key sets are disjoint, but the underlying tree contents are not completely disjoint. Do not claim independent trees or a corpus-wide phrase-disjoint experiment. This audit uses exact normalized strings only, not paraphrase or semantic matching, and does not inspect any original test set. Its record `postfit-root-overlap-audit.json` has SHA256 `5a48b48d375c9a4c24ec4a8aacd1a3e43b002338b3cfd6f92ca121f07fd9dbf4`.
+
+## Consequence
+The +0.17 pp reused-dev mean and [−0.34,+0.69] pp descriptive interval remain unchanged, but the contrast should be described as two matched **selected phrase cohorts with disjoint designated witnesses**, not independent training corpora. The seed201 independent-evaluation nominee and v0.5 deployment recommendation remain unchanged. A future comparison seeking corpus-level root/phrase disjointness would need a separately declared selection rule, a new feasibility study, and a provenance commitment established before generating its caches; no future improvement is implied here.

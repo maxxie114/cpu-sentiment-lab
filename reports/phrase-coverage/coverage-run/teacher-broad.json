@@ -1,0 +1,21 @@
+{
+  "deterministic_passes": 2,
+  "original_test_opened": false,
+  "seconds": 21.53631875999963,
+  "selected_sha256": "e0d5fc1a94a2f5e4bbce271a08e1064083a3918020efc18eadcf9f585f819975",
+  "sha256": "8fda864f1a40231622a4fdb4d4859a9f003cfb13ee60d86f69dab9f25501b5cd",
+  "shape": [
+    1205,
+    2
+  ],
+  "teacher_assets": {
+    "README.md": "75f17282923fea5b541df92640e2d8646c4ff5e8e3e16ed0a7e4e50ee7588851",
+    "config.json": "582122c8f414793d131e10022ce9ba04e3811a9da6389137ee2f18665b4f4d15",
+    "model.safetensors": "7c3919835e442510166d267fe7cbe847e0c51cd26d9ba07b89a57b952b49b8aa",
+    "tokenizer_config.json": "5ab9097b4149371c5fd52b2d6e26cb6f9c07c0d19fcfdda895b1adad6b57c3e0",
+    "vocab.txt": "07eced375cec144d27c900241f3e339478dec958f92fddbc551f295c992038a3"
+  },
+  "teacher_gold_disagreement_count": 16,
+  "teacher_revision": "714eb0fa89d2f80546fda750413ed43d93601a13",
+  "token_ids_sha256": "bf4271875dacc89e288d6cdbdab172007ce67b0836f5b2685741c78fce6b4439"
+}

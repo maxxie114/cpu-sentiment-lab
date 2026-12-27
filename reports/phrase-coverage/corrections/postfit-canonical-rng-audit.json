@@ -1,0 +1,23 @@
+{
+  "broad_witness_paths_checked": 1205,
+  "canonicalization": "Unicode NFKC, casefold, bracket normalization and collapsed whitespace",
+  "limitations": "SciPy version was not included in the original lock runtime metadata; post-run version and deterministic reconstruction do not establish an independently protected pre-run pin. CSR may reorder graph edges.",
+  "matched_train_roots": 8544,
+  "original_test_opened": false,
+  "python_version_observed_postrun": "3.9.25",
+  "raw_differences_resolved_by_casefold_only": 8342,
+  "raw_root_strings_different": 8345,
+  "rng_checks": {
+    "461": {
+      "final_post_update_rng_equal": true,
+      "pre_forward_traces_equal": true
+    },
+    "467": {
+      "final_post_update_rng_equal": true,
+      "pre_forward_traces_equal": true
+    }
+  },
+  "root_matching": "canonicalized root text plus grade, preserving exact multiset counts",
+  "scipy_version_observed_postrun": "1.13.1",
+  "stage": "post-fit post-freeze post-dev read-only audit"
+}
