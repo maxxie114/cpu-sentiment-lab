@@ -1,0 +1,148 @@
+{
+  "consider_replication": true,
+  "contrasts": {
+    "aligned_minus_rotated": {
+      "ce_change": -0.03825871076257281,
+      "difference": 0.015319148936170212,
+      "fixed": 125,
+      "interval": [
+        0.001702127659574468,
+        0.02851063829787234
+      ],
+      "lost": 89,
+      "n": 2350,
+      "seeds": {
+        "601": {
+          "difference": 0.020425531914893616,
+          "fixed": 67,
+          "lost": 43
+        },
+        "607": {
+          "difference": 0.010212765957446808,
+          "fixed": 58,
+          "lost": 46
+        }
+      }
+    },
+    "aligned_minus_uniform": {
+      "ce_change": -0.14719184646545425,
+      "difference": 0.01872340425531915,
+      "fixed": 116,
+      "interval": [
+        0.006808510638297872,
+        0.030638297872340424
+      ],
+      "lost": 72,
+      "n": 2350,
+      "seeds": {
+        "601": {
+          "difference": 0.023829787234042554,
+          "fixed": 56,
+          "lost": 28
+        },
+        "607": {
+          "difference": 0.013617021276595745,
+          "fixed": 60,
+          "lost": 44
+        }
+      }
+    },
+    "rotated_minus_uniform": {
+      "ce_change": -0.10893313570288143,
+      "difference": 0.003404255319148936,
+      "fixed": 84,
+      "interval": [
+        -0.007659574468085106,
+        0.01446808510638298
+      ],
+      "lost": 76,
+      "n": 2350,
+      "seeds": {
+        "601": {
+          "difference": 0.003404255319148936,
+          "fixed": 46,
+          "lost": 42
+        },
+        "607": {
+          "difference": 0.003404255319148936,
+          "fixed": 38,
+          "lost": 34
+        }
+      }
+    }
+  },
+  "cpu_s": 10.821618783,
+  "draws": 20000,
+  "elapsed_s": 9.506182286000694,
+  "freeze": "cf600a3bdec59d729f5d8622d1b7b754440d0079e03201ea4a1ea0274d014582",
+  "gate": {
+    "log_loss_both": true,
+    "net_both": true,
+    "strict_both_starts": true
+  },
+  "models": {
+    "601-aligned": {
+      "accuracy": 0.7991489361702128,
+      "ce": 0.4346505411439584,
+      "correct": 939,
+      "n": 1175
+    },
+    "601-rotated": {
+      "accuracy": 0.7787234042553192,
+      "ce": 0.48940405978311824,
+      "correct": 915,
+      "n": 1175
+    },
+    "601-uniform": {
+      "accuracy": 0.7753191489361703,
+      "ce": 0.611134991599374,
+      "correct": 911,
+      "n": 1175
+    },
+    "607-aligned": {
+      "accuracy": 0.8076595744680851,
+      "ce": 0.43257558383603784,
+      "correct": 949,
+      "n": 1175
+    },
+    "607-rotated": {
+      "accuracy": 0.7974468085106383,
+      "ce": 0.45433948672202357,
+      "correct": 937,
+      "n": 1175
+    },
+    "607-uniform": {
+      "accuracy": 0.7940425531914893,
+      "ce": 0.5504748263115307,
+      "correct": 933,
+      "n": 1175
+    }
+  },
+  "original_dev_opened": false,
+  "original_test_opened": false,
+  "pooled": {
+    "aligned": {
+      "accuracy": 0.8034042553191489,
+      "ce": 0.4336130624899981,
+      "correct": 1888,
+      "n": 2350
+    },
+    "rotated": {
+      "accuracy": 0.7880851063829787,
+      "ce": 0.4718717732525709,
+      "correct": 1852,
+      "n": 2350
+    },
+    "uniform": {
+      "accuracy": 0.7846808510638298,
+      "ce": 0.5808049089554523,
+      "correct": 1844,
+      "n": 2350
+    }
+  },
+  "primary": "aligned_minus_rotated",
+  "protocol": "4f1e018afe57c616a93b3914460b83d3a419cbb28aa8828e2647c41e105e2551",
+  "rng": 20270109,
+  "roots": 1175,
+  "scope": "Exploratory training fold 0 only. Random student with pretrained WordPiece segmentation and nested linear training targets. No independent validation."
+}
