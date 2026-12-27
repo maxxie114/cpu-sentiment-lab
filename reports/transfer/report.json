@@ -1,0 +1,64 @@
+{
+  "adaptive_after_prior_dev": true,
+  "freeze_sha256": "2185468c0492f48d9d4ea21d6e0e80c19a9ca30ba2af04334e609ef31aa2b7e3",
+  "original_test_opened": false,
+  "paired": [
+    {
+      "corrected": 1,
+      "instance_minus_sham": 0.0,
+      "newly_wrong": 1,
+      "seed": 431
+    },
+    {
+      "corrected": 1,
+      "instance_minus_sham": -0.0034403669724770644,
+      "newly_wrong": 4,
+      "seed": 433
+    }
+  ],
+  "paired_group_bootstrap_95": [
+    -0.0045871559633027525,
+    0.0011467889908256881
+  ],
+  "primary_mean_instance_minus_sham": -0.0017201834862385322,
+  "results": {
+    "instance-431": {
+      "accuracy": 0.78899085521698,
+      "correct": 688,
+      "cross_entropy": 0.6758791208267212,
+      "dev_rows_sha256": "afdac0539efed194fef3b65cd6e9f62e1b1f2227f92f63bbe4f6ee839bc89b7f",
+      "model_sha256": "e62a19b10d55a88196e37eb8eaf5e9ba6e59792d959142e8902ff5a0b40df1a3",
+      "n": 872,
+      "name": "instance-431"
+    },
+    "instance-433": {
+      "accuracy": 0.786697268486023,
+      "correct": 686,
+      "cross_entropy": 0.6796494126319885,
+      "dev_rows_sha256": "afdac0539efed194fef3b65cd6e9f62e1b1f2227f92f63bbe4f6ee839bc89b7f",
+      "model_sha256": "f6922fa8439ca9eff9acccaa414b598578e68c2b797f6e380611d86d284b2287",
+      "n": 872,
+      "name": "instance-433"
+    },
+    "sham-431": {
+      "accuracy": 0.78899085521698,
+      "correct": 688,
+      "cross_entropy": 0.6782748699188232,
+      "dev_rows_sha256": "afdac0539efed194fef3b65cd6e9f62e1b1f2227f92f63bbe4f6ee839bc89b7f",
+      "model_sha256": "5c8c66a31c15ef406672c616c00ccd571ce1310dcc39c12a574cfcd69f32fea7",
+      "n": 872,
+      "name": "sham-431"
+    },
+    "sham-433": {
+      "accuracy": 0.7901375889778137,
+      "correct": 689,
+      "cross_entropy": 0.6817453503608704,
+      "dev_rows_sha256": "afdac0539efed194fef3b65cd6e9f62e1b1f2227f92f63bbe4f6ee839bc89b7f",
+      "model_sha256": "b1ffd141a65bfa5b201fc51afa718af5c4cf3e1b2f95e45be1fae8759579f65a",
+      "n": 872,
+      "name": "sham-433"
+    }
+  },
+  "split": "original repeatedly reused SST development",
+  "uncertainty_note": "Fixed two seeds and repeatedly reused dev; descriptive only, not independent validation"
+}

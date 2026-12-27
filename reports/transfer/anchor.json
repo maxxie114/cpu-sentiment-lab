@@ -1,0 +1,13 @@
+{
+  "first_tensor_sha256": "c5dacc954fc09ce260f830ad46d07f91cdad3c8c2c117de8c84ac3aae796c3dd",
+  "rows_sha256": "08d2ad34e3724079286765e281afd57247342751002cb8cb7a882126a68b43e4",
+  "second_tensor_sha256": "c5dacc954fc09ce260f830ad46d07f91cdad3c8c2c117de8c84ac3aae796c3dd",
+  "sha256": "b8a5f4b4ca9ce8e65e3f5b2c65a4a5d7c09aeb1a748ebd788396aab45552b002",
+  "shape": [
+    6047,
+    2
+  ],
+  "source": "b26f37200bac8b58eaec1896ccd4b3dd2552255832cd4ab55590d746d5530dd3",
+  "source_archive_sha256": "b48cc71f4e67286e7aebf7a3f9252f7428686b5e2ca41918848cc7ce68f8517c",
+  "verification": "two independent deterministic forwards, exact tensor equality"
+}

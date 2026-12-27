@@ -1,0 +1,128 @@
+{
+  "adaptive_after_dev": true,
+  "caveat": "Variance concentration only, not proof of information retention or independent generalization.",
+  "original_test_opened": false,
+  "results": {
+    "fixed-pretext-student": {
+      "model_sha256": "b26f37200bac8b58eaec1896ccd4b3dd2552255832cd4ab55590d746d5530dd3",
+      "overall": {
+        "between_class_cosine": -0.11345981061458588,
+        "centered_variance_effective_rank": 4.005288600921631,
+        "n": 864,
+        "n_per_class": [
+          432,
+          432
+        ],
+        "representation_width": 576,
+        "within_class_cosine": [
+          0.4984384775161743,
+          0.6758177280426025
+        ]
+      },
+      "within": {
+        "per_class_effective_rank": [
+          6.310763359069824,
+          6.463423252105713
+        ],
+        "pooled_class_centered_effective_rank": 8.328700065612793
+      }
+    },
+    "instance-431": {
+      "model_sha256": "e62a19b10d55a88196e37eb8eaf5e9ba6e59792d959142e8902ff5a0b40df1a3",
+      "overall": {
+        "between_class_cosine": -0.17179158329963684,
+        "centered_variance_effective_rank": 4.271111488342285,
+        "n": 864,
+        "n_per_class": [
+          432,
+          432
+        ],
+        "representation_width": 576,
+        "within_class_cosine": [
+          0.504774808883667,
+          0.6252191662788391
+        ]
+      },
+      "within": {
+        "per_class_effective_rank": [
+          7.207695484161377,
+          6.7933478355407715
+        ],
+        "pooled_class_centered_effective_rank": 9.207168579101562
+      }
+    },
+    "instance-433": {
+      "model_sha256": "f6922fa8439ca9eff9acccaa414b598578e68c2b797f6e380611d86d284b2287",
+      "overall": {
+        "between_class_cosine": -0.18144677579402924,
+        "centered_variance_effective_rank": 4.2332563400268555,
+        "n": 864,
+        "n_per_class": [
+          432,
+          432
+        ],
+        "representation_width": 576,
+        "within_class_cosine": [
+          0.5026475787162781,
+          0.6214286088943481
+        ]
+      },
+      "within": {
+        "per_class_effective_rank": [
+          7.05153226852417,
+          6.765590190887451
+        ],
+        "pooled_class_centered_effective_rank": 9.079794883728027
+      }
+    },
+    "sham-431": {
+      "model_sha256": "5c8c66a31c15ef406672c616c00ccd571ce1310dcc39c12a574cfcd69f32fea7",
+      "overall": {
+        "between_class_cosine": -0.1225682720541954,
+        "centered_variance_effective_rank": 3.958285093307495,
+        "n": 864,
+        "n_per_class": [
+          432,
+          432
+        ],
+        "representation_width": 576,
+        "within_class_cosine": [
+          0.5072125792503357,
+          0.6730177402496338
+        ]
+      },
+      "within": {
+        "per_class_effective_rank": [
+          6.4888787269592285,
+          6.314314365386963
+        ],
+        "pooled_class_centered_effective_rank": 8.384528160095215
+      }
+    },
+    "sham-433": {
+      "model_sha256": "b1ffd141a65bfa5b201fc51afa718af5c4cf3e1b2f95e45be1fae8759579f65a",
+      "overall": {
+        "between_class_cosine": -0.13836504518985748,
+        "centered_variance_effective_rank": 3.943263530731201,
+        "n": 864,
+        "n_per_class": [
+          432,
+          432
+        ],
+        "representation_width": 576,
+        "within_class_cosine": [
+          0.5094683766365051,
+          0.6627449989318848
+        ]
+      },
+      "within": {
+        "per_class_effective_rank": [
+          6.494978904724121,
+          6.267011642456055
+        ],
+        "pooled_class_centered_effective_rank": 8.362680435180664
+      }
+    }
+  },
+  "split": "historical reused train-internal roots, post-hoc"
+}
