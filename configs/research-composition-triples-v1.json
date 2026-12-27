@@ -1,0 +1,22 @@
+{
+  "seeds": [449, 457],
+  "arms": ["swapped", "true"],
+  "triples_per_batch": 16,
+  "blocks_per_batch": 8,
+  "roots_per_batch": 48,
+  "epochs": 1,
+  "learning_rate": 0.000065,
+  "weight_decay": 0.02,
+  "gradient_clip": 1.0,
+  "label_smoothing": 0.025,
+  "anchor_weight": 0.30,
+  "temperature": 2.5,
+  "teacher_margin_cap": 5.0,
+  "node_ce_weight": 0.30,
+  "relation_weight": 0.15,
+  "relation_margin": 0.5,
+  "checkpoint_every": 16,
+  "bootstrap_seed": 20270102,
+  "bootstrap_replicates": 10000,
+  "protocol": "Exact grade-matched root-disjoint SST train-tree sibling triples; only true versus swapped relation changes. Both arms see identical ordered inputs/CE/anchor/dropout plans; no official test. Adaptive, repeatedly reused SST dev only. Binary primary objective; five-grade train labels auxiliary only."
+}
