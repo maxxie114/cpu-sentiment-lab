@@ -1,0 +1,35 @@
+{
+  "arm": "teacher-root",
+  "bundle_sha256": {
+    "model.json": "a6b5ea22a5b86a906e6f71a3ab9f3452f3bf339a51a4ae017373981196d6b566",
+    "model.safetensors": "03ca77ccc6fcdc199ce77b40c8435435aa957d08871be09a07101143fbb68cb6",
+    "vocab.txt": "07eced375cec144d27c900241f3e339478dec958f92fddbc551f295c992038a3"
+  },
+  "internal": {
+    "accuracy": 0.9305555555555556,
+    "confusion_matrix": [
+      [
+        398,
+        34
+      ],
+      [
+        26,
+        406
+      ]
+    ],
+    "correct": 804,
+    "loss": 0.27456442956571225,
+    "macro_f1": 0.9305496013032668,
+    "n": 864,
+    "wilson_95": [
+      0.9116297918515941,
+      0.9456696520019163
+    ]
+  },
+  "mean_consistency": 0.004952239709728886,
+  "mean_objective": 0.07735030660553584,
+  "peak_rss_mib": 2329.95,
+  "seconds": 47.91120126100009,
+  "seed": 409,
+  "updates": 63
+}

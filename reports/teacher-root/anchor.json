@@ -1,0 +1,12 @@
+{
+  "rows_sha256": "08d2ad34e3724079286765e281afd57247342751002cb8cb7a882126a68b43e4",
+  "sha256": "fdcce576c6ae5bd587ffc44749375ae2c4a24029f34b4852744e7e0e3cfc3489",
+  "shape": [
+    6047,
+    2
+  ],
+  "source": "7c3919835e442510166d267fe7cbe847e0c51cd26d9ba07b89a57b952b49b8aa",
+  "split": "train roots only",
+  "teacher_revision": "714eb0fa89d2f80546fda750413ed43d93601a13",
+  "tokenization": "exactly matched seed-201"
+}

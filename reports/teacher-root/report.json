@@ -1,0 +1,61 @@
+{
+  "adaptive": true,
+  "caveat": "Targets may differ in both polarity and confidence. No promotion or fresh holdout claim.",
+  "control_freeze_sha256": "703becb90359681894dc88b8a5727c3e2e9e2eb165a3eb94a55b7ab0cd87ab4f",
+  "freeze_sha256": "ad56ce5a29477d8df1f0487f6c56740bdd88b01fe62910584708b2db5629b073",
+  "lineage": "Pretrained SST-2 DistilBERT teacher and pretrained WordPiece; student lineage random initialization",
+  "original_test_opened": false,
+  "paired": [
+    {
+      "paired_group_bootstrap_95": [
+        -0.01261467889908257,
+        0.0011467889908256881
+      ],
+      "seed": 401,
+      "teacher_minus_self_anchor": -0.005733944954128441
+    },
+    {
+      "paired_group_bootstrap_95": [
+        -0.009174311926605505,
+        0.006880733944954129
+      ],
+      "seed": 409,
+      "teacher_minus_self_anchor": -0.0011467889908256881
+    }
+  ],
+  "results": {
+    "teacher-root-401": {
+      "accuracy": 0.8325688073394495,
+      "correct": 726,
+      "cross_entropy": 0.634466826915741,
+      "model_sha256": "0535b8e7fdc72bac9b79c3e0a06453347df412181dadf0cf3765ba453896ebc7",
+      "n": 872,
+      "name": "teacher-root-401"
+    },
+    "teacher-root-409": {
+      "accuracy": 0.8325688073394495,
+      "correct": 726,
+      "cross_entropy": 0.6317442655563354,
+      "model_sha256": "03ca77ccc6fcdc199ce77b40c8435435aa957d08871be09a07101143fbb68cb6",
+      "n": 872,
+      "name": "teacher-root-409"
+    },
+    "two-pass-control-401": {
+      "accuracy": 0.838302752293578,
+      "correct": 731,
+      "cross_entropy": 0.53156578540802,
+      "model_sha256": "572451e3b0fb9f992d31775c66563e7a55879e6f55012ab1404402c7616c60f4",
+      "n": 872,
+      "name": "two-pass-control-401"
+    },
+    "two-pass-control-409": {
+      "accuracy": 0.8337155963302753,
+      "correct": 727,
+      "cross_entropy": 0.5353291034698486,
+      "model_sha256": "aafb4971ac778ac53cc15edaa147365cfcc776d91991b04e97c49b0f5c9804d6",
+      "n": 872,
+      "name": "two-pass-control-409"
+    }
+  },
+  "split": "original repeatedly reused SST development, not fresh"
+}
