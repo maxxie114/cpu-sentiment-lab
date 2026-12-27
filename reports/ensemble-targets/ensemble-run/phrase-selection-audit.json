@@ -1,0 +1,18 @@
+{
+  "available_negative": 603,
+  "available_positive": 884,
+  "counters": {
+    "neutral_or_conflicting_groups_excluded": 977,
+    "root_replay_overlap_groups_excluded": 130
+  },
+  "feasible": true,
+  "note": "Conflicts assessed among selected train-triple endpoints, not claimed corpus-wide. Phrase IDs encode train-root ID, endpoint role and original grade for reproducible provenance. No model predictions used; upstream selection uses pretrained WordPiece token-length filtering.",
+  "original_test_opened": false,
+  "root_replay_rows": 6047,
+  "selected_negative": 603,
+  "selected_positive": 603,
+  "selected_sha256": "79c423bfda8fad651e27d6bd1f5136106909dc34934e8f9071b19b3318a972e7",
+  "source_audit_sha256": "b539963aa3831318563e60671e14316597231a1c619bb799db55ffbc6e27af89",
+  "source_triples": "be0641b162b7380ab863f6582fa31c692ec1ca37e159d2198abf82165d0b914a",
+  "unique_endpoint_groups": 2594
+}
