@@ -1,0 +1,207 @@
+{
+  "arch": {
+    "dropout": 0.12,
+    "heads": 4,
+    "layers": 2,
+    "lexical": 32,
+    "max_len": 64,
+    "vocab_size": 30522,
+    "width": 64
+  },
+  "base": "8300039993b851443c2954937e7c1fd6b98653f7",
+  "basis": {
+    "basis_digests": {
+      "aligned": "80917a1e886ba0f0b03df789bfbb448cb4e9536689545f6a27c937e07ecab8ed",
+      "rotated": "764888afc76c4c02b3342df74b291b3360ce49b0ea379b00b57993d222cfaf6b"
+    },
+    "counts": "1cb4d0d5dc6a053fb6dce2db2e4de4aa9b02ef71587e143e222d045502ec2e46",
+    "max_abs_unit_error": 6.511188471725049e-08,
+    "moved_ids": 30418,
+    "moved_positions": 621636,
+    "permutation": "30f48ffff4486ff3528752a73dd506b84ddece068fc6cd28c3f5e4c2925424f8",
+    "positions": 621636,
+    "shape": [
+      30522,
+      768
+    ],
+    "strata": 29,
+    "teacher": "7c3919835e442510166d267fe7cbe847e0c51cd26d9ba07b89a57b952b49b8aa",
+    "vocabulary": "07eced375cec144d27c900241f3e339478dec958f92fddbc551f295c992038a3"
+  },
+  "batch": 192,
+  "cap": 180.0,
+  "controls": {
+    "601": {
+      "cache": "a06aa57502b4c57c357f66eb4dbe2725bbdd601e70a172a8623243c15fd6ecca",
+      "model": "3ec6cb71cc60558724725f3d9f819b92ff3a7a711df8eabc5ef4b0cd9575c895",
+      "name": "0-601-matched_block",
+      "prefixes": [
+        {
+          "rng": "148a10165f77e60bc5f440abd6769cb4826525f6a825c4a14bb939928d20e5c2",
+          "step": 594,
+          "trace": "21a271334c8d87b235e91f2a0c22e83a910a930d68d2b64f8c365b975c8379e1"
+        },
+        {
+          "rng": "42b9f7724e2b46bec76d2b7804e7e163495706d0df1708a592e3c7ef6b4d19dc",
+          "step": 1188,
+          "trace": "c11f67289854eefb3a7fce8055de7ee1b5c54f10a34615187e9b7ba6b90e8851"
+        }
+      ]
+    },
+    "607": {
+      "cache": "a2918fa9bc0f345fdfe789be4370bb0f4032245313222de8bf23906e5afbb95c",
+      "model": "d9ff4027be494864bab625d978c60c91837f864f7e99df356f65df35a679b2fb",
+      "name": "0-607-matched_block",
+      "prefixes": [
+        {
+          "rng": "b53549e81df5166f26d11eba4b21cb925a94138cbd9a82824d9059a38b1e213c",
+          "step": 594,
+          "trace": "b82fc1d8dc6d096605c5b7af18693a8942c424f33bb41efa281be35346338969"
+        },
+        {
+          "rng": "dddb912a62295dbd522943669e4f2ab78f2d3595628ac6ffe26082fe91612ac3",
+          "step": 1188,
+          "trace": "1d20b9cf87d4c1324fe7b7926c3930bef7037439f1ccf63e989bd290834a69b6"
+        }
+      ]
+    }
+  },
+  "decay": 0.02,
+  "draws": 20000,
+  "epochs": 4,
+  "gate_net": 47,
+  "incidentals": 12000000,
+  "initial": {
+    "601": "961428fac3545d05ed9ca153e1b78e9d999bd3b021f885f5a15cc59979c9b63b",
+    "607": "67fcbba15465185537aa3948878731e094d9e2811a3c732f789b5f7fc8a31246"
+  },
+  "name": "lexical-basis-v1",
+  "nominee": "unchanged seed201",
+  "order": [
+    "601-aligned",
+    "601-rotated",
+    "607-rotated",
+    "607-aligned"
+  ],
+  "original_dev_opened": false,
+  "original_test_opened": false,
+  "parameters": 1062786,
+  "parent": {
+    "audit": "cd0acf480589b10564763c0d53e100ff96ad81e80a9b409f5155f494068a69ab",
+    "execution": "2ab0523f2daf1eb15dfa5d8519aefb3695b6ce48a5dd9198db75936df3c73d2e",
+    "freeze": "5676565a3c83a56bfa965ee201e73a0dcfe5ac552b084cd1546966f3726cdd01",
+    "marker": "3268c467e11e0ed57d7082d7232f8839586463c43fb5508cfc4032f927812839",
+    "protocol": "4d24320a049f06cda83e8e86a71c46a2537df18d8c44f10a34653b37bf95ca8f",
+    "receipt": "fc938d31c18440b279f83c7e6c58c002f05f5bbdd6422949d30b6dea7af747c9",
+    "report": "fcf2f4ca03cfd026f4ed5b2931efd89bf91a6e7aa2807530348f07ddc65ad38b"
+  },
+  "peak_lr": 0.002,
+  "plans": {
+    "601": {
+      "checkpoints": [
+        594,
+        1188
+      ],
+      "epoch_digests": [
+        "0d2922ed44a35860e84af6d30ea5472d62d1c1fd075e05c255a40af905825643",
+        "6bed3ff4dbe1b4579eb18ca5a4da7e23b307707bf55f4fd649659b0b6563a5f1",
+        "89b912f277fdb54f5580066b95dc967633b0951c577b466330530bbde5bc5ab0",
+        "60802209b3ca3a5c6d80fa01957f0a717f23f23e7faa4edc52dfb73403bb301a"
+      ],
+      "per_epoch": 297,
+      "steps": 1188
+    },
+    "607": {
+      "checkpoints": [
+        594,
+        1188
+      ],
+      "epoch_digests": [
+        "3624b4a15e92f370d1c2a1f35a8c6968cb4f8d6167e71769e828d033586238c2",
+        "77283ea9fcec4a1862fcec3811b9632db8edb5551fc314ec5812689ba7aa4317",
+        "7e6193a735aa933d71257db46a52cbb7c174f0975bbe263cf9a8ce2d16f9e700",
+        "1de6952900328e52296048e6af854d046389a35bce1027a3b67989af6628d0a7"
+      ],
+      "per_epoch": 297,
+      "steps": 1188
+    }
+  },
+  "primary": "aligned_minus_rotated",
+  "prior_protocol": "4e4d37bbd565cba7772ccaf7dd5847fd642bb9eb650d688b97986cca596e70c2",
+  "reservation": 90.0,
+  "rng": 20270107,
+  "runtime": {
+    "cpu": "Intel(R) Xeon(R) Processor @ 2.90GHz",
+    "env": {
+      "MKL_NUM_THREADS": "2",
+      "NUMEXPR_NUM_THREADS": "2",
+      "OMP_NUM_THREADS": "2",
+      "OPENBLAS_NUM_THREADS": "2"
+    },
+    "kernel": "6.18.67",
+    "machine": "x86_64",
+    "numpy_build": "5fffb35eb220f733b8a1e23c4159825c746bd0b0664a11e5efca8a95e16596fa",
+    "packages": {
+      "numpy": "2.0.2",
+      "pyarrow": "19.0.1",
+      "safetensors": "0.5.3",
+      "scikit-learn": "1.6.1",
+      "scipy": "1.13.1",
+      "tokenizers": "0.21.0",
+      "torch": "2.5.1+cpu",
+      "transformers": "4.48.3"
+    },
+    "python": "3.9.25",
+    "torch_build": "ece527338e8b75c5f451a57d5f188b56ebd6a6a3a60075ee1a5c467823127ec0"
+  },
+  "sample": {
+    "fold": 0,
+    "labels_digest": "635da91a8d720a28b1606dfc4dc7a73fa846a73a2b307ca49b4cf42ef95ecd2c",
+    "lengths_digest": "938b68d83ea1de6893334c1878cae42b5dfe8e5cea5fe38830cfe8cf7af5c84d",
+    "matched": 8172,
+    "methods": {
+      "matched_block": {
+        "exposed_phrases_left": 0,
+        "fit_hash": "1c760551a118501c2d2f440a13a56fdae673a5450c6cc296708b27a0dfe2126c",
+        "n": 56863,
+        "ordered_hash": "85cce96fe6c22d7b14c3247e10e12cfed9a34ade059f1a39a1f238b059f7023b",
+        "positions": 735362,
+        "positive": 31951
+      },
+      "placebo": {
+        "exposed_phrases_left": 8172,
+        "fit_hash": "ec943f4e47ddb54e7d4cb184beaf33771758784edf45a0a1b654370039c22196",
+        "n": 56863,
+        "ordered_hash": "8f3f8e84086af37164da8a9128f3979d642a6c13928fe58ed84b9be525104bc6",
+        "positions": 735362,
+        "positive": 31951
+      }
+    },
+    "overlap_roots": 1128,
+    "query_count": 1175,
+    "query_indices": "951ad7f449f82b5f592635930c60f8ab93990d38017589fc545763321ef951a7"
+  },
+  "scope": "Exploratory training fold 0; pretrained SST-2 teacher input table may encode omitted examples. Not independent validation.",
+  "smoothing": 0.035,
+  "source": {
+    "DESIGN.md": "188b2400d069706164d2beac64f71dea809493639ce09d2b1d0c9c40cf1a795c",
+    "basis.py": "48cfee257ad361aefdf9d822f7335eeb70bb44fa7a0f1db05e952d6128d878e6",
+    "design_input.md": "71629e3e69c6f6f1e7c67ce1b926db9a9026a0b11a11a073661f8feb98127344",
+    "lb.py": "e4923acd0a311e4d71815750bd99e3c7ca16c3570a84325e493eb8b3f4daa6e4",
+    "lb_eval.py": "41a6c22d10d40b0286726533dd5617f3dd794f7578bc8544d7d82acef78cae0d",
+    "pilot.py": "ba45986da03f237efe38d46b8581ed98d377f79a36754ff494617da282c7cecb",
+    "test_basis.py": "86398878d8ba41fe1af35d235e3c7c9193a765509163139739e73e1da6a89c1f",
+    "timing.json": "0bc55f74ab0aea7820aa0a723db687a0fb0f93208010442948063cf9e0ba430b"
+  },
+  "spare": 1000000000,
+  "sparse": "0473f604b89b8972b08ddff0a65a468be4aefcdd027ef8e3f7f077d6062741fe",
+  "state_cap": 13500000,
+  "teacher_supervision": true,
+  "train_start": {
+    "601": "dadd82e63b8c7cb79a22fde5c803dd852222044a50057c30e412eccd104bdf3a",
+    "607": "56e395a5f04ccff094630ba4c0fbef489061aa39717f62aa3d0decb0b8730d49"
+  },
+  "training_parameters": 1087362,
+  "transfers": 57000000,
+  "updates": 4752
+}
