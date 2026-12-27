@@ -1,0 +1,22 @@
+verified source, storage and memory, available bytes 10818482176 required 7940000000
+BEGIN 2026-12-27T11:47:12Z type-context seed=509 segments=18
+committed 509 context 230 charged_s 54.24
+committed 509 context 690 charged_s 152.19
+committed 509 context 920 charged_s 200.7
+committed 509 context 1380 charged_s 294.63
+committed 509 context 1610 charged_s 340.93
+committed 509 context 2070 charged_s 439.92
+committed 509 context 2300 charged_s 489.02
+committed 509 context 2760 charged_s 581.91
+committed 509 context 2990 charged_s 634.2
+committed 509 context 3450 charged_s 726.95
+committed 509 context 3680 charged_s 773.87
+committed 509 context 4140 charged_s 875.21
+committed 509 context 4370 charged_s 923.16
+committed 509 context 4830 charged_s 1021.5
+committed 509 context 4893 charged_s 1033.56
+committed 509 context 4956 charged_s 1045.66
+committed 509 context 5019 charged_s 1057.62
+committed 509 context 5082 charged_s 1069.81
+END 2026-12-27T12:05:47Z type-context seed=509
+95f34bfcb4e81d382ba902ee4f2b3c14303311108d7b7bbc33f9800b9761e04a  type-context-run-v1/arms/509-context/done.json

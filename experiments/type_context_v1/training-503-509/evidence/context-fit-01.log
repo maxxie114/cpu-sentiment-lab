@@ -1,0 +1,11 @@
+verified source, storage and memory, available bytes 12948701184 required 10100000000
+BEGIN 2026-12-27T11:24:37Z type-context seed=503 segments=8
+committed 503 context 230 charged_s 52.57
+committed 503 context 690 charged_s 150.16
+committed 503 context 920 charged_s 199.44
+committed 503 context 1380 charged_s 298.74
+committed 503 context 1610 charged_s 347.43
+committed 503 context 2070 charged_s 449.47
+committed 503 context 2300 charged_s 499.21
+committed 503 context 2760 charged_s 596.91
+END 2026-12-27T11:35:14Z type-context seed=503
