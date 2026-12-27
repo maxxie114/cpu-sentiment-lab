@@ -1,0 +1,20 @@
+503: 5,082 updates, 18 linked records, 25 matched trace hashes; 1114.813517 s charged
+509: 5,082 updates, 18 linked records, 25 matched trace hashes; 1069.899832 s charged
+2 of 3 seeds. This verifies public metadata, not private payloads or accuracy.
+test_changed_log (test_context_training.TrainingEvidence) ... ok
+test_changed_protocol (test_context_training.TrainingEvidence) ... ok
+test_clock_carry_after_resume (test_context_training.TrainingEvidence) ... ok
+test_faked_record (test_context_training.TrainingEvidence) ... ok
+test_missing_export (test_context_training.TrainingEvidence) ... ok
+test_missing_window (test_context_training.TrainingEvidence) ... ok
+test_omitted_non_saved_prefix (test_context_training.TrainingEvidence) ... ok
+test_resume (test_context_training.TrainingEvidence) ... ok
+test_second_seed (test_context_training.TrainingEvidence) ... ok
+test_skipped_checkpoint (test_context_training.TrainingEvidence) ... ok
+test_swapped_rng (test_context_training.TrainingEvidence) ... ok
+test_training_and_control_must_differ (test_context_training.TrainingEvidence) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 0.012s
+
+OK
