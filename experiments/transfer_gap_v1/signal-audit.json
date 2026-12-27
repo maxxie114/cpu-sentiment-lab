@@ -1,0 +1,95 @@
+{
+  "clipped_boundary_probability": 0.8807970779778823,
+  "edit_sources": {
+    "above_cap": 8168,
+    "above_cap_agree_gold": 8146,
+    "above_cap_disagree_gold": 22,
+    "above_cap_pct": 95.71127255683149,
+    "at_cap_or_above": 8168,
+    "mean_abs_cap_change_in_soft_p": 0.07251590077927449,
+    "median_abs_margin": 8.145005702972412,
+    "n": 8534,
+    "p95_abs_margin": 9.02311544418335,
+    "teacher_gold_disagreement": 86,
+    "to_negative_boundary": 3543,
+    "to_positive_boundary": 4625
+  },
+  "edits": {
+    "above_cap": 8123,
+    "above_cap_pct": 95.18397000234357,
+    "at_cap_or_above": 8123,
+    "mean_abs_cap_change_in_soft_p": 0.07152584517270873,
+    "median_abs_margin": 8.116127967834473,
+    "n": 8534,
+    "p95_abs_margin": 9.020848989486694,
+    "to_negative_boundary": 3517,
+    "to_positive_boundary": 4606
+  },
+  "equal_capped_margins": 8086,
+  "equal_raw_margins": 0,
+  "expanded": {
+    "above_cap": 61862,
+    "above_cap_agree_gold": 61728,
+    "above_cap_disagree_gold": 134,
+    "above_cap_pct": 93.42596088499585,
+    "at_cap_or_above": 61862,
+    "mean_abs_cap_change_in_soft_p": 0.06979900671824137,
+    "median_abs_margin": 8.091894149780273,
+    "n": 66215,
+    "p95_abs_margin": 9.024227333068847,
+    "teacher_gold_disagreement": 761,
+    "to_negative_boundary": 26611,
+    "to_positive_boundary": 35251
+  },
+  "full_length_clean_rows": 7,
+  "notes": "Train only. Teacher disagreement is not a validation error rate. Length 64 includes exactly full and truncated sequences.",
+  "other_primary": {
+    "above_cap": 56070,
+    "above_cap_agree_gold": 55944,
+    "above_cap_disagree_gold": 126,
+    "above_cap_pct": 93.18907060231352,
+    "at_cap_or_above": 56070,
+    "mean_abs_cap_change_in_soft_p": 0.06962850194900462,
+    "median_abs_margin": 8.097562789916992,
+    "n": 60168,
+    "p95_abs_margin": 9.024726343154907,
+    "teacher_gold_disagreement": 711,
+    "to_negative_boundary": 23895,
+    "to_positive_boundary": 32175
+  },
+  "pins": {
+    "lock": "a8fa2f4cd5b30a852e9576d0392b0498b1bbd1b7adedb007cc2a727be8457b3d",
+    "manifest": "c91b02b08f41fad26327bc4293764f7fddb6d313b93cef4c0b67bb304fea0d5a",
+    "student": "48098cd2ef048d74265b76009ab8112f480c9df9bf6ba7f56dfd57ebd048207a",
+    "teacher": "7c3919835e442510166d267fe7cbe847e0c51cd26d9ba07b89a57b952b49b8aa"
+  },
+  "roots": {
+    "above_cap": 5792,
+    "above_cap_agree_gold": 5784,
+    "above_cap_disagree_gold": 8,
+    "above_cap_pct": 95.78303290888044,
+    "at_cap_or_above": 5792,
+    "mean_abs_cap_change_in_soft_p": 0.07149553904095286,
+    "median_abs_margin": 8.044422149658203,
+    "n": 6047,
+    "p95_abs_margin": 9.012740421295167,
+    "teacher_gold_disagreement": 50,
+    "to_negative_boundary": 2716,
+    "to_positive_boundary": 3076
+  },
+  "same_sign": 8508,
+  "student": {
+    "encoder_blocks": 1581312,
+    "other": 215810,
+    "total": 9610754,
+    "word_embedding_percent": 81.3009260251589,
+    "word_embeddings": 7813632
+  },
+  "teacher": {
+    "encoder_blocks": 42527232,
+    "other": 986882,
+    "total": 66955010,
+    "word_embedding_percent": 35.00992084087509,
+    "word_embeddings": 23440896
+  }
+}

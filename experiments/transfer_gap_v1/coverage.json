@@ -1,0 +1,23 @@
+{
+  "clean": {
+    "dev_token_occurrences": 20469,
+    "dev_token_occurrences_without_train_context": 471,
+    "dev_types": 4542,
+    "dev_types_without_train_context": 440,
+    "dev_unk_occurrences": 0,
+    "rows_with_context_unseen_piece": 312,
+    "rows_with_piece_seen_at_most_five_times": 451,
+    "train_context_types": 11545
+  },
+  "clean_plus_all_edits": {
+    "dev_token_occurrences": 20469,
+    "dev_token_occurrences_without_train_context": 471,
+    "dev_types": 4542,
+    "dev_types_without_train_context": 440,
+    "dev_unk_occurrences": 0,
+    "rows_with_context_unseen_piece": 312,
+    "rows_with_piece_seen_at_most_five_times": 429,
+    "train_context_types": 11545
+  },
+  "note": "Counts occurrences in the unique ordered input roster, including punctuation, excluding CLS/SEP/padding. No frequency weighting by pass. The lexical objective can still sample context-unseen IDs. This is not evidence about teacher pretraining exposures, seed201 data, or errors."
+}
