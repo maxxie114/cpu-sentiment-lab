@@ -1,0 +1,873 @@
+{
+  "contrasts": {
+    "minus_minus_null": {
+      "interval": [
+        -0.005160550458715597,
+        0.029243119266055047
+      ],
+      "mean": 0.012041284403669725,
+      "mean_ce_change": 0.06163254380226135,
+      "pairs": [
+        {
+          "ce_change": 0.0506708025932312,
+          "delta": 0.010321100917431193,
+          "fixed": 38,
+          "lost": 29,
+          "seed": 557
+        },
+        {
+          "ce_change": 0.0725942850112915,
+          "delta": 0.013761467889908258,
+          "fixed": 36,
+          "lost": 24,
+          "seed": 563
+        }
+      ],
+      "sd": 0.0024327068160087647
+    },
+    "minus_minus_parent": {
+      "interval": [
+        -0.013188073394495414,
+        0.0045871559633027525
+      ],
+      "mean": -0.0040137614678899085,
+      "mean_ce_change": -0.02706146240234375,
+      "pairs": [
+        {
+          "ce_change": -0.028033077716827393,
+          "delta": -0.005733944954128441,
+          "fixed": 7,
+          "lost": 12,
+          "seed": 557
+        },
+        {
+          "ce_change": -0.026089847087860107,
+          "delta": -0.0022935779816513763,
+          "fixed": 7,
+          "lost": 9,
+          "seed": 563
+        }
+      ],
+      "sd": 0.0024327068160087647
+    },
+    "plus_minus_minus": {
+      "interval": [
+        -0.013188073394495414,
+        0.011467889908256881
+      ],
+      "mean": -0.0005733944954128441,
+      "mean_ce_change": 0.05238687992095947,
+      "pairs": [
+        {
+          "ce_change": 0.05429798364639282,
+          "delta": 0.0022935779816513763,
+          "fixed": 19,
+          "lost": 17,
+          "seed": 557
+        },
+        {
+          "ce_change": 0.05047577619552612,
+          "delta": -0.0034403669724770644,
+          "fixed": 15,
+          "lost": 18,
+          "seed": 563
+        }
+      ],
+      "sd": 0.004054511360014608
+    },
+    "plus_minus_parent": {
+      "interval": [
+        -0.013761467889908258,
+        0.0040137614678899085
+      ],
+      "mean": -0.0045871559633027525,
+      "mean_ce_change": 0.025325417518615723,
+      "pairs": [
+        {
+          "ce_change": 0.02626490592956543,
+          "delta": -0.0034403669724770644,
+          "fixed": 7,
+          "lost": 10,
+          "seed": 557
+        },
+        {
+          "ce_change": 0.024385929107666016,
+          "delta": -0.005733944954128441,
+          "fixed": 6,
+          "lost": 11,
+          "seed": 563
+        }
+      ],
+      "sd": 0.0016218045440058429
+    },
+    "plus_minus_true": {
+      "interval": [
+        -0.0005733944954128441,
+        0.030389908256880736
+      ],
+      "mean": 0.014908256880733946,
+      "mean_ce_change": 0.03877466917037964,
+      "pairs": [
+        {
+          "ce_change": 0.02777963876724243,
+          "delta": 0.013761467889908258,
+          "fixed": 33,
+          "lost": 21,
+          "seed": 557
+        },
+        {
+          "ce_change": 0.049769699573516846,
+          "delta": 0.016055045871559634,
+          "fixed": 33,
+          "lost": 19,
+          "seed": 563
+        }
+      ],
+      "sd": 0.0016218045440058429
+    }
+  },
+  "cpu_s": 19.565154307,
+  "decision": {
+    "checks": {
+      "behavior": true,
+      "both_improve": false,
+      "log_loss": false
+    },
+    "continue_direction": false
+  },
+  "diagnostic": {
+    "557-minus": {
+      "contrast": {
+        "mean": 0.512306531630219,
+        "mean_abs_difference": 0.512306531630219,
+        "median": 0.500221985990136,
+        "same_strict_sign": 135,
+        "teacher_greater": 284
+      },
+      "criteria": {
+        "headroom": true,
+        "teacher_mean": true,
+        "teacher_positive": true
+      },
+      "eligible": true,
+      "n": 284,
+      "student": {
+        "although": {
+          "mean": 0.028498202312700827,
+          "median": 0.009011586210923406,
+          "negative": 115,
+          "positive": 169,
+          "sd": 0.1543658220247348,
+          "zero": 0
+        },
+        "although_reversals": 43,
+        "both_expected": 4,
+        "but": {
+          "mean": 0.02296271060176349,
+          "median": 0.007292811269570154,
+          "negative": 121,
+          "positive": 163,
+          "sd": 0.15169583656041863,
+          "zero": 0
+        },
+        "but_reversals": 48,
+        "interaction": {
+          "mean": -0.0027677458554686684,
+          "median": -0.0006336886582238195,
+          "negative": 149,
+          "positive": 135,
+          "sd": 0.02058581567496388,
+          "zero": 0
+        }
+      },
+      "teacher": {
+        "although": {
+          "mean": -0.36879136586172584,
+          "median": -0.24944346084770327,
+          "negative": 277,
+          "positive": 7,
+          "sd": 0.33397933274136926,
+          "zero": 0
+        },
+        "although_reversals": 126,
+        "both_expected": 277,
+        "but": {
+          "mean": 0.6502862056877746,
+          "median": 0.7693843692118194,
+          "negative": 0,
+          "positive": 284,
+          "sd": 0.2625430337451478,
+          "zero": 0
+        },
+        "but_reversals": 227,
+        "interaction": {
+          "mean": 0.5095387857747503,
+          "median": 0.5002584922703294,
+          "negative": 0,
+          "positive": 284,
+          "sd": 0.24087760104029418,
+          "zero": 0
+        }
+      }
+    },
+    "557-null": {
+      "contrast": {
+        "mean": 0.5147062913535793,
+        "mean_abs_difference": 0.5148187847612475,
+        "median": 0.5066926172070015,
+        "same_strict_sign": 124,
+        "teacher_greater": 281
+      },
+      "criteria": {
+        "headroom": true,
+        "teacher_mean": true,
+        "teacher_positive": true
+      },
+      "eligible": true,
+      "n": 284,
+      "student": {
+        "although": {
+          "mean": 0.08589250520899668,
+          "median": 0.0814685970151549,
+          "negative": 55,
+          "positive": 229,
+          "sd": 0.11495387197113056,
+          "zero": 0
+        },
+        "although_reversals": 62,
+        "both_expected": 12,
+        "but": {
+          "mean": 0.07555749405133866,
+          "median": 0.0766671970514428,
+          "negative": 57,
+          "positive": 227,
+          "sd": 0.09488073361735816,
+          "zero": 0
+        },
+        "but_reversals": 64,
+        "interaction": {
+          "mean": -0.005167505578829004,
+          "median": -0.0036634395758001516,
+          "negative": 160,
+          "positive": 124,
+          "sd": 0.03138487114644769,
+          "zero": 0
+        }
+      },
+      "teacher": {
+        "although": {
+          "mean": -0.36879136586172584,
+          "median": -0.24944346084770327,
+          "negative": 277,
+          "positive": 7,
+          "sd": 0.33397933274136926,
+          "zero": 0
+        },
+        "although_reversals": 126,
+        "both_expected": 277,
+        "but": {
+          "mean": 0.6502862056877746,
+          "median": 0.7693843692118194,
+          "negative": 0,
+          "positive": 284,
+          "sd": 0.2625430337451478,
+          "zero": 0
+        },
+        "but_reversals": 227,
+        "interaction": {
+          "mean": 0.5095387857747503,
+          "median": 0.5002584922703294,
+          "negative": 0,
+          "positive": 284,
+          "sd": 0.24087760104029418,
+          "zero": 0
+        }
+      }
+    },
+    "557-plus": {
+      "contrast": {
+        "mean": 0.47430811896840347,
+        "mean_abs_difference": 0.47480060052416057,
+        "median": 0.4839069233462776,
+        "same_strict_sign": 234,
+        "teacher_greater": 280
+      },
+      "criteria": {
+        "headroom": true,
+        "teacher_mean": true,
+        "teacher_positive": true
+      },
+      "eligible": true,
+      "n": 284,
+      "student": {
+        "although": {
+          "mean": -0.0894075984485735,
+          "median": -0.0244853074858859,
+          "negative": 219,
+          "positive": 65,
+          "sd": 0.18578227922452217,
+          "zero": 0
+        },
+        "although_reversals": 52,
+        "both_expected": 80,
+        "but": {
+          "mean": -0.01894626483587995,
+          "median": 0.00029674301498096994,
+          "negative": 141,
+          "positive": 143,
+          "sd": 0.15759254044273158,
+          "zero": 0
+        },
+        "but_reversals": 37,
+        "interaction": {
+          "mean": 0.035230666806346775,
+          "median": 0.018112544916766997,
+          "negative": 50,
+          "positive": 234,
+          "sd": 0.059001371675093235,
+          "zero": 0
+        }
+      },
+      "teacher": {
+        "although": {
+          "mean": -0.36879136586172584,
+          "median": -0.24944346084770327,
+          "negative": 277,
+          "positive": 7,
+          "sd": 0.33397933274136926,
+          "zero": 0
+        },
+        "although_reversals": 126,
+        "both_expected": 277,
+        "but": {
+          "mean": 0.6502862056877746,
+          "median": 0.7693843692118194,
+          "negative": 0,
+          "positive": 284,
+          "sd": 0.2625430337451478,
+          "zero": 0
+        },
+        "but_reversals": 227,
+        "interaction": {
+          "mean": 0.5095387857747503,
+          "median": 0.5002584922703294,
+          "negative": 0,
+          "positive": 284,
+          "sd": 0.24087760104029418,
+          "zero": 0
+        }
+      }
+    },
+    "557-true": {
+      "contrast": {
+        "mean": 0.303510102975872,
+        "mean_abs_difference": 0.33242487488366246,
+        "median": 0.31943797879942587,
+        "same_strict_sign": 271,
+        "teacher_greater": 246
+      },
+      "criteria": {
+        "headroom": true,
+        "teacher_mean": true,
+        "teacher_positive": true
+      },
+      "eligible": true,
+      "n": 284,
+      "student": {
+        "although": {
+          "mean": -0.08346285457444237,
+          "median": -0.05425161632988251,
+          "negative": 211,
+          "positive": 73,
+          "sd": 0.14021200948501916,
+          "zero": 0
+        },
+        "although_reversals": 56,
+        "both_expected": 196,
+        "but": {
+          "mean": 0.3285945110233141,
+          "median": 0.35518253966125435,
+          "negative": 18,
+          "positive": 266,
+          "sd": 0.22922882673369735,
+          "zero": 0
+        },
+        "but_reversals": 174,
+        "interaction": {
+          "mean": 0.20602868279887826,
+          "median": 0.21588677829929026,
+          "negative": 13,
+          "positive": 271,
+          "sd": 0.13711878716051315,
+          "zero": 0
+        }
+      },
+      "teacher": {
+        "although": {
+          "mean": -0.36879136586172584,
+          "median": -0.24944346084770327,
+          "negative": 277,
+          "positive": 7,
+          "sd": 0.33397933274136926,
+          "zero": 0
+        },
+        "although_reversals": 126,
+        "both_expected": 277,
+        "but": {
+          "mean": 0.6502862056877746,
+          "median": 0.7693843692118194,
+          "negative": 0,
+          "positive": 284,
+          "sd": 0.2625430337451478,
+          "zero": 0
+        },
+        "but_reversals": 227,
+        "interaction": {
+          "mean": 0.5095387857747503,
+          "median": 0.5002584922703294,
+          "negative": 0,
+          "positive": 284,
+          "sd": 0.24087760104029418,
+          "zero": 0
+        }
+      }
+    },
+    "563-minus": {
+      "contrast": {
+        "mean": 0.5122250171703213,
+        "mean_abs_difference": 0.5122250171703213,
+        "median": 0.5030004691559944,
+        "same_strict_sign": 134,
+        "teacher_greater": 284
+      },
+      "criteria": {
+        "headroom": true,
+        "teacher_mean": true,
+        "teacher_positive": true
+      },
+      "eligible": true,
+      "n": 284,
+      "student": {
+        "although": {
+          "mean": 0.03075164004497816,
+          "median": 0.009691355537849639,
+          "negative": 113,
+          "positive": 171,
+          "sd": 0.15592224119526088,
+          "zero": 0
+        },
+        "although_reversals": 40,
+        "both_expected": 5,
+        "but": {
+          "mean": 0.02537917725383603,
+          "median": 0.00818185246989428,
+          "negative": 119,
+          "positive": 165,
+          "sd": 0.152990685296444,
+          "zero": 0
+        },
+        "but_reversals": 43,
+        "interaction": {
+          "mean": -0.002686231395571067,
+          "median": -0.0006367372463228355,
+          "negative": 150,
+          "positive": 134,
+          "sd": 0.02127959906988389,
+          "zero": 0
+        }
+      },
+      "teacher": {
+        "although": {
+          "mean": -0.36879136586172584,
+          "median": -0.24944346084770327,
+          "negative": 277,
+          "positive": 7,
+          "sd": 0.33397933274136926,
+          "zero": 0
+        },
+        "although_reversals": 126,
+        "both_expected": 277,
+        "but": {
+          "mean": 0.6502862056877746,
+          "median": 0.7693843692118194,
+          "negative": 0,
+          "positive": 284,
+          "sd": 0.2625430337451478,
+          "zero": 0
+        },
+        "but_reversals": 227,
+        "interaction": {
+          "mean": 0.5095387857747503,
+          "median": 0.5002584922703294,
+          "negative": 0,
+          "positive": 284,
+          "sd": 0.24087760104029418,
+          "zero": 0
+        }
+      }
+    },
+    "563-null": {
+      "contrast": {
+        "mean": 0.5170736648644696,
+        "mean_abs_difference": 0.5172079099670788,
+        "median": 0.5078558540234113,
+        "same_strict_sign": 113,
+        "teacher_greater": 282
+      },
+      "criteria": {
+        "headroom": true,
+        "teacher_mean": true,
+        "teacher_positive": true
+      },
+      "eligible": true,
+      "n": 284,
+      "student": {
+        "although": {
+          "mean": 0.0832396406748815,
+          "median": 0.08146928231790385,
+          "negative": 62,
+          "positive": 222,
+          "sd": 0.11138853041384512,
+          "zero": 0
+        },
+        "although_reversals": 58,
+        "both_expected": 19,
+        "but": {
+          "mean": 0.06816988249544277,
+          "median": 0.0674682606195983,
+          "negative": 57,
+          "positive": 227,
+          "sd": 0.08857555659922506,
+          "zero": 0
+        },
+        "but_reversals": 69,
+        "interaction": {
+          "mean": -0.007534879089719374,
+          "median": -0.0080990314948759,
+          "negative": 171,
+          "positive": 113,
+          "sd": 0.03122780219279226,
+          "zero": 0
+        }
+      },
+      "teacher": {
+        "although": {
+          "mean": -0.36879136586172584,
+          "median": -0.24944346084770327,
+          "negative": 277,
+          "positive": 7,
+          "sd": 0.33397933274136926,
+          "zero": 0
+        },
+        "although_reversals": 126,
+        "both_expected": 277,
+        "but": {
+          "mean": 0.6502862056877746,
+          "median": 0.7693843692118194,
+          "negative": 0,
+          "positive": 284,
+          "sd": 0.2625430337451478,
+          "zero": 0
+        },
+        "but_reversals": 227,
+        "interaction": {
+          "mean": 0.5095387857747503,
+          "median": 0.5002584922703294,
+          "negative": 0,
+          "positive": 284,
+          "sd": 0.24087760104029418,
+          "zero": 0
+        }
+      }
+    },
+    "563-plus": {
+      "contrast": {
+        "mean": 0.4720788821198651,
+        "mean_abs_difference": 0.47276096617048863,
+        "median": 0.4822797259855922,
+        "same_strict_sign": 238,
+        "teacher_greater": 279
+      },
+      "criteria": {
+        "headroom": true,
+        "teacher_mean": true,
+        "teacher_positive": true
+      },
+      "eligible": true,
+      "n": 284,
+      "student": {
+        "although": {
+          "mean": -0.0923468921897969,
+          "median": -0.025574015535312203,
+          "negative": 222,
+          "positive": 62,
+          "sd": 0.18756300265126707,
+          "zero": 0
+        },
+        "although_reversals": 57,
+        "both_expected": 80,
+        "but": {
+          "mean": -0.01742708488002662,
+          "median": -0.0016933800109580621,
+          "negative": 144,
+          "positive": 140,
+          "sd": 0.158255198799724,
+          "zero": 0
+        },
+        "but_reversals": 37,
+        "interaction": {
+          "mean": 0.037459903654885135,
+          "median": 0.017401588410771038,
+          "negative": 46,
+          "positive": 238,
+          "sd": 0.060971972829689934,
+          "zero": 0
+        }
+      },
+      "teacher": {
+        "although": {
+          "mean": -0.36879136586172584,
+          "median": -0.24944346084770327,
+          "negative": 277,
+          "positive": 7,
+          "sd": 0.33397933274136926,
+          "zero": 0
+        },
+        "although_reversals": 126,
+        "both_expected": 277,
+        "but": {
+          "mean": 0.6502862056877746,
+          "median": 0.7693843692118194,
+          "negative": 0,
+          "positive": 284,
+          "sd": 0.2625430337451478,
+          "zero": 0
+        },
+        "but_reversals": 227,
+        "interaction": {
+          "mean": 0.5095387857747503,
+          "median": 0.5002584922703294,
+          "negative": 0,
+          "positive": 284,
+          "sd": 0.24087760104029418,
+          "zero": 0
+        }
+      }
+    },
+    "563-true": {
+      "contrast": {
+        "mean": 0.2957174244288323,
+        "mean_abs_difference": 0.3299859579866602,
+        "median": 0.32454570164938423,
+        "same_strict_sign": 265,
+        "teacher_greater": 244
+      },
+      "criteria": {
+        "headroom": true,
+        "teacher_mean": true,
+        "teacher_positive": true
+      },
+      "eligible": true,
+      "n": 284,
+      "student": {
+        "although": {
+          "mean": -0.09057026459859559,
+          "median": -0.06811201908667283,
+          "negative": 213,
+          "positive": 71,
+          "sd": 0.1374908244209129,
+          "zero": 0
+        },
+        "although_reversals": 67,
+        "both_expected": 198,
+        "but": {
+          "mean": 0.33707245809324027,
+          "median": 0.3879199813224607,
+          "negative": 20,
+          "positive": 264,
+          "sd": 0.2342704368558511,
+          "zero": 0
+        },
+        "but_reversals": 185,
+        "interaction": {
+          "mean": 0.21382136134591792,
+          "median": 0.23600755140878749,
+          "negative": 19,
+          "positive": 265,
+          "sd": 0.14060944805645795,
+          "zero": 0
+        }
+      },
+      "teacher": {
+        "although": {
+          "mean": -0.36879136586172584,
+          "median": -0.24944346084770327,
+          "negative": 277,
+          "positive": 7,
+          "sd": 0.33397933274136926,
+          "zero": 0
+        },
+        "although_reversals": 126,
+        "both_expected": 277,
+        "but": {
+          "mean": 0.6502862056877746,
+          "median": 0.7693843692118194,
+          "negative": 0,
+          "positive": 284,
+          "sd": 0.2625430337451478,
+          "zero": 0
+        },
+        "but_reversals": 227,
+        "interaction": {
+          "mean": 0.5095387857747503,
+          "median": 0.5002584922703294,
+          "negative": 0,
+          "positive": 284,
+          "sd": 0.24087760104029418,
+          "zero": 0
+        }
+      }
+    },
+    "parent": {
+      "contrast": {
+        "mean": 0.5043750937076438,
+        "mean_abs_difference": 0.5043750937076438,
+        "median": 0.49686711970544317,
+        "same_strict_sign": 177,
+        "teacher_greater": 284
+      },
+      "criteria": {
+        "headroom": true,
+        "teacher_mean": true,
+        "teacher_positive": true
+      },
+      "eligible": true,
+      "n": 284,
+      "student": {
+        "although": {
+          "mean": -0.019226773579757928,
+          "median": -0.0026144860271152814,
+          "negative": 161,
+          "positive": 123,
+          "sd": 0.15986552421198613,
+          "zero": 0
+        },
+        "although_reversals": 45,
+        "both_expected": 23,
+        "but": {
+          "mean": -0.008899389445545101,
+          "median": -0.00018575913651941445,
+          "negative": 142,
+          "positive": 142,
+          "sd": 0.15168830062594132,
+          "zero": 0
+        },
+        "but_reversals": 45,
+        "interaction": {
+          "mean": 0.005163692067106413,
+          "median": 0.0018837686926563707,
+          "negative": 107,
+          "positive": 177,
+          "sd": 0.027611386939846876,
+          "zero": 0
+        }
+      },
+      "teacher": {
+        "although": {
+          "mean": -0.36879136586172584,
+          "median": -0.24944346084770327,
+          "negative": 277,
+          "positive": 7,
+          "sd": 0.33397933274136926,
+          "zero": 0
+        },
+        "although_reversals": 126,
+        "both_expected": 277,
+        "but": {
+          "mean": 0.6502862056877746,
+          "median": 0.7693843692118194,
+          "negative": 0,
+          "positive": 284,
+          "sd": 0.2625430337451478,
+          "zero": 0
+        },
+        "but_reversals": 227,
+        "interaction": {
+          "mean": 0.5095387857747503,
+          "median": 0.5002584922703294,
+          "negative": 0,
+          "positive": 284,
+          "sd": 0.24087760104029418,
+          "zero": 0
+        }
+      }
+    }
+  },
+  "draws": 20000,
+  "endpoints": {
+    "557-minus": {
+      "accuracy": 0.8279816513761468,
+      "correct": 722,
+      "cross_entropy": 0.5405867695808411,
+      "n": 872
+    },
+    "557-null": {
+      "accuracy": 0.8176605504587156,
+      "correct": 713,
+      "cross_entropy": 0.48991596698760986,
+      "n": 872
+    },
+    "557-plus": {
+      "accuracy": 0.8302752293577982,
+      "correct": 724,
+      "cross_entropy": 0.5948847532272339,
+      "n": 872
+    },
+    "557-true": {
+      "accuracy": 0.8165137614678899,
+      "correct": 712,
+      "cross_entropy": 0.5671051144599915,
+      "n": 872
+    },
+    "563-minus": {
+      "accuracy": 0.8314220183486238,
+      "correct": 725,
+      "cross_entropy": 0.5425300002098083,
+      "n": 872
+    },
+    "563-null": {
+      "accuracy": 0.8176605504587156,
+      "correct": 713,
+      "cross_entropy": 0.46993571519851685,
+      "n": 872
+    },
+    "563-plus": {
+      "accuracy": 0.8279816513761468,
+      "correct": 722,
+      "cross_entropy": 0.5930057764053345,
+      "n": 872
+    },
+    "563-true": {
+      "accuracy": 0.8119266055045872,
+      "correct": 708,
+      "cross_entropy": 0.5432360768318176,
+      "n": 872
+    },
+    "parent": {
+      "accuracy": 0.8337155963302753,
+      "correct": 727,
+      "cross_entropy": 0.5686198472976685,
+      "n": 872
+    }
+  },
+  "freeze": "2fb1892bafd4780dede666645440dd19a5b25a3a487f3723eeccc24ca0a38507",
+  "n": 872,
+  "nominee": "unchanged seed201",
+  "original_test_opened": false,
+  "previous": "9943329127b5725a6ed5d5425134703dacdb38ea3afaa095f8d44c2348d0d07d",
+  "primary": "plus_minus_parent",
+  "protocol": "c39207a90839885cf1cbf78c9ec7102883e0786b1cbdad9c777ac81d5427b431",
+  "rng": 20270104,
+  "scope": "Reused binary SST development and synthetic diagnostics only. Two shuffles of one trained parent; prior results known.",
+  "wall_s": 10.752538504999393
+}

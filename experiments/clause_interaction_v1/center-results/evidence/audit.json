@@ -1,0 +1,126 @@
+{
+  "checked": 7848,
+  "draws": 20000,
+  "freeze": "2fb1892bafd4780dede666645440dd19a5b25a3a487f3723eeccc24ca0a38507",
+  "max_abs_ce_error": 6.613047598413857e-08,
+  "new": 3488,
+  "new_vectors": 4544,
+  "patterns": {
+    "minus_minus_null": {
+      "++": 33,
+      "+0": 5,
+      "--": 23,
+      "-0": 6,
+      "0+": 3,
+      "0-": 1,
+      "00": 801
+    },
+    "minus_minus_parent": {
+      "++": 6,
+      "+0": 1,
+      "--": 9,
+      "-0": 3,
+      "0+": 1,
+      "00": 852
+    },
+    "plus_minus_minus": {
+      "++": 14,
+      "+-": 1,
+      "+0": 4,
+      "--": 16,
+      "-0": 1,
+      "0+": 1,
+      "0-": 1,
+      "00": 834
+    },
+    "plus_minus_parent": {
+      "++": 5,
+      "+0": 2,
+      "--": 10,
+      "0+": 1,
+      "0-": 1,
+      "00": 853
+    },
+    "plus_minus_true": {
+      "++": 24,
+      "+0": 9,
+      "--": 17,
+      "-0": 4,
+      "0+": 9,
+      "0-": 2,
+      "00": 807
+    }
+  },
+  "prior_ce": "Parent loss taken from pinned report; no parent per-sentence logits available.",
+  "protocol": "c39207a90839885cf1cbf78c9ec7102883e0786b1cbdad9c777ac81d5427b431",
+  "receipt": "7ebb65db9a6b22098fb4c8cfb79d7704e816287b2e7830b42e372d744d6e9460",
+  "recomputed_log_losses": 8,
+  "report": "98034af59e053bccf17ead714a01de5f3e5a3737c35c98fe421b7c16e23b0a09",
+  "reused": 4360,
+  "reused_vectors": 6816,
+  "synthetic": {
+    "557-minus": {
+      "counts_match": true,
+      "gate": true,
+      "largest_abs_summary_error": 1.1102230246251565e-16,
+      "logit_vectors": 2272,
+      "scalar_response_pairs": 284
+    },
+    "557-null": {
+      "counts_match": true,
+      "gate": true,
+      "largest_abs_summary_error": 1.1102230246251565e-16,
+      "logit_vectors": 2272,
+      "scalar_response_pairs": 284
+    },
+    "557-plus": {
+      "counts_match": true,
+      "gate": true,
+      "largest_abs_summary_error": 1.1102230246251565e-16,
+      "logit_vectors": 2272,
+      "scalar_response_pairs": 284
+    },
+    "557-true": {
+      "counts_match": true,
+      "gate": true,
+      "largest_abs_summary_error": 1.1102230246251565e-16,
+      "logit_vectors": 2272,
+      "scalar_response_pairs": 284
+    },
+    "563-minus": {
+      "counts_match": true,
+      "gate": true,
+      "largest_abs_summary_error": 1.1102230246251565e-16,
+      "logit_vectors": 2272,
+      "scalar_response_pairs": 284
+    },
+    "563-null": {
+      "counts_match": true,
+      "gate": true,
+      "largest_abs_summary_error": 1.1102230246251565e-16,
+      "logit_vectors": 2272,
+      "scalar_response_pairs": 284
+    },
+    "563-plus": {
+      "counts_match": true,
+      "gate": true,
+      "largest_abs_summary_error": 1.1102230246251565e-16,
+      "logit_vectors": 2272,
+      "scalar_response_pairs": 284
+    },
+    "563-true": {
+      "counts_match": true,
+      "gate": true,
+      "largest_abs_summary_error": 1.1102230246251565e-16,
+      "logit_vectors": 2272,
+      "scalar_response_pairs": 284
+    },
+    "parent": {
+      "counts_match": true,
+      "gate": true,
+      "largest_abs_summary_error": 1.1102230246251565e-16,
+      "logit_vectors": 2272,
+      "scalar_response_pairs": 284
+    }
+  }
+}

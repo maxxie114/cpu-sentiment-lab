@@ -1,0 +1,98 @@
+{
+  "arch": {
+    "dropout": 0.12,
+    "heads": 4,
+    "layers": 3,
+    "max_len": 64,
+    "vocab_size": 30522,
+    "width": 256
+  },
+  "base": "8300039993b851443c2954937e7c1fd6b98653f7",
+  "build_cap_s": 120,
+  "contrasts": [
+    "plus_minus_parent",
+    "minus_minus_parent",
+    "plus_minus_minus",
+    "plus_minus_true",
+    "minus_minus_null"
+  ],
+  "distances": "2dc48010345418f489f3cf1d1751bd275d149a59a29aefdba6bb0958319ef83f",
+  "draws": 20000,
+  "endpoints": [
+    "557-plus",
+    "557-minus",
+    "563-plus",
+    "563-minus"
+  ],
+  "geometry": "f562a841f215c4f3d35831bafe6154ce648ba7c5f0deb510f29d4140a1c0e401",
+  "inputs": {
+    "557-null": "cf1ac665a1b0e0bed2518b68dfe8f7ca4539e7eafb324add8ed80a97bf7f65b5",
+    "557-true": "9e619156f2c10d08134fd4331b5b17b828cb6b0c2b149f31183811b53cb61abf",
+    "563-null": "bd8d6efd454beb2512c1f6309618347c67e6a20f13dfa2e4b9bfa1f4d5e64cfb",
+    "563-true": "bd37120d4da96f85492d0d762d9613d13523a7a76f41725719ed7f308467c7b6",
+    "parent": "573582a9d01f1dd3465937e51277601bd64b17d65168233bcd93618f011997f7"
+  },
+  "name": "clause-parent-center-v1",
+  "nominee": "unchanged seed201",
+  "ordered_inputs": "37f0ba260ddf9de6945fa76fa6c4bf1298a2783ce1d751c0ae670985f36ad4a8",
+  "original_squared": {
+    "557": 11.94729422008347,
+    "563": 11.594062202006421
+  },
+  "original_test_opened": false,
+  "parent": "old-l2sp-461",
+  "parent_prediction": "d690e74f6b7a2f4424513fc49320ba80ab95e15695e58931cb626cb6673083a8",
+  "parent_report": "6850f66248e53ead27c069faef0510b8f5cf836fe0cfc9efb1f6a54af65373bc",
+  "primary": "plus_minus_parent",
+  "prior": {
+    "audit": "7ab14fe7588b8908aa7d0068f40ca15a6c9286df53eb03e74c4acbd918269832",
+    "freeze": "6a8c87cb5c156b8316998b362a75cfac7c33bf49d29ce364cd975d2e7e69d592",
+    "protocol": "15fac3c773c01132a048ddd880e8c17944cdcc8de568df82835ac831a5fc80f4",
+    "receipt": "e626cfe4c6a44eb0de69c6c6010383a5814f98ca72b788cb20460377d23fe05f",
+    "report": "9943329127b5725a6ed5d5425134703dacdb38ea3afaa095f8d44c2348d0d07d"
+  },
+  "reserved_digest": "92d46e3950512b682601edc55a692f771161c7822a8548117b96105894aaad52",
+  "reserved_pairs": 284,
+  "rng": 20270104,
+  "rows": "afdac0539efed194fef3b65cd6e9f62e1b1f2227f92f63bbe4f6ee839bc89b7f",
+  "runtime": {
+    "cpu": "Intel(R) Xeon(R) Processor @ 2.90GHz",
+    "env": {
+      "MKL_NUM_THREADS": "2",
+      "NUMEXPR_NUM_THREADS": "2",
+      "OMP_NUM_THREADS": "2",
+      "OPENBLAS_NUM_THREADS": "2"
+    },
+    "kernel": "6.18.67",
+    "machine": "x86_64",
+    "numpy_build": "5fffb35eb220f733b8a1e23c4159825c746bd0b0664a11e5efca8a95e16596fa",
+    "packages": {
+      "numpy": "2.0.2",
+      "pyarrow": "19.0.1",
+      "safetensors": "0.5.3",
+      "scikit-learn": "1.6.1",
+      "scipy": "1.13.1",
+      "tokenizers": "0.21.0",
+      "torch": "2.5.1+cpu",
+      "transformers": "4.48.3"
+    },
+    "python": "3.9.25",
+    "torch_build": "ece527338e8b75c5f451a57d5f188b56ebd6a6a3a60075ee1a5c467823127ec0"
+  },
+  "scale": 0.5,
+  "scope": "Reused binary SST development and synthetic diagnostics only. Two shuffles of one trained parent; prior results known.",
+  "score_cap_s": 180,
+  "screen": "21c75f111dca16ae0a0d107872da2ffef4985bb884b18c3534d79e35759f8a15",
+  "seeds": [
+    557,
+    563
+  ],
+  "source": {
+    "DESIGN.md": "9e6966a34606f735838ee193c14ceebecd8849378793bdba1063b54694876497",
+    "center_math.py": "d9842eccd0252dd6ec32e95da023ff9dc63bc644e710656a2cf889aba91e1dff",
+    "center_metrics.py": "f7a28548cad6c445c99280883180df1adb49306993a9ba75c09a5c82f98a8f9a",
+    "center_study.py": "80b130bb8e590b212f6bdaab03a42f1bc7da36d0b0d01c0da882d404b6bc3c75",
+    "test_center.py": "5eabacbcd88fb20715c5bedd62178b151cd5746a179f43dd20319a263c2b41c1"
+  },
+  "step": 284
+}

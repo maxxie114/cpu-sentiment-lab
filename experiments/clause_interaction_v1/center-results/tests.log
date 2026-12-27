@@ -1,0 +1,26 @@
+Verified four constructions, five references, 7,848 summarized dev decisions and 11,360 synthetic vectors.
+minus_minus_null 1.2041 pp; seeded [-0.5161, 2.9243] empirical convolution [-0.5161, 2.9243]
+minus_minus_parent -0.4014 pp; seeded [-1.3188, 0.4587] empirical convolution [-1.3188, 0.5161]
+plus_minus_minus -0.0573 pp; seeded [-1.3188, 1.1468] empirical convolution [-1.3188, 1.2041]
+plus_minus_parent -0.4587 pp; seeded [-1.3761, 0.4014] empirical convolution [-1.3761, 0.4014]
+plus_minus_true 1.4908 pp; seeded [-0.0573, 3.039] empirical convolution [-0.0573, 3.039]
+Decision: {'checks': {'behavior': True, 'both_improve': False, 'log_loss': False}, 'continue_direction': False}
+test_all (test_center_results.Public) ... ok
+test_behavior (test_center_results.Public) ... ok
+test_changed_pattern (test_center_results.Public) ... ok
+test_collision (test_center_results.Public) ... ok
+test_count (test_center_results.Public) ... ok
+test_damaged_midpoint (test_center_results.Public) ... ok
+test_gate_rejects_wrong_criterion (test_center_results.Public) ... ok
+test_incorrect_ce (test_center_results.Public) ... ok
+test_law (test_center_results.Public) ... ok
+test_prior_comparison (test_center_results.Public) ... ok
+test_sd (test_center_results.Public) ... ok
+test_sign (test_center_results.Public) ... ok
+test_stop (test_center_results.Public) ... ok
+test_wrong_distance (test_center_results.Public) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 0.012s
+
+OK
