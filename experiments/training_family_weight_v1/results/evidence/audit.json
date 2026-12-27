@@ -1,0 +1,52 @@
+{
+  "cached_decisions": 2350,
+  "decisions": 7050,
+  "draws": 20000,
+  "freeze": "4b26c8db239fce7e7d7d9b0aae15331c78d34a093eb5c7cdf0f0c0fe5dda2e93",
+  "max_abs_ce_error": 1.1102230246251565e-16,
+  "new_decisions": 4700,
+  "patterns": {
+    "family_minus_rotated": {
+      "++": 2,
+      "+-": 5,
+      "+0": 23,
+      "-+": 6,
+      "--": 5,
+      "-0": 25,
+      "0+": 31,
+      "0-": 34,
+      "00": 1044
+    },
+    "family_minus_uniform": {
+      "++": 5,
+      "+-": 2,
+      "+0": 23,
+      "-+": 2,
+      "--": 6,
+      "-0": 24,
+      "0+": 37,
+      "0-": 32,
+      "00": 1044
+    },
+    "rotated_minus_uniform": {
+      "++": 2,
+      "+-": 6,
+      "+0": 27,
+      "-+": 2,
+      "--": 1,
+      "-0": 28,
+      "0+": 30,
+      "0-": 18,
+      "00": 1061
+    }
+  },
+  "protocol": "4e4d37bbd565cba7772ccaf7dd5847fd642bb9eb650d688b97986cca596e70c2",
+  "receipt": "596a857991cf186ead1a6e3b0ae3d4605e4d7fc8dc7d0026c385cdba53fb906b",
+  "report": "4b39c4195a9539f1bc53fdf0d7282e30d4b0ec55c81fbe2a88a8efc63ca068d6",
+  "roots": 1175,
+  "verified_gate": {
+    "log_loss_both": true,
+    "net_both": false,
+    "strict_both_starts": false
+  }
+}

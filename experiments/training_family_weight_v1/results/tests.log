@@ -1,0 +1,29 @@
+Verified training-only histories: {'steps': 4752, 'states': 8, 'bytes': 103164864, 'charges': 199.22702736099745, 'segment_s': 198.92246049899404, 'cpu_s': 393.74031655899995, 'peak_mib': 604.88, 'closures': 12}
+family_minus_rotated net: -11 pp: -0.46809 draws: [-1.44681, 0.51064] convolution: [-1.44681, 0.51064]
+family_minus_uniform net: 2 pp: 0.08511 draws: [-0.97872, 1.14894] convolution: [-0.97872, 1.14894]
+rotated_minus_uniform net: 13 pp: 0.55319 draws: [-0.34043, 1.44681] convolution: [-0.34043, 1.44681]
+7,050 training-root decisions; consider replication: False
+test_admission (test_family_results.Records) ... ok
+test_changed_policy (test_family_results.Records) ... ok
+test_complete (test_family_results.Records) ... ok
+test_convolution (test_family_results.Records) ... ok
+test_coverage (test_family_results.Records) ... ok
+test_delta (test_family_results.Records) ... ok
+test_distribution (test_family_results.Records) ... ok
+test_gate (test_family_results.Records) ... ok
+test_historical_cache (test_family_results.Records) ... ok
+test_loss (test_family_results.Records) ... ok
+test_original_test (test_family_results.Records) ... ok
+test_patterns (test_family_results.Records) ... ok
+test_prior_endpoint (test_family_results.Records) ... ok
+test_repeated_predictions (test_family_results.Records) ... ok
+test_seeds (test_family_results.Records) ... ok
+test_state_parent (test_family_results.Records) ... ok
+test_time (test_family_results.Records) ... ok
+test_trace (test_family_results.Records) ... ok
+test_unclosed (test_family_results.Records) ... ok
+
+----------------------------------------------------------------------
+Ran 19 tests in 0.246s
+
+OK
