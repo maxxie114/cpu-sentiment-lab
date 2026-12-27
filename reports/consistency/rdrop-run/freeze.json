@@ -1,0 +1,151 @@
+{
+  "arms": [
+    {
+      "arm": "two-pass-control",
+      "bundle_sha256": {
+        "model.json": "9ddfc507f3fff85b50987862276abb01d12898a261eb98942afde2f93a2ab077",
+        "model.safetensors": "572451e3b0fb9f992d31775c66563e7a55879e6f55012ab1404402c7616c60f4",
+        "vocab.txt": "07eced375cec144d27c900241f3e339478dec958f92fddbc551f295c992038a3"
+      },
+      "internal": {
+        "accuracy": 0.9293981481481481,
+        "confusion_matrix": [
+          [
+            400,
+            32
+          ],
+          [
+            29,
+            403
+          ]
+        ],
+        "correct": 803,
+        "loss": 0.23901284844787032,
+        "macro_f1": 0.9293972969388616,
+        "n": 864,
+        "wilson_95": [
+          0.9103491363450125,
+          0.9446457391110421
+        ]
+      },
+      "mean_consistency": 0.00559018187720092,
+      "mean_objective": 0.0658583657017776,
+      "peak_rss_mib": 2290.5,
+      "seconds": 50.60296124600001,
+      "seed": 401,
+      "updates": 63
+    },
+    {
+      "arm": "rdrop",
+      "bundle_sha256": {
+        "model.json": "cfe01be6c2248e407907b6e3c613d6a5b47559b5cd5edef91e29e256fd0b2a4e",
+        "model.safetensors": "dbcaade998232c53bd72797f22988f49420a8ba85060fe03ef7ba1064b95f255",
+        "vocab.txt": "07eced375cec144d27c900241f3e339478dec958f92fddbc551f295c992038a3"
+      },
+      "internal": {
+        "accuracy": 0.9305555555555556,
+        "confusion_matrix": [
+          [
+            400,
+            32
+          ],
+          [
+            28,
+            404
+          ]
+        ],
+        "correct": 804,
+        "loss": 0.23802671719480445,
+        "macro_f1": 0.9305540670882007,
+        "n": 864,
+        "wilson_95": [
+          0.9116297918515941,
+          0.9456696520019163
+        ]
+      },
+      "mean_consistency": 0.005437804973639902,
+      "mean_objective": 0.06852344707364127,
+      "peak_rss_mib": 2369.93,
+      "seconds": 47.74209484199997,
+      "seed": 401,
+      "updates": 63
+    },
+    {
+      "arm": "two-pass-control",
+      "bundle_sha256": {
+        "model.json": "94eeb9943866285c1a37a7db96169feeec349b144a6514cb2336923982051043",
+        "model.safetensors": "aafb4971ac778ac53cc15edaa147365cfcc776d91991b04e97c49b0f5c9804d6",
+        "vocab.txt": "07eced375cec144d27c900241f3e339478dec958f92fddbc551f295c992038a3"
+      },
+      "internal": {
+        "accuracy": 0.9293981481481481,
+        "confusion_matrix": [
+          [
+            400,
+            32
+          ],
+          [
+            29,
+            403
+          ]
+        ],
+        "correct": 803,
+        "loss": 0.23824833388681765,
+        "macro_f1": 0.9293972969388616,
+        "n": 864,
+        "wilson_95": [
+          0.9103491363450125,
+          0.9446457391110421
+        ]
+      },
+      "mean_consistency": 0.005185002847278994,
+      "mean_objective": 0.06643279872479893,
+      "peak_rss_mib": 2369.93,
+      "seconds": 45.84521044100006,
+      "seed": 409,
+      "updates": 63
+    },
+    {
+      "arm": "rdrop",
+      "bundle_sha256": {
+        "model.json": "8304274302c45352b3382ad1ad4b61785842e123435dab1e2673b662b69c635f",
+        "model.safetensors": "bd3ef9c190d39a4bf51d8397ad28f0bc485b6aece9021eaa0c5644dc6454ef83",
+        "vocab.txt": "07eced375cec144d27c900241f3e339478dec958f92fddbc551f295c992038a3"
+      },
+      "internal": {
+        "accuracy": 0.9305555555555556,
+        "confusion_matrix": [
+          [
+            401,
+            31
+          ],
+          [
+            29,
+            403
+          ]
+        ],
+        "correct": 804,
+        "loss": 0.23857908226825572,
+        "macro_f1": 0.9305551834446987,
+        "n": 864,
+        "wilson_95": [
+          0.9116297918515941,
+          0.9456696520019163
+        ]
+      },
+      "mean_consistency": 0.0050233588886580294,
+      "mean_objective": 0.06887978693795582,
+      "peak_rss_mib": 2369.93,
+      "seconds": 44.71864709600004,
+      "seed": 409,
+      "updates": 63
+    }
+  ],
+  "exploratory_nominee": {
+    "arm": "rdrop",
+    "seed": 401
+  },
+  "independent_evaluation_nominee": "unchanged fixed random-201",
+  "original_test_opened": false,
+  "ranking": "reused train-internal accuracy, then loss, then arm and seed"
+}

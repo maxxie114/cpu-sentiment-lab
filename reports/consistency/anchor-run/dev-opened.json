@@ -1,0 +1,6 @@
+{
+  "adaptive": true,
+  "control_freeze_sha256": "703becb90359681894dc88b8a5727c3e2e9e2eb165a3eb94a55b7ab0cd87ab4f",
+  "freeze_sha256": "98f913b44372c4e3242df256cec2804b1e863f8154ec01e13bca1d65a6f78b7a",
+  "split": "original repeatedly reused SST development, not fresh"
+}

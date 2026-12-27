@@ -1,0 +1,35 @@
+{
+  "arm": "rdrop",
+  "bundle_sha256": {
+    "model.json": "cfe01be6c2248e407907b6e3c613d6a5b47559b5cd5edef91e29e256fd0b2a4e",
+    "model.safetensors": "dbcaade998232c53bd72797f22988f49420a8ba85060fe03ef7ba1064b95f255",
+    "vocab.txt": "07eced375cec144d27c900241f3e339478dec958f92fddbc551f295c992038a3"
+  },
+  "internal": {
+    "accuracy": 0.9305555555555556,
+    "confusion_matrix": [
+      [
+        400,
+        32
+      ],
+      [
+        28,
+        404
+      ]
+    ],
+    "correct": 804,
+    "loss": 0.23802671719480445,
+    "macro_f1": 0.9305540670882007,
+    "n": 864,
+    "wilson_95": [
+      0.9116297918515941,
+      0.9456696520019163
+    ]
+  },
+  "mean_consistency": 0.005437804973639902,
+  "mean_objective": 0.06852344707364127,
+  "peak_rss_mib": 2369.93,
+  "seconds": 47.74209484199997,
+  "seed": 401,
+  "updates": 63
+}
