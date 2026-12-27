@@ -1,0 +1,120 @@
+=== STAGE fit ===
+instance 401 batch 16 / 63
+instance 401 batch 32 / 63
+instance 401 batch 48 / 63
+instance 401 batch 63 / 63
+complete instance 401 internal 0.9282407407407407
+instance 409 batch 16 / 63
+instance 409 batch 32 / 63
+instance 409 batch 48 / 63
+instance 409 batch 63 / 63
+complete instance 409 internal 0.9282407407407407
+=== STAGE freeze ===
+freeze 6c7824ce9592ee1cfcd1f241b5f1f4ca719ea9bbe9fafbd294fea7d0f01f0d16 exploratory nominee instance 409
+=== STAGE dev ===
+{
+  "adaptive": true,
+  "freeze_sha256": "6c7824ce9592ee1cfcd1f241b5f1f4ca719ea9bbe9fafbd294fea7d0f01f0d16",
+  "control_freeze_sha256": "703becb90359681894dc88b8a5727c3e2e9e2eb165a3eb94a55b7ab0cd87ab4f",
+  "supcon_freeze_sha256": "faf07fdeec1eab64d94bdd0b3d8c0dd015af5e2dff94bae91a89a56424166fe6",
+  "split": "original repeatedly reused SST development, not fresh",
+  "results": {
+    "instance-401": {
+      "name": "instance-401",
+      "accuracy": 0.8360091743119266,
+      "correct": 729,
+      "n": 872,
+      "cross_entropy": 0.5167802572250366,
+      "model_sha256": "2cc84ce802c4a5c71e7d3b5bca4937751c4c6b6a3301c73dcc82c84d4a2b16ce"
+    },
+    "two-pass-control-401": {
+      "accuracy": 0.838302752293578,
+      "correct": 731,
+      "cross_entropy": 0.53156578540802,
+      "model_sha256": "572451e3b0fb9f992d31775c66563e7a55879e6f55012ab1404402c7616c60f4",
+      "n": 872,
+      "name": "two-pass-control-401"
+    },
+    "supcon-401": {
+      "accuracy": 0.8360091743119266,
+      "correct": 729,
+      "cross_entropy": 0.535793125629425,
+      "model_sha256": "6896d2c72f8ba834c3756624d86684d62ea50fbc8634fcaf04e4df13b95d0ac4",
+      "n": 872,
+      "name": "supcon-401"
+    },
+    "instance-409": {
+      "name": "instance-409",
+      "accuracy": 0.8405963302752294,
+      "correct": 733,
+      "n": 872,
+      "cross_entropy": 0.5170570611953735,
+      "model_sha256": "12a9d85c6068b2f0fba7dc51ed755fc7977128ce4c95eb0fca765243b9ba8e2d"
+    },
+    "two-pass-control-409": {
+      "accuracy": 0.8337155963302753,
+      "correct": 727,
+      "cross_entropy": 0.5353291034698486,
+      "model_sha256": "aafb4971ac778ac53cc15edaa147365cfcc776d91991b04e97c49b0f5c9804d6",
+      "n": 872,
+      "name": "two-pass-control-409"
+    },
+    "supcon-409": {
+      "accuracy": 0.8302752293577982,
+      "correct": 724,
+      "cross_entropy": 0.5398475527763367,
+      "model_sha256": "23c66f8466301d5b2a11870b6a1b8703049dbdfc97118a1e6c33e1c26809373e",
+      "n": 872,
+      "name": "supcon-409"
+    }
+  },
+  "paired": [
+    {
+      "seed": 401,
+      "reference": "two-pass-control",
+      "instance_minus_reference": -0.0022935779816513763,
+      "paired_group_bootstrap_95": [
+        -0.009174311926605505,
+        0.0034403669724770644
+      ],
+      "corrected": 3,
+      "newly_wrong": 5
+    },
+    {
+      "seed": 401,
+      "reference": "supcon",
+      "instance_minus_reference": 0.0,
+      "paired_group_bootstrap_95": [
+        -0.006880733944954129,
+        0.005733944954128441
+      ],
+      "corrected": 4,
+      "newly_wrong": 4
+    },
+    {
+      "seed": 409,
+      "reference": "two-pass-control",
+      "instance_minus_reference": 0.006880733944954129,
+      "paired_group_bootstrap_95": [
+        0.0,
+        0.013761467889908258
+      ],
+      "corrected": 8,
+      "newly_wrong": 2
+    },
+    {
+      "seed": 409,
+      "reference": "supcon",
+      "instance_minus_reference": 0.010321100917431193,
+      "paired_group_bootstrap_95": [
+        0.0022935779816513763,
+        0.01834862385321101
+      ],
+      "corrected": 11,
+      "newly_wrong": 2
+    }
+  ],
+  "original_test_opened": false,
+  "caveat": "Extra contrastive matrix FLOPs; same-label different examples are negatives and may be false negatives.",
+  "lineage": "Random-initialized Transformer inherits pretrained SST-2 DistilBERT knowledge and pretrained WordPiece"
+}

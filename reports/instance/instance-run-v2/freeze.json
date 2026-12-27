@@ -1,0 +1,81 @@
+{
+  "arms": [
+    {
+      "arm": "instance",
+      "bundle_sha256": {
+        "model.json": "10d0669b3467be9663501482c27773597ad201c48b4843ae12eb5d6014c2afc5",
+        "model.safetensors": "2cc84ce802c4a5c71e7d3b5bca4937751c4c6b6a3301c73dcc82c84d4a2b16ce",
+        "vocab.txt": "07eced375cec144d27c900241f3e339478dec958f92fddbc551f295c992038a3"
+      },
+      "internal": {
+        "accuracy": 0.9282407407407407,
+        "confusion_matrix": [
+          [
+            399,
+            33
+          ],
+          [
+            29,
+            403
+          ]
+        ],
+        "correct": 802,
+        "loss": 0.23267434813358165,
+        "macro_f1": 0.9282392026578073,
+        "n": 864,
+        "wilson_95": [
+          0.9090697764249575,
+          0.9436205306336415
+        ]
+      },
+      "mean_consistency": 0.006265401951081696,
+      "mean_objective": 0.49471236883647857,
+      "peak_rss_mib": 2268.62,
+      "seconds": 48.371461311000076,
+      "seed": 401,
+      "updates": 63
+    },
+    {
+      "arm": "instance",
+      "bundle_sha256": {
+        "model.json": "9b0aaf0721201ad98953c35da11e41e032fb7334502798e54903a04cbdb477ab",
+        "model.safetensors": "12a9d85c6068b2f0fba7dc51ed755fc7977128ce4c95eb0fca765243b9ba8e2d",
+        "vocab.txt": "07eced375cec144d27c900241f3e339478dec958f92fddbc551f295c992038a3"
+      },
+      "internal": {
+        "accuracy": 0.9282407407407407,
+        "confusion_matrix": [
+          [
+            400,
+            32
+          ],
+          [
+            30,
+            402
+          ]
+        ],
+        "correct": 802,
+        "loss": 0.23079260300706933,
+        "macro_f1": 0.9282403562261886,
+        "n": 864,
+        "wilson_95": [
+          0.9090697764249575,
+          0.9436205306336415
+        ]
+      },
+      "mean_consistency": 0.006318347201505233,
+      "mean_objective": 0.4957790521402208,
+      "peak_rss_mib": 2340.61,
+      "seconds": 52.03842793900003,
+      "seed": 409,
+      "updates": 63
+    }
+  ],
+  "exploratory_nominee": {
+    "arm": "instance",
+    "seed": 409
+  },
+  "independent_evaluation_nominee": "unchanged fixed random-201",
+  "original_test_opened": false,
+  "ranking": "reused train-internal accuracy, then loss, then arm and seed"
+}

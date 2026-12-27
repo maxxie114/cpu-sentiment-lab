@@ -1,0 +1,24 @@
+{
+  "n_internal": 864,
+  "n_reused_dev": 872,
+  "n_roots": 6047,
+  "note": "Gold train labels supervise CE only; instance contrastive positives are paired dropout views, not labels. Dev texts read only for historical exclusion mapping.",
+  "original_test_opened": false,
+  "plans": [
+    {
+      "max_batch": 96,
+      "min_batch": 95,
+      "seed": 401,
+      "single_class_batches": 0,
+      "updates": 63
+    },
+    {
+      "max_batch": 96,
+      "min_batch": 95,
+      "seed": 409,
+      "single_class_batches": 0,
+      "updates": 63
+    }
+  ],
+  "roots_sha256": "08d2ad34e3724079286765e281afd57247342751002cb8cb7a882126a68b43e4"
+}
