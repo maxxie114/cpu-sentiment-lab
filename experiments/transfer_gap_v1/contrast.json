@@ -1,0 +1,38 @@
+{
+  "T": 2.5,
+  "aligned_vs_shuffled_abs_single_row_positive_logit_gradient_delta_before_reduction": {
+    "mean": 0.03828203691084821,
+    "median": 0.02392609655421651,
+    "p95": 0.1213338586305342
+  },
+  "array_order": [
+    "capped",
+    "ordered",
+    "rotated"
+  ],
+  "arrays_float32_sha256": [
+    "41b9e048d351e20e31f81d28f964222b6a36e57d841dc0af1213c99f986ed8b0",
+    "f4855fe415c422d8f4d35b267cb063dcf5cdcdf27c79cd2b0375e4e6d3cde451",
+    "20f0058b5c9903e374232ff5d7eaab93a363de112b3fadf85a31a4e417d3532b"
+  ],
+  "clipped_vs_ordered_abs_p_delta": {
+    "mean": 0.02382123893922035,
+    "median": 0.020212045892654906,
+    "p95": 0.07125194407836548
+  },
+  "input_manifest": "c91b02b08f41fad26327bc4293764f7fddb6d313b93cef4c0b67bb304fea0d5a",
+  "max_stratum_mean_error": 3.3306690738754696e-16,
+  "moved": 6047,
+  "n_roots": 6047,
+  "nonidentical_after_float32": 6047,
+  "note": "Feasibility only. No model trained or scored, no new human labels, no original test. Float64 mean match, float32 target hashes.",
+  "ordered_vs_rotated_abs_p_delta": {
+    "mean": 0.03645908277223639,
+    "median": 0.02278675862306334,
+    "p95": 0.115556055838604
+  },
+  "permutation_int64_sha256": "7e150b9053b7ed3b6d539df638dc4f67b4b79c5127a56cca4f6fcc5d3490598d",
+  "seed": 2026122701,
+  "singleton_rows": 0,
+  "strata": 12
+}

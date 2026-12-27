@@ -1,0 +1,24 @@
+{
+  "binary_mirror_same_uncapped_token_multiset": true,
+  "includes_cls_sep": true,
+  "over128": 0,
+  "over64": 0,
+  "p95_nearest_rank": 44,
+  "rows": 872,
+  "scope": "Same fixed classifier using unchanged per-row behavior on identical inputs. No bound on retraining, architecture or batch numerics.",
+  "student_tokenizer": "BertTokenizerFast",
+  "teacher128_vs_student64": {
+    "changed_inputs": 0,
+    "direct_max_pp": 0.0
+  },
+  "teacher128_vs_teacher64": {
+    "changed_inputs": 0,
+    "direct_max_pp": 0.0
+  },
+  "teacher64_vs_student64": {
+    "changed_inputs": 0,
+    "direct_max_pp": 0.0
+  },
+  "teacher_tokenizer": "DistilBertTokenizerFast",
+  "uncapped_max": 60
+}

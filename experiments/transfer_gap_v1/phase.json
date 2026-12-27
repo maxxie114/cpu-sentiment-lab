@@ -1,0 +1,96 @@
+{
+  "arms": {
+    "503-anneal": {
+      "expanded": {
+        "above_one": 2292,
+        "median": 0.9541111588478088,
+        "p95": 2.862550342082979,
+        "percent_above_one": 47.453416149068325,
+        "steps": 4830
+      },
+      "first_expanded_pass": {
+        "above_one": 678,
+        "median": 2.1764028072357178,
+        "p95": 5.28687551021576,
+        "percent_above_one": 98.26086956521739,
+        "steps": 690
+      },
+      "last_expanded_pass": {
+        "above_one": 35,
+        "median": 0.3933923989534378,
+        "p95": 1.0029951095581051,
+        "percent_above_one": 5.072463768115942,
+        "steps": 690
+      },
+      "root": {
+        "above_one": 3,
+        "median": 0.08019043505191803,
+        "p95": 0.5075334534049027,
+        "percent_above_one": 1.1904761904761905,
+        "steps": 252
+      }
+    },
+    "503-edit": {
+      "expanded": {
+        "above_one": 3085,
+        "median": 1.2777605056762695,
+        "p95": 3.1489922642707824,
+        "percent_above_one": 63.87163561076604,
+        "steps": 4830
+      },
+      "first_expanded_pass": {
+        "above_one": 679,
+        "median": 2.321104645729065,
+        "p95": 5.53177056312561,
+        "percent_above_one": 98.40579710144928,
+        "steps": 690
+      },
+      "last_expanded_pass": {
+        "above_one": 98,
+        "median": 0.5364438593387604,
+        "p95": 1.3540444672107694,
+        "percent_above_one": 14.202898550724639,
+        "steps": 690
+      },
+      "root": {
+        "above_one": 2,
+        "median": 0.14053039252758026,
+        "p95": 0.7179934233427047,
+        "percent_above_one": 0.7936507936507936,
+        "steps": 252
+      }
+    },
+    "503-replay": {
+      "expanded": {
+        "above_one": 3103,
+        "median": 1.2962785959243774,
+        "p95": 3.1463203549385073,
+        "percent_above_one": 64.24430641821947,
+        "steps": 4830
+      },
+      "first_expanded_pass": {
+        "above_one": 677,
+        "median": 2.4146840572357178,
+        "p95": 5.610160708427426,
+        "percent_above_one": 98.1159420289855,
+        "steps": 690
+      },
+      "last_expanded_pass": {
+        "above_one": 116,
+        "median": 0.5411619246006012,
+        "p95": 1.5825785875320433,
+        "percent_above_one": 16.81159420289855,
+        "steps": 690
+      },
+      "root": {
+        "above_one": 1,
+        "median": 0.15096307545900345,
+        "p95": 0.6217821389436721,
+        "percent_above_one": 0.3968253968253968,
+        "steps": 252
+      }
+    }
+  },
+  "protocol": "7a4a04d28e2d1c830746a6ce47f48756b3245c5d23faa5309dd8078e2f5d7920",
+  "scope": "First completed three-arm seed only. Pre-clip global gradient norms. No forward pass or held scores."
+}
