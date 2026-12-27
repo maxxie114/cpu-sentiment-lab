@@ -1,0 +1,11 @@
+{
+  "batch": 96,
+  "evaluator_sha256": "04eb318d0c8535d643280fe0f773fd07ba31dcf6c1ccf3cbf775b56cec7ccb9a",
+  "freeze_sha256": "39ee9553a4c8c1fe9592e0542aa49afd9e9035e53d0799db3d5b7cb4b49eee08",
+  "max_length": 64,
+  "original_test_opened": false,
+  "protocol_sha256": "7a4a04d28e2d1c830746a6ce47f48756b3245c5d23faa5309dd8078e2f5d7920",
+  "rows": "afdac0539efed194fef3b65cd6e9f62e1b1f2227f92f63bbe4f6ee839bc89b7f",
+  "split": "repeatedly reused original SST dev",
+  "tokens": "37f0ba260ddf9de6945fa76fa6c4bf1298a2783ce1d751c0ae670985f36ad4a8"
+}

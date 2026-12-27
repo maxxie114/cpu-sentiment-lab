@@ -1,0 +1,88 @@
+{
+  "arms": {
+    "503-anneal": {
+      "charged_s": 1128.2855804799992,
+      "checkpoints": 25,
+      "clipped_expanded": 2292,
+      "clipped_roots": 3,
+      "peak_mib": 2074.66,
+      "segment_cpu_s": 2149.3330800010003,
+      "segment_wall_s": 1126.1388154509978
+    },
+    "503-edit": {
+      "charged_s": 1110.3346034880028,
+      "checkpoints": 25,
+      "clipped_expanded": 3085,
+      "clipped_roots": 2,
+      "peak_mib": 2054.07,
+      "segment_cpu_s": 2104.8722055410003,
+      "segment_wall_s": 1108.5991574489994
+    },
+    "503-replay": {
+      "charged_s": 1113.4935860399996,
+      "checkpoints": 25,
+      "clipped_expanded": 3103,
+      "clipped_roots": 1,
+      "peak_mib": 2096.95,
+      "segment_cpu_s": 2193.861876387999,
+      "segment_wall_s": 1109.6843636800006
+    },
+    "509-anneal": {
+      "charged_s": 1056.2338642779996,
+      "checkpoints": 25,
+      "clipped_expanded": 2329,
+      "clipped_roots": 4,
+      "peak_mib": 2090.71,
+      "segment_cpu_s": 2090.106839903,
+      "segment_wall_s": 1054.4030777820035
+    },
+    "509-edit": {
+      "charged_s": 1100.993157812999,
+      "checkpoints": 25,
+      "clipped_expanded": 3109,
+      "clipped_roots": 6,
+      "peak_mib": 2045.12,
+      "segment_cpu_s": 2173.2690580229996,
+      "segment_wall_s": 1099.0936436129996
+    },
+    "509-replay": {
+      "charged_s": 1028.546068884003,
+      "checkpoints": 25,
+      "clipped_expanded": 3054,
+      "clipped_roots": 2,
+      "peak_mib": 2051.65,
+      "segment_cpu_s": 2019.1003202999996,
+      "segment_wall_s": 1026.6870982930031
+    },
+    "521-anneal": {
+      "charged_s": 1092.7005694410018,
+      "checkpoints": 25,
+      "clipped_expanded": 2301,
+      "clipped_roots": 3,
+      "peak_mib": 2058.66,
+      "segment_cpu_s": 2135.8078865220004,
+      "segment_wall_s": 1090.9007729240002
+    },
+    "521-edit": {
+      "charged_s": 1034.635164049996,
+      "checkpoints": 25,
+      "clipped_expanded": 3048,
+      "clipped_roots": 3,
+      "peak_mib": 2047.52,
+      "segment_cpu_s": 2047.0141318129997,
+      "segment_wall_s": 1032.909962527001
+    },
+    "521-replay": {
+      "charged_s": 1138.6066340870057,
+      "checkpoints": 25,
+      "clipped_expanded": 3070,
+      "clipped_roots": 2,
+      "peak_mib": 2078.05,
+      "segment_cpu_s": 2251.5106826960005,
+      "segment_wall_s": 1136.8656155509962
+    }
+  },
+  "peak_mib": 811.5,
+  "verify_and_score_cpu_s": 54.056663883,
+  "verify_and_score_wall_s": 44.630686710999726
+}

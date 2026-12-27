@@ -1,0 +1,23 @@
+Verified 8 endpoint records, 4 cached controls, 10,464 summarized decisions, 3 contrasts and shared counts.
+full_minus_base pp 0.2867 seeded [-0.4587, 1.0608] supplemental empirical inverse CDF [-0.4587, 1.0321]
+full_minus_leading pp -0.0573 seeded [-0.4587, 0.344] supplemental empirical inverse CDF [-0.4874, 0.344]
+leading_minus_base pp 0.344 seeded [-0.3727, 1.0894] supplemental empirical inverse CDF [-0.3727, 1.0894]
+Missed by all 12: 119 of 872 reused development sentences.
+test_bad_direction (test_results.Check) ... ok
+test_bad_law (test_results.Check) ... ok
+test_bad_pattern (test_results.Check) ... ok
+test_changed_endpoint (test_results.Check) ... ok
+test_entire_package (test_results.Check) ... ok
+test_invalid_joint (test_results.Check) ... ok
+test_joint_direction (test_results.Check) ... ok
+test_joint_mismatch (test_results.Check) ... ok
+test_law (test_results.Check) ... ok
+test_pair (test_results.Check) ... ok
+test_reject_non_integer (test_results.Check) ... ok
+test_sample_sd (test_results.Check) ... ok
+test_unpaired_loss (test_results.Check) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 0.006s
+
+OK

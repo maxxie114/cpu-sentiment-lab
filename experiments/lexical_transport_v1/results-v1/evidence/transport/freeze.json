@@ -1,0 +1,155 @@
+{
+  "fit_cpu_s": 10.770449295,
+  "fit_wall_s": 6.609432378998463,
+  "models": {
+    "broad-l2sp-461-full": {
+      "endpoint": "76d71fa5e14d412e13ed4754a0d03dce45360b6680219de15d548435d619363e",
+      "geometry": {
+        "max_row_change": 0.3189345666805501,
+        "max_score_error": 2.3522923386920525e-08,
+        "mean_row_change": 0.04320950287333136,
+        "relative_change": 0.07884101020301773,
+        "rms_desired_shift": 0.20750390799447496,
+        "rows_changed": 30418,
+        "student_beta_norm": 3.634156386436295
+      },
+      "origin": "f5ca46e0e1279aab97915db5aa6022c13dd44f6871442260f988a99f9b168a27",
+      "parent": "broad-l2sp-461",
+      "student_penalty": 8.545450495697544,
+      "svd_max_abs_error": 2.904709628381852e-08,
+      "teacher_penalty": 12.079218581564064,
+      "view": "full"
+    },
+    "broad-l2sp-461-leading": {
+      "endpoint": "aa28eef741da59e5e2a3e53c7225ea0fe8aa2375acecbf2f709825da71c8852a",
+      "geometry": {
+        "max_row_change": 0.3604147144903862,
+        "max_score_error": 2.4146855501228082e-08,
+        "mean_row_change": 0.04690359183690278,
+        "relative_change": 0.08499636058425795,
+        "rms_desired_shift": 0.22370435058096116,
+        "rows_changed": 30418,
+        "student_beta_norm": 3.634156386436295
+      },
+      "origin": "f5ca46e0e1279aab97915db5aa6022c13dd44f6871442260f988a99f9b168a27",
+      "parent": "broad-l2sp-461",
+      "student_penalty": 8.545450495697544,
+      "svd_max_abs_error": 2.9507094767566855e-08,
+      "teacher_penalty": 9.099826194620082,
+      "view": "leading"
+    },
+    "broad-l2sp-467-full": {
+      "endpoint": "f66cab8afd5745f26da3dd9613eb541d9142848094721442b2afd3949634eb9d",
+      "geometry": {
+        "max_row_change": 0.3189777459462748,
+        "max_score_error": 2.6247773760035287e-08,
+        "mean_row_change": 0.043249304809764515,
+        "relative_change": 0.07890640860904248,
+        "rms_desired_shift": 0.20750746359849917,
+        "rows_changed": 30418,
+        "student_beta_norm": 3.6311992683412857
+      },
+      "origin": "db465d6245b6d768841723aa50b20dd2d7e1160fb5c38b654994e3982100cec5",
+      "parent": "broad-l2sp-467",
+      "student_penalty": 8.54413388032633,
+      "svd_max_abs_error": 2.8529667406296255e-08,
+      "teacher_penalty": 12.079218581564064,
+      "view": "full"
+    },
+    "broad-l2sp-467-leading": {
+      "endpoint": "2802fa7aac2c3256cf761c6c258b45a5d0ae93217cf0b76ef6758ec7d0619edd",
+      "geometry": {
+        "max_row_change": 0.3604916787879539,
+        "max_score_error": 2.2746913214133357e-08,
+        "mean_row_change": 0.04694531671274953,
+        "relative_change": 0.0850695238458486,
+        "rms_desired_shift": 0.22371517642223676,
+        "rows_changed": 30418,
+        "student_beta_norm": 3.6311992683412857
+      },
+      "origin": "db465d6245b6d768841723aa50b20dd2d7e1160fb5c38b654994e3982100cec5",
+      "parent": "broad-l2sp-467",
+      "student_penalty": 8.54413388032633,
+      "svd_max_abs_error": 2.9432914439020408e-08,
+      "teacher_penalty": 9.099826194620082,
+      "view": "leading"
+    },
+    "old-l2sp-461-full": {
+      "endpoint": "504190fce2afe98e9170e19e52b4027c4c6694b267b70cfde0f306a8ba0125a3",
+      "geometry": {
+        "max_row_change": 0.3184348058709104,
+        "max_score_error": 2.584804471850166e-08,
+        "mean_row_change": 0.04312879372531512,
+        "relative_change": 0.07870751111991525,
+        "rms_desired_shift": 0.2075114691630197,
+        "rows_changed": 30418,
+        "student_beta_norm": 3.640469024013012
+      },
+      "origin": "573582a9d01f1dd3465937e51277601bd64b17d65168233bcd93618f011997f7",
+      "parent": "old-l2sp-461",
+      "student_penalty": 8.54868067698984,
+      "svd_max_abs_error": 2.874873794578292e-08,
+      "teacher_penalty": 12.079218581564064,
+      "view": "full"
+    },
+    "old-l2sp-461-leading": {
+      "endpoint": "5231e1000f3d224e0aa5bf721e9a3211d99cd6d2715ec07c6f82ea56f18ed1db",
+      "geometry": {
+        "max_row_change": 0.3598430317829883,
+        "max_score_error": 2.4522134101090387e-08,
+        "mean_row_change": 0.04682947926625272,
+        "relative_change": 0.08486314704958955,
+        "rms_desired_shift": 0.22374073418722393,
+        "rows_changed": 30418,
+        "student_beta_norm": 3.640469024013012
+      },
+      "origin": "573582a9d01f1dd3465937e51277601bd64b17d65168233bcd93618f011997f7",
+      "parent": "old-l2sp-461",
+      "student_penalty": 8.54868067698984,
+      "svd_max_abs_error": 2.9391276079593354e-08,
+      "teacher_penalty": 9.099826194620082,
+      "view": "leading"
+    },
+    "old-l2sp-467-full": {
+      "endpoint": "1ff819d8cc9573212b233cd2a0f9ac7b00773440dd162a7d0a893bfff3b47325",
+      "geometry": {
+        "max_row_change": 0.3181701049188223,
+        "max_score_error": 2.8912112703949333e-08,
+        "mean_row_change": 0.04312869507169027,
+        "relative_change": 0.07870180404396278,
+        "rms_desired_shift": 0.20748529101970845,
+        "rows_changed": 30418,
+        "student_beta_norm": 3.6402612246599215
+      },
+      "origin": "633323fd4e5de2391cf3b31ce2fc3ae2de2731e5604a480cd47698bdc10eeea6",
+      "parent": "old-l2sp-467",
+      "student_penalty": 8.547208244409475,
+      "svd_max_abs_error": 2.8760312464903848e-08,
+      "teacher_penalty": 12.079218581564064,
+      "view": "full"
+    },
+    "old-l2sp-467-leading": {
+      "endpoint": "91db0e7cd20f859b61d38a02f48695c9e2e89316912e546f80e7c8859f87680c",
+      "geometry": {
+        "max_row_change": 0.35958068989172515,
+        "max_score_error": 2.6897465338349136e-08,
+        "mean_row_change": 0.046829582086298324,
+        "relative_change": 0.08486121699372945,
+        "rms_desired_shift": 0.2237236428836002,
+        "rows_changed": 30418,
+        "student_beta_norm": 3.6402612246599215
+      },
+      "origin": "633323fd4e5de2391cf3b31ce2fc3ae2de2731e5604a480cd47698bdc10eeea6",
+      "parent": "old-l2sp-467",
+      "student_penalty": 8.547208244409475,
+      "svd_max_abs_error": 2.9310221694167637e-08,
+      "teacher_penalty": 9.099826194620082,
+      "view": "leading"
+    }
+  },
+  "nominee": "unchanged seed201",
+  "original_test_opened": false,
+  "parent": "cf19e88b8bddef919e9cbb70838b33e93ea5e7a064074f1a906d35d61b7a303b",
+  "peak_mib": 813.47,
+  "protocol": "22e54a5d6e9fc667f9f08756a714b9b4529bd701a90e792859f11a3c5026052f"
+}
