@@ -1,0 +1,128 @@
+{
+  "split": "historical reused train-internal roots, post-hoc",
+  "adaptive_after_dev": true,
+  "results": {
+    "fixed-random-201": {
+      "model_sha256": "48098cd2ef048d74265b76009ab8112f480c9df9bf6ba7f56dfd57ebd048207a",
+      "overall": {
+        "n": 864,
+        "n_per_class": [
+          432,
+          432
+        ],
+        "representation_width": 768,
+        "within_class_cosine": [
+          0.7538921236991882,
+          0.737993061542511
+        ],
+        "between_class_cosine": -0.12748607993125916,
+        "centered_variance_effective_rank": 2.2730414867401123
+      },
+      "within": {
+        "per_class_effective_rank": [
+          4.754136085510254,
+          4.3507795333862305
+        ],
+        "pooled_class_centered_effective_rank": 5.663341045379639
+      }
+    },
+    "sham-419": {
+      "model_sha256": "85323cec1a55c4c69045473ffc96d25484138e890dccea08cdfc854a073f5135",
+      "overall": {
+        "n": 864,
+        "n_per_class": [
+          432,
+          432
+        ],
+        "representation_width": 768,
+        "within_class_cosine": [
+          0.7519249320030212,
+          0.75984787940979
+        ],
+        "between_class_cosine": -0.13579204678535461,
+        "centered_variance_effective_rank": 2.1987545490264893
+      },
+      "within": {
+        "per_class_effective_rank": [
+          4.593611240386963,
+          4.519902229309082
+        ],
+        "pooled_class_centered_effective_rank": 5.622089385986328
+      }
+    },
+    "instance-419": {
+      "model_sha256": "114bf639e2f01ead1f257bab48963c0d22005072606562c7f6925df767e6ad57",
+      "overall": {
+        "n": 864,
+        "n_per_class": [
+          432,
+          432
+        ],
+        "representation_width": 768,
+        "within_class_cosine": [
+          0.5844301581382751,
+          0.5654178261756897
+        ],
+        "between_class_cosine": -0.11913633346557617,
+        "centered_variance_effective_rank": 4.245278835296631
+      },
+      "within": {
+        "per_class_effective_rank": [
+          6.072308540344238,
+          4.709899425506592
+        ],
+        "pooled_class_centered_effective_rank": 7.288097381591797
+      }
+    },
+    "sham-421": {
+      "model_sha256": "51ae7206f09b89da2f4f3bc92779db6a4267b74cb3d59125408c0530eac06a43",
+      "overall": {
+        "n": 864,
+        "n_per_class": [
+          432,
+          432
+        ],
+        "representation_width": 768,
+        "within_class_cosine": [
+          0.7506383061408997,
+          0.7632657885551453
+        ],
+        "between_class_cosine": -0.12806768715381622,
+        "centered_variance_effective_rank": 2.2169883251190186
+      },
+      "within": {
+        "per_class_effective_rank": [
+          4.7114458084106445,
+          4.559863090515137
+        ],
+        "pooled_class_centered_effective_rank": 5.72365140914917
+      }
+    },
+    "instance-421": {
+      "model_sha256": "6b77011d00a0572a930767b4fdf61f746deb17f6036988917af8ecf7c08d31a2",
+      "overall": {
+        "n": 864,
+        "n_per_class": [
+          432,
+          432
+        ],
+        "representation_width": 768,
+        "within_class_cosine": [
+          0.5761681795120239,
+          0.5719175934791565
+        ],
+        "between_class_cosine": -0.12982597947120667,
+        "centered_variance_effective_rank": 4.22296142578125
+      },
+      "within": {
+        "per_class_effective_rank": [
+          6.114355087280273,
+          4.726091384887695
+        ],
+        "pooled_class_centered_effective_rank": 7.347895622253418
+      }
+    }
+  },
+  "caveat": "Effective rank describes variance concentration, not proof of retained information or independent generalization.",
+  "original_test_opened": false
+}
