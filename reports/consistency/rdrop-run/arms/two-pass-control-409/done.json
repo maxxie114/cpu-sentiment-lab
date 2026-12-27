@@ -1,0 +1,35 @@
+{
+  "arm": "two-pass-control",
+  "bundle_sha256": {
+    "model.json": "94eeb9943866285c1a37a7db96169feeec349b144a6514cb2336923982051043",
+    "model.safetensors": "aafb4971ac778ac53cc15edaa147365cfcc776d91991b04e97c49b0f5c9804d6",
+    "vocab.txt": "07eced375cec144d27c900241f3e339478dec958f92fddbc551f295c992038a3"
+  },
+  "internal": {
+    "accuracy": 0.9293981481481481,
+    "confusion_matrix": [
+      [
+        400,
+        32
+      ],
+      [
+        29,
+        403
+      ]
+    ],
+    "correct": 803,
+    "loss": 0.23824833388681765,
+    "macro_f1": 0.9293972969388616,
+    "n": 864,
+    "wilson_95": [
+      0.9103491363450125,
+      0.9446457391110421
+    ]
+  },
+  "mean_consistency": 0.005185002847278994,
+  "mean_objective": 0.06643279872479893,
+  "peak_rss_mib": 2369.93,
+  "seconds": 45.84521044100006,
+  "seed": 409,
+  "updates": 63
+}

@@ -1,0 +1,35 @@
+{
+  "arm": "gold-only",
+  "bundle_sha256": {
+    "model.json": "58dc20c4d42d828b3c6a2eb0d14c3e957231700319308bdf333fc8b3ba541f15",
+    "model.safetensors": "a8e0b6c45982dfdb50ae30e2a20e2d5392d60111b1bf27b7e00d4b63d063c8dd",
+    "vocab.txt": "07eced375cec144d27c900241f3e339478dec958f92fddbc551f295c992038a3"
+  },
+  "internal": {
+    "accuracy": 0.9293981481481481,
+    "confusion_matrix": [
+      [
+        398,
+        34
+      ],
+      [
+        27,
+        405
+      ]
+    ],
+    "correct": 803,
+    "loss": 0.24468066074230052,
+    "macro_f1": 0.9293935135381346,
+    "n": 864,
+    "wilson_95": [
+      0.9103491363450125,
+      0.9446457391110421
+    ]
+  },
+  "mean_consistency": 0.005373924968778969,
+  "mean_objective": 0.0881024014855188,
+  "peak_rss_mib": 2368.99,
+  "seconds": 51.22365979999995,
+  "seed": 409,
+  "updates": 63
+}

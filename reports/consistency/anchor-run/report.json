@@ -1,0 +1,60 @@
+{
+  "adaptive": true,
+  "caveat": "Loss mixture, including gradient scale, differs. No promotion or fresh holdout claim.",
+  "control_freeze_sha256": "703becb90359681894dc88b8a5727c3e2e9e2eb165a3eb94a55b7ab0cd87ab4f",
+  "freeze_sha256": "98f913b44372c4e3242df256cec2804b1e863f8154ec01e13bca1d65a6f78b7a",
+  "original_test_opened": false,
+  "paired": [
+    {
+      "gold_only_minus_self_anchor": -0.0011467889908256881,
+      "paired_group_bootstrap_95": [
+        -0.009174311926605505,
+        0.006880733944954129
+      ],
+      "seed": 401
+    },
+    {
+      "gold_only_minus_self_anchor": 0.0,
+      "paired_group_bootstrap_95": [
+        -0.006880733944954129,
+        0.005733944954128441
+      ],
+      "seed": 409
+    }
+  ],
+  "results": {
+    "gold-only-401": {
+      "accuracy": 0.8371559633027523,
+      "correct": 730,
+      "cross_entropy": 0.565173327922821,
+      "model_sha256": "3ff7343b17f89612174b2777fba668d4697cd023ab45602bc6459737b595a8ab",
+      "n": 872,
+      "name": "gold-only-401"
+    },
+    "gold-only-409": {
+      "accuracy": 0.8337155963302753,
+      "correct": 727,
+      "cross_entropy": 0.5533480048179626,
+      "model_sha256": "a8e0b6c45982dfdb50ae30e2a20e2d5392d60111b1bf27b7e00d4b63d063c8dd",
+      "n": 872,
+      "name": "gold-only-409"
+    },
+    "two-pass-control-401": {
+      "accuracy": 0.838302752293578,
+      "correct": 731,
+      "cross_entropy": 0.53156578540802,
+      "model_sha256": "572451e3b0fb9f992d31775c66563e7a55879e6f55012ab1404402c7616c60f4",
+      "n": 872,
+      "name": "two-pass-control-401"
+    },
+    "two-pass-control-409": {
+      "accuracy": 0.8337155963302753,
+      "correct": 727,
+      "cross_entropy": 0.5353291034698486,
+      "model_sha256": "aafb4971ac778ac53cc15edaa147365cfcc776d91991b04e97c49b0f5c9804d6",
+      "n": 872,
+      "name": "two-pass-control-409"
+    }
+  },
+  "split": "original repeatedly reused SST development, not fresh"
+}
