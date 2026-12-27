@@ -1,0 +1,23 @@
+16 records, 24 closed reservations, 4,360 summarized dev decisions and 6,816 synthetic vectors verified.
+null_minus_parent -1.6055 pp, seeded [-3.211, 0.0] empirical convolution [-3.211, -0.0573]
+true_minus_null -0.344 pp, seeded [-2.1216, 1.3761] empirical convolution [-2.0642, 1.3761]
+true_minus_parent -1.9495 pp, seeded [-3.6697, -0.2294] empirical convolution [-3.6697, -0.2294]
+test_all (test_interaction_results.Public) ... ok
+test_arm (test_interaction_results.Public) ... ok
+test_bad_integer (test_interaction_results.Public) ... ok
+test_bad_net (test_interaction_results.Public) ... ok
+test_bad_pattern (test_interaction_results.Public) ... ok
+test_bad_sd (test_interaction_results.Public) ... ok
+test_bad_slice (test_interaction_results.Public) ... ok
+test_both_connectives (test_interaction_results.Public) ... ok
+test_chain (test_interaction_results.Public) ... ok
+test_confused_teacher (test_interaction_results.Public) ... ok
+test_interaction (test_interaction_results.Public) ... ok
+test_ledger (test_interaction_results.Public) ... ok
+test_missing_close (test_interaction_results.Public) ... ok
+test_tiny_law (test_interaction_results.Public) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 0.010s
+
+OK

@@ -1,0 +1,79 @@
+{
+  "checked": 4360,
+  "distinct_synthetic_vectors": 6816,
+  "draws": 20000,
+  "freeze": "6a8c87cb5c156b8316998b362a75cfac7c33bf49d29ce364cd975d2e7e69d592",
+  "max_ce_error": 4.802548436710907e-08,
+  "new": 3488,
+  "patterns": {
+    "null_minus_parent": {
+      "++": 17,
+      "+0": 4,
+      "--": 30,
+      "-0": 5,
+      "0+": 1,
+      "0-": 2,
+      "00": 813
+    },
+    "true_minus_null": {
+      "++": 23,
+      "+0": 10,
+      "--": 29,
+      "-0": 5,
+      "0+": 9,
+      "0-": 8,
+      "00": 788
+    },
+    "true_minus_parent": {
+      "++": 21,
+      "+0": 4,
+      "--": 33,
+      "-0": 7,
+      "0+": 1,
+      "0-": 8,
+      "00": 798
+    }
+  },
+  "prior_ce": "Historical parent report pinned, no per-row parent logits.",
+  "protocol": "15fac3c773c01132a048ddd880e8c17944cdcc8de568df82835ac831a5fc80f4",
+  "receipt": "e626cfe4c6a44eb0de69c6c6010383a5814f98ca72b788cb20460377d23fe05f",
+  "report": "9943329127b5725a6ed5d5425134703dacdb38ea3afaa095f8d44c2348d0d07d",
+  "reserved": {
+    "557-null": {
+      "counts_match": true,
+      "gate": true,
+      "largest_abs_summary_error": 1.1102230246251565e-16,
+      "logit_vectors": 2272,
+      "scalar_response_pairs": 284
+    },
+    "557-true": {
+      "counts_match": true,
+      "gate": true,
+      "largest_abs_summary_error": 1.1102230246251565e-16,
+      "logit_vectors": 2272,
+      "scalar_response_pairs": 284
+    },
+    "563-null": {
+      "counts_match": true,
+      "gate": true,
+      "largest_abs_summary_error": 1.1102230246251565e-16,
+      "logit_vectors": 2272,
+      "scalar_response_pairs": 284
+    },
+    "563-true": {
+      "counts_match": true,
+      "gate": true,
+      "largest_abs_summary_error": 1.1102230246251565e-16,
+      "logit_vectors": 2272,
+      "scalar_response_pairs": 284
+    },
+    "parent": {
+      "counts_match": true,
+      "gate": true,
+      "largest_abs_summary_error": 1.1102230246251565e-16,
+      "logit_vectors": 2272,
+      "scalar_response_pairs": 284
+    }
+  },
+  "reused": 872
+}

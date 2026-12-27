@@ -1,0 +1,90 @@
+{
+  "audit": "7ab14fe7588b8908aa7d0068f40ca15a6c9286df53eb03e74c4acbd918269832",
+  "groups": {
+    "either": {
+      "contrasts": {
+        "null_minus_parent": [
+          {
+            "fixed": 4,
+            "lost": 5
+          },
+          {
+            "fixed": 4,
+            "lost": 7
+          }
+        ],
+        "true_minus_null": [
+          {
+            "fixed": 6,
+            "lost": 10
+          },
+          {
+            "fixed": 10,
+            "lost": 11
+          }
+        ],
+        "true_minus_parent": [
+          {
+            "fixed": 5,
+            "lost": 10
+          },
+          {
+            "fixed": 6,
+            "lost": 10
+          }
+        ]
+      },
+      "correct": {
+        "557-null": 83,
+        "557-true": 79,
+        "563-null": 81,
+        "563-true": 80,
+        "parent": 84
+      },
+      "n": 112
+    },
+    "neither": {
+      "contrasts": {
+        "null_minus_parent": [
+          {
+            "fixed": 17,
+            "lost": 30
+          },
+          {
+            "fixed": 14,
+            "lost": 25
+          }
+        ],
+        "true_minus_null": [
+          {
+            "fixed": 27,
+            "lost": 24
+          },
+          {
+            "fixed": 22,
+            "lost": 26
+          }
+        ],
+        "true_minus_parent": [
+          {
+            "fixed": 20,
+            "lost": 30
+          },
+          {
+            "fixed": 16,
+            "lost": 31
+          }
+        ]
+      },
+      "correct": {
+        "557-null": 630,
+        "557-true": 633,
+        "563-null": 632,
+        "563-true": 628,
+        "parent": 643
+      },
+      "n": 760
+    }
+  },
+  "scope": "Post-hoc. Either exact WordPiece but/although anywhere vs neither. Not a clause-structure annotation or new primary endpoint."
+}

@@ -1,0 +1,47 @@
+{
+  "arms": {
+    "557-null": {
+      "binding": "3666d278568dbd7860d6473d9e05719de1b433e1e02a4e1cfd978026dd8ab4a4",
+      "charged_s": 108.93131051499586,
+      "endpoint": "cf1ac665a1b0e0bed2518b68dfe8f7ca4539e7eafb324add8ed80a97bf7f65b5",
+      "history": "ebefb1e20a77cd7aa74df7a4e849fd7cfb925927b6e3e5770b901132c49a3948",
+      "name": "557-null",
+      "rng": "5f90051d683b48a391c1c7e5a2752ac9649ab2fb1b4a58574f82fb50f38ff28d",
+      "steps": 284,
+      "trace": "e75737b7e1b4bb562ec55347d5ac08ccf2501a3f21945147f3c3fd9643da13ae"
+    },
+    "557-true": {
+      "binding": "8b1cd3c1e1995021a25100ad6abaa4ca65e32c04bee177a43fece0e66f57bec2",
+      "charged_s": 108.47498383799757,
+      "endpoint": "9e619156f2c10d08134fd4331b5b17b828cb6b0c2b149f31183811b53cb61abf",
+      "history": "b8f72ec2e7d75718410737a5980e2200b061667236086645c10d249af05b26ec",
+      "name": "557-true",
+      "rng": "5f90051d683b48a391c1c7e5a2752ac9649ab2fb1b4a58574f82fb50f38ff28d",
+      "steps": 284,
+      "trace": "e75737b7e1b4bb562ec55347d5ac08ccf2501a3f21945147f3c3fd9643da13ae"
+    },
+    "563-null": {
+      "binding": "3264db21954c87aecc1fb64f46036d9a87a7e73caa15a8d9106f52e0d9b93d25",
+      "charged_s": 120.25252889799958,
+      "endpoint": "bd8d6efd454beb2512c1f6309618347c67e6a20f13dfa2e4b9bfa1f4d5e64cfb",
+      "history": "1c72d484b2c4e996aa440d263b59f9da2a5aa5084838d2f64f28af476327ad70",
+      "name": "563-null",
+      "rng": "9356424fce3fcc9c665c9f43c9bcd38ccf9d3ecc4ccc8bef35981b6f81881930",
+      "steps": 284,
+      "trace": "c23d3a2ca3bfc51a6637292268f277bc6310a1aba5a35c1d18acbe255718f268"
+    },
+    "563-true": {
+      "binding": "f132d05a07c0b9f5464ac79641e0feff8e2eb3da48098ed74597f768acb05e60",
+      "charged_s": 106.99977298899103,
+      "endpoint": "bd37120d4da96f85492d0d762d9613d13523a7a76f41725719ed7f308467c7b6",
+      "history": "f61a043bc8ea49e2a2068eba4edd577cdab1c4e874d76db45229eeb04737b501",
+      "name": "563-true",
+      "rng": "9356424fce3fcc9c665c9f43c9bcd38ccf9d3ecc4ccc8bef35981b6f81881930",
+      "steps": 284,
+      "trace": "c23d3a2ca3bfc51a6637292268f277bc6310a1aba5a35c1d18acbe255718f268"
+    }
+  },
+  "nominee": "unchanged seed201",
+  "original_test_opened": false,
+  "protocol": "15fac3c773c01132a048ddd880e8c17944cdcc8de568df82835ac831a5fc80f4"
+}
