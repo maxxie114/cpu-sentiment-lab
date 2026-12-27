@@ -1,0 +1,30 @@
+{
+  "additional_exclusions": 23972,
+  "classification": {
+    "direct": 8,
+    "removed_bridge": 945,
+    "separate": 3919,
+    "via_queries": 0
+  },
+  "direct_edge_counts": {
+    "equal_bag_nonroot": 0,
+    "equal_bag_root": 0,
+    "nonroot_contains_query": 4,
+    "query_contains_nonroot": 0,
+    "query_contains_root": 3,
+    "root_contains_query": 6
+  },
+  "direct_edges": 13,
+  "exclusion_fraction": 0.10524652061289898,
+  "extra_drop_nonroots": 21741,
+  "extra_drop_roots": 2231,
+  "fit": 227770,
+  "largest_pair_count": 67528,
+  "linked_within_replication": 765,
+  "max_direct_decision_count": 16,
+  "pairs": 69178,
+  "purged_nonroots": 32198,
+  "queries": 4872,
+  "removed_two_edges": 939,
+  "strict_fit": 203798
+}
