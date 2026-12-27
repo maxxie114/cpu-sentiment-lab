@@ -1,0 +1,139 @@
+{
+  "counts_sha256": "3f7e7db30ac89fd511eae02ba7fee524faf3bb01d37e560df43f4d212a95f6be",
+  "fold_rows": [
+    13342,
+    13093,
+    13314,
+    13132,
+    13334
+  ],
+  "manifest": "c91b02b08f41fad26327bc4293764f7fddb6d313b93cef4c0b67bb304fea0d5a",
+  "max_shift_norm": 0.8265143632888794,
+  "metrics": {
+    "all_positions": {
+      "global_mean": [
+        0.4517376202904612,
+        0.4533063019800223
+      ],
+      "n": 878350,
+      "original_vs_proposed": [
+        0.8167004821718211,
+        1.0
+      ],
+      "role_mean": [
+        0.520338508422047,
+        0.475767634393716
+      ],
+      "type_and_teacher_sign": [
+        0.8425506202026414,
+        0.8803206516752609
+      ],
+      "type_mean": [
+        0.8368932530489533,
+        0.5923848549386174
+      ]
+    },
+    "cls": {
+      "global_mean": [
+        0.708262108044929,
+        0.4206462581419799
+      ],
+      "n": 66215,
+      "original_vs_proposed": [
+        1.0,
+        1.0
+      ],
+      "role_mean": [
+        0.9332538777255549,
+        0.4531233141462448
+      ],
+      "type_and_teacher_sign": [
+        0.9370149003893186,
+        0.9139957139189956
+      ],
+      "type_mean": [
+        0.9332538777255549,
+        0.4531233141462448
+      ]
+    },
+    "content": {
+      "global_mean": [
+        0.42985905598108465,
+        0.4599739827145848
+      ],
+      "n": 745920,
+      "original_vs_proposed": [
+        0.7841576422613937,
+        1.0
+      ],
+      "role_mean": [
+        0.44110514851319604,
+        0.46198927832789183
+      ],
+      "type_and_teacher_sign": [
+        0.8201886540878919,
+        0.875307611303175
+      ],
+      "type_mean": [
+        0.8138607522549416,
+        0.5993106206509482
+      ]
+    },
+    "root_cls": {
+      "global_mean": [
+        0.6845629151478773,
+        0.4252555482057288
+      ],
+      "n": 6047,
+      "original_vs_proposed": [
+        1.0,
+        1.0
+      ],
+      "role_mean": [
+        0.9232724127933717,
+        0.45460566646421935
+      ],
+      "type_and_teacher_sign": [
+        0.9261890193721667,
+        0.9289275773573245
+      ],
+      "type_mean": [
+        0.9232724127933717,
+        0.45460566646421935
+      ]
+    },
+    "root_content": {
+      "global_mean": [
+        0.430547673551336,
+        0.46515501864193876
+      ],
+      "n": 139747,
+      "original_vs_proposed": [
+        0.7789386072893154,
+        1.0
+      ],
+      "role_mean": [
+        0.4432391742359969,
+        0.4672211941253199
+      ],
+      "type_and_teacher_sign": [
+        0.805745253091856,
+        0.8512399939075136
+      ],
+      "type_mean": [
+        0.8019484452073201,
+        0.5861571700335622
+      ]
+    }
+  },
+  "projections": [
+    3,
+    6
+  ],
+  "rank": 96,
+  "rows": 66215,
+  "scope": "Training only, no model inference or performance estimate. Teacher sign is privileged diagnostic information, not a student prediction.",
+  "table_sha256": "063f72262f04a56d5ac01846c42f54b9a96a51cbafb034764e406b048b0f15c9",
+  "token_count": 745920,
+  "type_count": 11545
+}
