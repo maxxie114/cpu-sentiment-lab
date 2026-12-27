@@ -1,0 +1,111 @@
+{
+  "arms": {
+    "503-prime": {
+      "binding": "d4308f711244d2109e046628b22cac327c249e03aa80c4b149615eb6119fcf5d",
+      "charged_s": 1078.0659478579946,
+      "endpoint": "3d496c48e5eeb7ce0f9ff731b5209109082298f7adc8c291ec23ae8fbe4cb71e",
+      "history": "92e27708b526cb7df8e994c1f27719753f8e7b50f60041561cf5df8f6451a4b3",
+      "initial": "543d388ec39e12514a93e7ea1eff70f476b79f90461143778e977605f47b176f",
+      "priming": {
+        "after": "c7d33c27c461138b9ce2ccf81cbca6a38d34aa4088d69482b4929abfe1656112",
+        "before": "ca5e499c4f9cf54c8e8c190c5563cc8e7dea03e882fca18d3c7a5766a63fe2e8",
+        "first_id": 104,
+        "mean_cosine": [
+          -5.278039063873904e-05,
+          0.07754018521007326,
+          0.1539480304278857,
+          0.22829760748817582,
+          0.2998204056951982,
+          0.3678795118618469,
+          0.43198448107664505,
+          0.4917945343415893,
+          0.5471118163755639,
+          0.5978672261474103,
+          0.6441015587098594,
+          0.6859444881453145,
+          0.7235934577778925
+        ],
+        "rate": 0.06,
+        "rows": 30418,
+        "steps": 12,
+        "target": "429fde90949db1893c028d2f7334a86c6cb144522cc7457cc5c7bb1767f3c098"
+      },
+      "rng": "bc874dafc32a0f1bf33cf246dd376615e548610d0a3f03374c626c64e3fe3c9e",
+      "steps": 5082,
+      "trace": "8342921eaec3f31ab5cd95539b628d36df08948188da2d07cdfb6078f8d73a90"
+    },
+    "509-prime": {
+      "binding": "3de624b3662ecf84bd17a4c6c78d0afeb09a1ee99cbf6ad057e6a7eedbbbceea",
+      "charged_s": 1099.703458278007,
+      "endpoint": "c43104b545b73c34bea843c3b08eef9a509f17f6a285756f7c89adc66f395eb7",
+      "history": "d23be3dd65bce509dd1af8ea849f83683e4de7777a4872cc8e643bc50fd1945c",
+      "initial": "e7692f190b638a4b73641a565058916ca852dd594f44b55d48ade864fe77fd33",
+      "priming": {
+        "after": "6d84492b1896d5bd1b5b4d759b94ed81415019416cfde268fb12e666abee328d",
+        "before": "b633d032c665f7d519477cea061b6650a6a02b773d35f76b0895aa154a36d128",
+        "first_id": 104,
+        "mean_cosine": [
+          -0.00018422584640872188,
+          0.07732725272259501,
+          0.15365986292584735,
+          0.22794302436466496,
+          0.2994100938062044,
+          0.36742525123066117,
+          0.4314983904697782,
+          0.49128840190560963,
+          0.5465965724928435,
+          0.5973525695481693,
+          0.6435957382552463,
+          0.6854542177034574,
+          0.7231239437962889
+        ],
+        "rate": 0.06,
+        "rows": 30418,
+        "steps": 12,
+        "target": "429fde90949db1893c028d2f7334a86c6cb144522cc7457cc5c7bb1767f3c098"
+      },
+      "rng": "425bb13439f358e79f2032861eaaf252e44364e233e26a3b333203721adb640d",
+      "steps": 5082,
+      "trace": "6f832005fd81e6522969ac201d04ac164eb173eddc90a86e9620f7dce7642d74"
+    },
+    "521-prime": {
+      "binding": "fa7d2db5074514db1ee0c0b95d43cef79b5339978fa4faa08595039453e1a5dd",
+      "charged_s": 1121.6295340480028,
+      "endpoint": "b876f44f9a9bf841c03f017a4995cb7ecc9067e74b141d6249860d7c39f82d99",
+      "history": "b040c09634fad9fe811ff1eb90753d3bd584c36aa79e4cd9841763ed175b7b2b",
+      "initial": "0101426eefe2749760294fbf04231b248333ba4d6aaaa5574bddf4498e6574a3",
+      "priming": {
+        "after": "85ffa8b489ca71bdc74422295f5e063117499069b9637d90779ff8070f0eac5c",
+        "before": "b58e2316d4dfe752e4fee6a788ebbee8d045f8f586e05fc50e3553155771baf1",
+        "first_id": 104,
+        "mean_cosine": [
+          0.0002342996753464611,
+          0.07776369212014145,
+          0.15410876505310298,
+          0.22839847067251604,
+          0.2998660409156701,
+          0.3678758653618424,
+          0.43193833505945084,
+          0.49171305753501793,
+          0.5470021689306138,
+          0.5977362390707776,
+          0.643955499178732,
+          0.6857889094596643,
+          0.7234331208797858
+        ],
+        "rate": 0.06,
+        "rows": 30418,
+        "steps": 12,
+        "target": "429fde90949db1893c028d2f7334a86c6cb144522cc7457cc5c7bb1767f3c098"
+      },
+      "rng": "8caac8ce78f5ead142b2cb9ba01315319e32fe6729bae42c6e80778553f4cca1",
+      "steps": 5082,
+      "trace": "36921bda9a5652426bcb6f5259a67233dee90cac7c0034bf0b24f2894805831e"
+    }
+  },
+  "nominee": "unchanged seed201",
+  "original_test_opened": false,
+  "parent_freeze": "39ee9553a4c8c1fe9592e0542aa49afd9e9035e53d0799db3d5b7cb4b49eee08",
+  "parent_receipt": "40dcdc328d4c9b16bb904276ca50fdb1411b9f065da16e5ca8903bf9f784e7d2",
+  "protocol": "7325816fd3b85b58c963db764bf154c45079937760ecf97ed8175a731ded6753"
+}

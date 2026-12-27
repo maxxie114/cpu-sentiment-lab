@@ -1,0 +1,56 @@
+{
+  "audit": "f0e61fc38116e47e1ed2c7c7cae3e632583f72c160f31bc64e571c177d61d7fb",
+  "counts": {
+    "000": 119,
+    "010": 3,
+    "013": 1,
+    "024": 1,
+    "031": 1,
+    "032": 1,
+    "044": 2,
+    "100": 2,
+    "111": 2,
+    "112": 1,
+    "122": 1,
+    "124": 1,
+    "132": 1,
+    "144": 2,
+    "200": 3,
+    "222": 1,
+    "233": 2,
+    "241": 1,
+    "244": 2,
+    "300": 1,
+    "322": 1,
+    "333": 3,
+    "344": 3,
+    "402": 1,
+    "411": 1,
+    "420": 1,
+    "422": 1,
+    "423": 1,
+    "424": 1,
+    "433": 1,
+    "434": 1,
+    "441": 1,
+    "444": 708
+  },
+  "order": [
+    "base",
+    "leading",
+    "full"
+  ],
+  "scope": "Post hoc. Counts of correct parents by method on reused SST development sentences. No routing or extra model pass.",
+  "summary": {
+    "all_base_right": 717,
+    "all_base_wrong": 128,
+    "all_correct": 708,
+    "all_wrong": 119,
+    "n": 872,
+    "totals": {
+      "base": 2920,
+      "full": 2930,
+      "leading": 2932
+    }
+  }
+}

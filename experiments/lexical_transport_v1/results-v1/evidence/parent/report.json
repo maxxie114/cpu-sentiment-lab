@@ -1,0 +1,117 @@
+{
+  "caveat": "Adaptive reused dev; four correlated pairs share one seed201 starting model; not independent validation.",
+  "freeze_sha256": "cf19e88b8bddef919e9cbb70838b33e93ea5e7a064074f1a906d35d61b7a303b",
+  "independent_evaluation_nominee": "unchanged seed201",
+  "original_test_opened": false,
+  "paired": [
+    {
+      "corrected": 4,
+      "l2sp_minus_sham": 0.0045871559633027525,
+      "newly_wrong": 0,
+      "seed": 461,
+      "source": "old"
+    },
+    {
+      "corrected": 1,
+      "l2sp_minus_sham": 0.0011467889908256881,
+      "newly_wrong": 0,
+      "seed": 461,
+      "source": "broad"
+    },
+    {
+      "corrected": 3,
+      "l2sp_minus_sham": 0.0022935779816513763,
+      "newly_wrong": 1,
+      "seed": 467,
+      "source": "old"
+    },
+    {
+      "corrected": 4,
+      "l2sp_minus_sham": 0.0045871559633027525,
+      "newly_wrong": 0,
+      "seed": 467,
+      "source": "broad"
+    }
+  ],
+  "paired_group_bootstrap_95": [
+    0.0008600917431192661,
+    0.006020642201834863
+  ],
+  "primary": "mean paired l2sp-minus-sham binary accuracy across four source/seed pairs",
+  "primary_mean_l2sp_minus_sham": 0.0031536697247706424,
+  "results": {
+    "broad-l2sp-461": {
+      "accuracy": 0.838302752293578,
+      "correct": 731,
+      "cross_entropy": 0.5594146251678467,
+      "dev_rows_sha256": "afdac0539efed194fef3b65cd6e9f62e1b1f2227f92f63bbe4f6ee839bc89b7f",
+      "model_sha256": "f5ca46e0e1279aab97915db5aa6022c13dd44f6871442260f988a99f9b168a27",
+      "n": 872,
+      "name": "broad-l2sp-461"
+    },
+    "broad-l2sp-467": {
+      "accuracy": 0.838302752293578,
+      "correct": 731,
+      "cross_entropy": 0.564324676990509,
+      "dev_rows_sha256": "afdac0539efed194fef3b65cd6e9f62e1b1f2227f92f63bbe4f6ee839bc89b7f",
+      "model_sha256": "db465d6245b6d768841723aa50b20dd2d7e1160fb5c38b654994e3982100cec5",
+      "n": 872,
+      "name": "broad-l2sp-467"
+    },
+    "broad-sham-461": {
+      "accuracy": 0.8371559633027523,
+      "correct": 730,
+      "cross_entropy": 0.5590627193450928,
+      "dev_rows_sha256": "afdac0539efed194fef3b65cd6e9f62e1b1f2227f92f63bbe4f6ee839bc89b7f",
+      "model_sha256": "c617b9f51dc13e3f64b0a31257fa02c5cf9014d093bff6c5eef039c2ba189039",
+      "n": 872,
+      "name": "broad-sham-461"
+    },
+    "broad-sham-467": {
+      "accuracy": 0.8337155963302753,
+      "correct": 727,
+      "cross_entropy": 0.5643487572669983,
+      "dev_rows_sha256": "afdac0539efed194fef3b65cd6e9f62e1b1f2227f92f63bbe4f6ee839bc89b7f",
+      "model_sha256": "753848c3d97e1810dbe2fbe221c01f1ae68f970ed036ce0774117d1a06e1ed18",
+      "n": 872,
+      "name": "broad-sham-467"
+    },
+    "old-l2sp-461": {
+      "accuracy": 0.8337155963302753,
+      "correct": 727,
+      "cross_entropy": 0.5686198472976685,
+      "dev_rows_sha256": "afdac0539efed194fef3b65cd6e9f62e1b1f2227f92f63bbe4f6ee839bc89b7f",
+      "model_sha256": "573582a9d01f1dd3465937e51277601bd64b17d65168233bcd93618f011997f7",
+      "n": 872,
+      "name": "old-l2sp-461"
+    },
+    "old-l2sp-467": {
+      "accuracy": 0.838302752293578,
+      "correct": 731,
+      "cross_entropy": 0.5728062391281128,
+      "dev_rows_sha256": "afdac0539efed194fef3b65cd6e9f62e1b1f2227f92f63bbe4f6ee839bc89b7f",
+      "model_sha256": "633323fd4e5de2391cf3b31ce2fc3ae2de2731e5604a480cd47698bdc10eeea6",
+      "n": 872,
+      "name": "old-l2sp-467"
+    },
+    "old-sham-461": {
+      "accuracy": 0.8291284403669725,
+      "correct": 723,
+      "cross_entropy": 0.5684244632720947,
+      "dev_rows_sha256": "afdac0539efed194fef3b65cd6e9f62e1b1f2227f92f63bbe4f6ee839bc89b7f",
+      "model_sha256": "4bcb0af551f7b34f4e0ca9ef4b82d28984633e6b1f73931a54aaf8ee4e188785",
+      "n": 872,
+      "name": "old-sham-461"
+    },
+    "old-sham-467": {
+      "accuracy": 0.8360091743119266,
+      "correct": 729,
+      "cross_entropy": 0.5719547271728516,
+      "dev_rows_sha256": "afdac0539efed194fef3b65cd6e9f62e1b1f2227f92f63bbe4f6ee839bc89b7f",
+      "model_sha256": "6f72f80c4d3b9564477ae59ecf5ba80a92ceb409426bd68ce013636b21c54f75",
+      "n": 872,
+      "name": "old-sham-467"
+    }
+  },
+  "split": "original repeatedly reused SST dev"
+}

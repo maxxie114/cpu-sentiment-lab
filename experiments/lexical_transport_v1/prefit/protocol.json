@@ -1,0 +1,108 @@
+{
+  "alpha": 0.5,
+  "architecture": {
+    "dropout": 0.12,
+    "heads": 4,
+    "layers": 3,
+    "max_len": 64,
+    "vocab_size": 30522,
+    "width": 256
+  },
+  "cache": "c91b02b08f41fad26327bc4293764f7fddb6d313b93cef4c0b67bb304fea0d5a",
+  "contrasts": [
+    "full_minus_base",
+    "full_minus_leading",
+    "leading_minus_base"
+  ],
+  "controls": [
+    "old-l2sp-461",
+    "broad-l2sp-461",
+    "old-l2sp-467",
+    "broad-l2sp-467"
+  ],
+  "divisor": 1024,
+  "draws": 20000,
+  "endpoints": [
+    "old-l2sp-461-leading",
+    "old-l2sp-461-full",
+    "broad-l2sp-461-leading",
+    "broad-l2sp-461-full",
+    "old-l2sp-467-leading",
+    "old-l2sp-467-full",
+    "broad-l2sp-467-leading",
+    "broad-l2sp-467-full"
+  ],
+  "evaluator": "04eb318d0c8535d643280fe0f773fd07ba31dcf6c1ccf3cbf775b56cec7ccb9a",
+  "first_id": 104,
+  "fit_cap_s": 360,
+  "input_digest": "37f0ba260ddf9de6945fa76fa6c4bf1298a2783ce1d751c0ae670985f36ad4a8",
+  "name": "sst-lexical-transport-v1",
+  "nominee": "unchanged seed201",
+  "ordered_rows": "afdac0539efed194fef3b65cd6e9f62e1b1f2227f92f63bbe4f6ee839bc89b7f",
+  "original_test_opened": false,
+  "parent": "cf19e88b8bddef919e9cbb70838b33e93ea5e7a064074f1a906d35d61b7a303b",
+  "parent_marker": "2df46c5d5cc879fab519c50e3b4702e606c4156b0566196aa3b308df1f4c841e",
+  "parent_protocol": "7a4a04d28e2d1c830746a6ce47f48756b3245c5d23faa5309dd8078e2f5d7920",
+  "parent_report": "6850f66248e53ead27c069faef0510b8f5cf836fe0cfc9efb1f6a54af65373bc",
+  "primary": "full_minus_base",
+  "prior": {
+    "broad-l2sp-461": {
+      "config": "3408a61a456f2c54ab57f19bedf72be0668098bab13117a51e69e76b64d222c9",
+      "model": "f5ca46e0e1279aab97915db5aa6022c13dd44f6871442260f988a99f9b168a27",
+      "prediction": "28ad123ca5375715dc324e81ac1ae6ed7bacf8101febe140795024928b66f19c"
+    },
+    "broad-l2sp-467": {
+      "config": "4a74b22f4b40e1ff56de5de3cd22210c35a8cc9dc09a395669af173cf0706a70",
+      "model": "db465d6245b6d768841723aa50b20dd2d7e1160fb5c38b654994e3982100cec5",
+      "prediction": "505ec97f1857acb986b88bad54af6b2fc654057d5822b1e0b5aaa60210598e4a"
+    },
+    "old-l2sp-461": {
+      "config": "cb4eb75a76aa6932f2423e0e6de901d167c4fe69ff9ca0a53a47d02071170edc",
+      "model": "573582a9d01f1dd3465937e51277601bd64b17d65168233bcd93618f011997f7",
+      "prediction": "d690e74f6b7a2f4424513fc49320ba80ab95e15695e58931cb626cb6673083a8"
+    },
+    "old-l2sp-467": {
+      "config": "1f1782e30ebde29e6119aaf5d4c3d092422a6d6c7b4496aedeae06168fe258e1",
+      "model": "633323fd4e5de2391cf3b31ce2fc3ae2de2731e5604a480cd47698bdc10eeea6",
+      "prediction": "46a0bfc8eb14530ce859a0717cc639a16cfe61fa83f4cf54562dc94434338f43"
+    }
+  },
+  "readout": "2c9992278ecf50838f034327806b11e006e2584587e811677f92b6c265f3d584",
+  "rng": 20270102,
+  "root_count": 6047,
+  "runtime": {
+    "cpu": "Intel(R) Xeon(R) Processor @ 2.90GHz",
+    "env": {
+      "MKL_NUM_THREADS": "2",
+      "NUMEXPR_NUM_THREADS": "2",
+      "OMP_NUM_THREADS": "2",
+      "OPENBLAS_NUM_THREADS": "2"
+    },
+    "kernel": "6.18.67",
+    "machine": "x86_64",
+    "numpy_build": "5fffb35eb220f733b8a1e23c4159825c746bd0b0664a11e5efca8a95e16596fa",
+    "packages": {
+      "numpy": "2.0.2",
+      "pyarrow": "19.0.1",
+      "safetensors": "0.5.3",
+      "scikit-learn": "1.6.1",
+      "scipy": "1.13.1",
+      "tokenizers": "0.21.0",
+      "torch": "2.5.1+cpu",
+      "transformers": "4.48.3"
+    },
+    "python": "3.9.25",
+    "torch_build": "ece527338e8b75c5f451a57d5f188b56ebd6a6a3a60075ee1a5c467823127ec0"
+  },
+  "scope": "Reused development; four correlated descendants of seed201.",
+  "source": {
+    "DESIGN.md": "f10800d6d6bf20877af647226e7980afcf0b9e9aa1f7647a9ede6e6821d2ea2c",
+    "directions.py": "0b32d304cb329fd933d38d950f114a5d417665767cdce75207d0399735f739b8",
+    "paired_transport.py": "d02678627fbc056a0d57908fcb6b4e62edd1923aedf5bf11926bae8e74671ae0",
+    "readout.json": "2c9992278ecf50838f034327806b11e006e2584587e811677f92b6c265f3d584",
+    "test_transport.py": "73d0e1e15aa66b0e07a9f16405babb9add5c4a80595511a868f07d43b5ed040c",
+    "transport_study.py": "db1b26132c0cfe4f1e88954391d95be0b9ae2fc41f573d034126b1d0878edc18"
+  },
+  "teacher": "7c3919835e442510166d267fe7cbe847e0c51cd26d9ba07b89a57b952b49b8aa",
+  "trained_parameter": "tokens.weight"
+}

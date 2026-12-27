@@ -1,0 +1,207 @@
+{
+  "contrasts": {
+    "full_minus_base": {
+      "interval": [
+        -0.0045871559633027525,
+        0.010607798165137615
+      ],
+      "mean": 0.0028669724770642203,
+      "mean_ce_change": -0.011334270238876343,
+      "pairs": [
+        {
+          "ce_change": -0.011042594909667969,
+          "difference": 0.008027522935779817,
+          "fixed": 11,
+          "lost": 4,
+          "parent": "old-l2sp-461"
+        },
+        {
+          "ce_change": -0.011245131492614746,
+          "difference": 0.0,
+          "fixed": 8,
+          "lost": 8,
+          "parent": "broad-l2sp-461"
+        },
+        {
+          "ce_change": -0.012191414833068848,
+          "difference": 0.0022935779816513763,
+          "fixed": 10,
+          "lost": 8,
+          "parent": "old-l2sp-467"
+        },
+        {
+          "ce_change": -0.010857939720153809,
+          "difference": 0.0011467889908256881,
+          "fixed": 10,
+          "lost": 9,
+          "parent": "broad-l2sp-467"
+        }
+      ],
+      "sample_sd": 0.003565511870446795
+    },
+    "full_minus_leading": {
+      "interval": [
+        -0.0045871559633027525,
+        0.0034403669724770644
+      ],
+      "mean": -0.0005733944954128441,
+      "mean_ce_change": 0.0007200837135314941,
+      "pairs": [
+        {
+          "ce_change": 0.0005009174346923828,
+          "difference": 0.0,
+          "fixed": 5,
+          "lost": 5,
+          "parent": "old-l2sp-461"
+        },
+        {
+          "ce_change": 0.00020265579223632812,
+          "difference": 0.0034403669724770644,
+          "fixed": 5,
+          "lost": 2,
+          "parent": "broad-l2sp-461"
+        },
+        {
+          "ce_change": 0.000964045524597168,
+          "difference": -0.0034403669724770644,
+          "fixed": 1,
+          "lost": 4,
+          "parent": "old-l2sp-467"
+        },
+        {
+          "ce_change": 0.0012127161026000977,
+          "difference": -0.0022935779816513763,
+          "fixed": 2,
+          "lost": 4,
+          "parent": "broad-l2sp-467"
+        }
+      ],
+      "sample_sd": 0.0030341184759915033
+    },
+    "leading_minus_base": {
+      "interval": [
+        -0.0037270642201834864,
+        0.010894495412844037
+      ],
+      "mean": 0.0034403669724770644,
+      "mean_ce_change": -0.012054353952407837,
+      "pairs": [
+        {
+          "ce_change": -0.011543512344360352,
+          "difference": 0.008027522935779817,
+          "fixed": 12,
+          "lost": 5,
+          "parent": "old-l2sp-461"
+        },
+        {
+          "ce_change": -0.011447787284851074,
+          "difference": -0.0034403669724770644,
+          "fixed": 6,
+          "lost": 9,
+          "parent": "broad-l2sp-461"
+        },
+        {
+          "ce_change": -0.013155460357666016,
+          "difference": 0.005733944954128441,
+          "fixed": 11,
+          "lost": 6,
+          "parent": "old-l2sp-467"
+        },
+        {
+          "ce_change": -0.012070655822753906,
+          "difference": 0.0034403669724770644,
+          "fixed": 12,
+          "lost": 9,
+          "parent": "broad-l2sp-467"
+        }
+      ],
+      "sample_sd": 0.00495469472355341
+    }
+  },
+  "cpu_s": 19.503194635,
+  "draws": 20000,
+  "endpoints": {
+    "broad-l2sp-461-base": {
+      "accuracy": 0.838302752293578,
+      "correct": 731,
+      "cross_entropy": 0.5594146251678467,
+      "n": 872
+    },
+    "broad-l2sp-461-full": {
+      "accuracy": 0.838302752293578,
+      "correct": 731,
+      "cross_entropy": 0.5481694936752319,
+      "n": 872
+    },
+    "broad-l2sp-461-leading": {
+      "accuracy": 0.8348623853211009,
+      "correct": 728,
+      "cross_entropy": 0.5479668378829956,
+      "n": 872
+    },
+    "broad-l2sp-467-base": {
+      "accuracy": 0.838302752293578,
+      "correct": 731,
+      "cross_entropy": 0.564324676990509,
+      "n": 872
+    },
+    "broad-l2sp-467-full": {
+      "accuracy": 0.8394495412844036,
+      "correct": 732,
+      "cross_entropy": 0.5534667372703552,
+      "n": 872
+    },
+    "broad-l2sp-467-leading": {
+      "accuracy": 0.841743119266055,
+      "correct": 734,
+      "cross_entropy": 0.5522540211677551,
+      "n": 872
+    },
+    "old-l2sp-461-base": {
+      "accuracy": 0.8337155963302753,
+      "correct": 727,
+      "cross_entropy": 0.5686198472976685,
+      "n": 872
+    },
+    "old-l2sp-461-full": {
+      "accuracy": 0.841743119266055,
+      "correct": 734,
+      "cross_entropy": 0.5575772523880005,
+      "n": 872
+    },
+    "old-l2sp-461-leading": {
+      "accuracy": 0.841743119266055,
+      "correct": 734,
+      "cross_entropy": 0.5570763349533081,
+      "n": 872
+    },
+    "old-l2sp-467-base": {
+      "accuracy": 0.838302752293578,
+      "correct": 731,
+      "cross_entropy": 0.5728062391281128,
+      "n": 872
+    },
+    "old-l2sp-467-full": {
+      "accuracy": 0.8405963302752294,
+      "correct": 733,
+      "cross_entropy": 0.560614824295044,
+      "n": 872
+    },
+    "old-l2sp-467-leading": {
+      "accuracy": 0.8440366972477065,
+      "correct": 736,
+      "cross_entropy": 0.5596507787704468,
+      "n": 872
+    }
+  },
+  "freeze": "c2beed90a2d4eee08508c43b09a2b51d816382c9581185c9bce469a3229bad02",
+  "n": 872,
+  "nominee": "unchanged seed201",
+  "original_test_opened": false,
+  "parent_report": "6850f66248e53ead27c069faef0510b8f5cf836fe0cfc9efb1f6a54af65373bc",
+  "primary": "full_minus_base",
+  "protocol": "22e54a5d6e9fc667f9f08756a714b9b4529bd701a90e792859f11a3c5026052f",
+  "rng": 20270102,
+  "scope": "Repeatedly reused SST dev; four correlated continuations of seed201, not independent evidence.",
+  "wall_s": 11.007203118999314
+}
