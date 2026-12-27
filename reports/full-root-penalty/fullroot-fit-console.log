@@ -1,0 +1,40 @@
+start old-sham-461 resume_step 0 total_updates 126
+checkpoint old-sham-461 42 / 126 wall_seconds 31.4 cpu_seconds 31.4
+checkpoint old-sham-461 84 / 126 wall_seconds 61.6 cpu_seconds 61.5
+checkpoint old-sham-461 126 / 126 wall_seconds 91.7 cpu_seconds 91.6
+complete old-sham-461 final_penalty 0.01696877 wall_seconds 92.8
+start old-l2sp-461 resume_step 0 total_updates 126
+checkpoint old-l2sp-461 42 / 126 wall_seconds 29.8 cpu_seconds 29.8
+checkpoint old-l2sp-461 84 / 126 wall_seconds 59.5 cpu_seconds 59.2
+checkpoint old-l2sp-461 126 / 126 wall_seconds 87.6 cpu_seconds 87.3
+complete old-l2sp-461 final_penalty 0.00535824 wall_seconds 88.6
+start broad-sham-461 resume_step 0 total_updates 126
+checkpoint broad-sham-461 42 / 126 wall_seconds 30.3 cpu_seconds 30.3
+checkpoint broad-sham-461 84 / 126 wall_seconds 60.4 cpu_seconds 60.3
+checkpoint broad-sham-461 126 / 126 wall_seconds 90.8 cpu_seconds 90.7
+complete broad-sham-461 final_penalty 0.01323559 wall_seconds 91.8
+start broad-l2sp-461 resume_step 0 total_updates 126
+checkpoint broad-l2sp-461 42 / 126 wall_seconds 31.0 cpu_seconds 30.9
+checkpoint broad-l2sp-461 84 / 126 wall_seconds 62.1 cpu_seconds 62.0
+checkpoint broad-l2sp-461 126 / 126 wall_seconds 91.7 cpu_seconds 91.6
+complete broad-l2sp-461 final_penalty 0.00433239 wall_seconds 92.8
+start old-sham-467 resume_step 0 total_updates 126
+checkpoint old-sham-467 42 / 126 wall_seconds 30.9 cpu_seconds 30.8
+checkpoint old-sham-467 84 / 126 wall_seconds 62.1 cpu_seconds 61.8
+checkpoint old-sham-467 126 / 126 wall_seconds 96.1 cpu_seconds 95.1
+complete old-sham-467 final_penalty 0.01684296 wall_seconds 97.1
+start old-l2sp-467 resume_step 0 total_updates 126
+checkpoint old-l2sp-467 42 / 126 wall_seconds 31.3 cpu_seconds 30.5
+checkpoint old-l2sp-467 84 / 126 wall_seconds 61.6 cpu_seconds 60.5
+checkpoint old-l2sp-467 126 / 126 wall_seconds 91.7 cpu_seconds 90.6
+complete old-l2sp-467 final_penalty 0.00534453 wall_seconds 92.7
+start broad-sham-467 resume_step 0 total_updates 126
+checkpoint broad-sham-467 42 / 126 wall_seconds 29.5 cpu_seconds 29.5
+checkpoint broad-sham-467 84 / 126 wall_seconds 58.4 cpu_seconds 58.3
+checkpoint broad-sham-467 126 / 126 wall_seconds 87.9 cpu_seconds 87.7
+complete broad-sham-467 final_penalty 0.01409459 wall_seconds 88.9
+start broad-l2sp-467 resume_step 0 total_updates 126
+checkpoint broad-l2sp-467 42 / 126 wall_seconds 30.8 cpu_seconds 30.5
+checkpoint broad-l2sp-467 84 / 126 wall_seconds 60.2 cpu_seconds 59.7
+checkpoint broad-l2sp-467 126 / 126 wall_seconds 90.3 cpu_seconds 89.7
+complete broad-l2sp-467 final_penalty 0.0046569 wall_seconds 91.4
