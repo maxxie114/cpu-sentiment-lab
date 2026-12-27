@@ -1,0 +1,251 @@
+{
+  "absent_occurrences": 471,
+  "absent_types": 440,
+  "audit": "bd5eec4e2d392002ce7a0d199d35a703c1224fa04b77634056c8b0f439210474",
+  "axes": "Rows: number of correct replay seeds 0..3. Columns: number of correct type-context seeds 0..3.",
+  "groups": {
+    "covered": {
+      "17_to_32": {
+        "joint": [
+          [
+            30,
+            6,
+            1,
+            0
+          ],
+          [
+            4,
+            8,
+            5,
+            3
+          ],
+          [
+            4,
+            6,
+            11,
+            9
+          ],
+          [
+            0,
+            2,
+            15,
+            197
+          ]
+        ],
+        "n": 301
+      },
+      "33_to_64": {
+        "joint": [
+          [
+            17,
+            2,
+            0,
+            0
+          ],
+          [
+            0,
+            3,
+            2,
+            0
+          ],
+          [
+            0,
+            1,
+            3,
+            6
+          ],
+          [
+            0,
+            0,
+            0,
+            58
+          ]
+        ],
+        "n": 92
+      },
+      "up_to_16": {
+        "joint": [
+          [
+            4,
+            4,
+            2,
+            0
+          ],
+          [
+            1,
+            5,
+            0,
+            1
+          ],
+          [
+            0,
+            2,
+            5,
+            6
+          ],
+          [
+            0,
+            1,
+            6,
+            130
+          ]
+        ],
+        "n": 167
+      }
+    },
+    "missing": {
+      "17_to_32": {
+        "joint": [
+          [
+            12,
+            1,
+            0,
+            0
+          ],
+          [
+            6,
+            3,
+            4,
+            1
+          ],
+          [
+            0,
+            7,
+            6,
+            4
+          ],
+          [
+            1,
+            1,
+            4,
+            110
+          ]
+        ],
+        "n": 160
+      },
+      "33_to_64": {
+        "joint": [
+          [
+            17,
+            6,
+            1,
+            2
+          ],
+          [
+            6,
+            4,
+            2,
+            0
+          ],
+          [
+            1,
+            5,
+            6,
+            6
+          ],
+          [
+            0,
+            2,
+            4,
+            61
+          ]
+        ],
+        "n": 123
+      },
+      "up_to_16": {
+        "joint": [
+          [
+            3,
+            1,
+            0,
+            0
+          ],
+          [
+            1,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            1,
+            20
+          ]
+        ],
+        "n": 29
+      }
+    }
+  },
+  "manifest": "c91b02b08f41fad26327bc4293764f7fddb6d313b93cef4c0b67bb304fea0d5a",
+  "n": 872,
+  "report": "b0affbaeb2216053441614107a38d523e3d151e9c6f50cbb1d814721eeb7436c",
+  "roster_rows": 66215,
+  "scope": "Additional descriptive check on reused dev. Missing in training contexts does not mean out of vocabulary or prove causality.",
+  "summary": {
+    "covered": {
+      "all_six_wrong": 51,
+      "by_length": {
+        "17_to_32": {
+          "context": 0.7895902547065338,
+          "n": 301,
+          "replay": 0.7995570321151716
+        },
+        "33_to_64": {
+          "context": 0.7536231884057971,
+          "n": 92,
+          "replay": 0.7210144927536232
+        },
+        "up_to_16": {
+          "context": 0.8962075848303394,
+          "n": 167,
+          "replay": 0.8862275449101796
+        }
+      },
+      "context": 0.8154761904761905,
+      "context_correct": 1370,
+      "n": 560,
+      "replay": 0.8125,
+      "replay_correct": 1365,
+      "standardized": {
+        "context": 0.8046866738001204,
+        "replay": 0.7996725992540348
+      }
+    },
+    "missing": {
+      "all_six_wrong": 32,
+      "by_length": {
+        "17_to_32": {
+          "context": 0.8020833333333334,
+          "n": 160,
+          "replay": 0.825
+        },
+        "33_to_64": {
+          "context": 0.6775067750677507,
+          "n": 123,
+          "replay": 0.6747967479674797
+        },
+        "up_to_16": {
+          "context": 0.7816091954022989,
+          "n": 29,
+          "replay": 0.7931034482758621
+        }
+      },
+      "context": 0.7510683760683761,
+      "context_correct": 703,
+      "n": 312,
+      "replay": 0.7628205128205128,
+      "replay_correct": 714,
+      "standardized": {
+        "context": 0.766765797712252,
+        "replay": 0.7807965328842628
+      }
+    }
+  }
+}
