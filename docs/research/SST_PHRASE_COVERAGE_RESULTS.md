@@ -1,0 +1,25 @@
+# Broader human-labeled training-phrase coverage: exploratory outcome
+
+## Primary result
+The broader-source arms scored slightly above matched old-source arms on the **repeatedly reused original SST development set**:
+
+| Continuation seed | Broad-source | Old-source | Broad − old | Corrected / newly wrong |
+|---|---:|---:|---:|---:|
+| 461 | 733/872 (84.06%) | 731/872 (83.83%) | +0.23 pp | 7 / 5 |
+| 467 | 731/872 (83.83%) | 730/872 (83.72%) | +0.11 pp | 6 / 5 |
+
+The two-seed mean was **+0.17 percentage points** with a descriptive normalized-sentence grouped bootstrap 95% interval **[−0.34,+0.69] pp**. This is an adaptive, post-feasibility comparison on an extensively reused corpus, not a new held-out evaluation. Models share one base and source cohorts also differ in content, difficulty, and root breadth, so the contrast does not isolate a causal coverage mechanism. The seed-461 broad model was selected by the previously specified historical train-internal rule before dev scoring; it is an exploratory endpoint only. The independent-evaluation seed201 nominee and published v0.5 deployment recommendation remain unchanged. No original SST, IMDb, or Yelp test input or answer was opened in this study.
+
+## Feasibility, intervention, and lineage
+The predeclared 1,206-phrase exact (gold-label, WordPiece-length) match failed: **1,205/1,206**, missing one positive 61-token slot. A separately documented padding-preserving two-slot exchange also failed, 1,205/1,206 for every one of five eligible partners. Both audits and their distinct source code are preserved. No model scores were used to choose either feasibility adjustment.
+
+A *third*, explicitly post-feasibility comparison removed the same unsupported original slot from **both** cohorts. Its 1,205 slots matched exactly in human gold binary label and non-truncated WordPiece length: 603 negative and 602 positive per arm. The broader cohort draws unique phrases with 1,205 distinct designated training-root witnesses, excluding all old 1,206 selected phrase keys and all their 861 designated source-root IDs. A later audit found that 51 selected broad phrase keys nevertheless occur elsewhere within 72 old-source trees, so tree contents are not fully disjoint; see the post-run audit addendum. Neutral/conflicting normalized groups and exact-key overlaps with the known historical internal/dev/replay sets were excluded. This is not a claim that paraphrase or inaccessible test overlap was eliminated. Source selection used no teacher or model outputs. All 38 full item-length vectors and pre-forward dropout RNG traces matched within each pair.
+
+Four **new** continuations (old/broad × 461/467) were trained from the same frozen seed201 student with identical gold KL, zero-weight teacher graph, root replay and self-anchor, optimizer, update count, and paired plans. The earlier 1,206-phrase controls were not rerun or used as the paired baselines. Pinned DistilBERT train-only logits were computed twice for the new broad cohort, matching exactly; the two-pass cache took 21.54 seconds. The old teacher cache and root anchor were reused. Each arm's training/checkpoint elapsed time was 27.54–29.36 seconds; peak *cumulative process* RSS reached 1,524.64 MiB, not per-arm isolated memory. Source-pool generation, teacher compute and checkpoint storage are additional costs.
+
+The primary model remains a binary Transformer with **randomly initialized lineage**, not a pretrained DistilBERT student. It inherited pretrained SST-2 DistilBERT **teacher supervision** and a pretrained WordPiece vocabulary. One frozen bundle metadata field abbreviates this as “inherited pretrained SST2 DistilBERT”; this means inherited *supervision*, not copied teacher model weights. No inference ensemble or invented human label was used.
+
+## Verification and interpretation
+The feasibility and first test suite were pre-training; the distinct post-run integrity and provenance checks are described in the audit addendum. The local study lock was assembled after the cache existed and was not an independently protected preregistration. All four models were frozen before dev scoring; freeze SHA256 `e3cc777d2e378eb8e48496011b64aaf0020bf6727581c3bddcc51428d68d513a`. The **12 optimizer checkpoint payloads** and four final model tensor sets were verified. The local PR23-based study passed **119 offline tests**; a clean PR24 snapshot with the additive coverage source and tests passed **123 offline tests** without overwriting existing files. Independent code review found no material blocker, but metadata assertions alone cannot prove historic non-access.
+
+The original [SST paper](https://aclanthology.org/D13-1170/) describes phrase-level human labels and neutral sentiment, motivating—not proving the benefit of—this training comparison. [Zhang et al.](https://proceedings.mlr.press/v267/zhang25dt.html) discuss why overlap assessment is subtle; neither source validates a generalization claim here. A genuinely independent evaluation still needs approved source rights, independently collected human labels, contamination safeguards and blinded custody.

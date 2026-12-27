@@ -1,0 +1,12 @@
+{
+  "broad_phrase_keys_found_anywhere_in_old_source_trees": 51,
+  "distinct_broad_witness_roots": 1205,
+  "intersection_broad_vs_old_witness_root_ids": 0,
+  "intersection_selected_broad_vs_old_phrase_keys": 0,
+  "note": "Witness roots are disjoint; selected broad phrase texts can occur as other nodes in an old-source tree. Exact normalized keys only; no near-duplicate or test-overlap claim.",
+  "old_selected_source_roots": 861,
+  "old_source_trees_containing_any_broad_phrase": 72,
+  "original_test_opened": false,
+  "selected_broad_phrases": 1205,
+  "stage": "post-fit, post-freeze, post-dev; descriptive and model-free"
+}

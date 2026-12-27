@@ -1,0 +1,31 @@
+{
+  "allowed_roots": 6047,
+  "deficits": {
+    "1:61": 1
+  },
+  "design_sha256": "1011b35dbd0df4252a34be778a152ec029f818b4f7e0aa65925401538f5ac802",
+  "eligible_groups": 43937,
+  "eligible_roots": 5093,
+  "feasible": false,
+  "matched": 1205,
+  "model_predictions_used": false,
+  "needed": 1206,
+  "note": "Conflict checks limited to allowed train-root occurrences; dev and internal keys excluded; fixed external old controls.",
+  "old_selection_sha256": "79c423bfda8fad651e27d6bd1f5136106909dc34934e8f9071b19b3318a972e7",
+  "old_source_roots": 861,
+  "original_test_opened": false,
+  "pool_counters": {
+    "neutral_or_conflicting_groups": 56295,
+    "old_source_roots_only": 6220,
+    "unmatched_length_or_label": 968
+  },
+  "pool_unique_groups": 107420,
+  "root_counters": {
+    "ambiguous_roots": 20,
+    "excluded_occurrences": 10865,
+    "held_roots": 2485,
+    "matched_roots": 8544
+  },
+  "seconds": 29.85,
+  "selection_code_sha256": "85f58b03161ac86de3538a0bfdd7c9129f0ce015568fb496d6c88976bfb061f5"
+}

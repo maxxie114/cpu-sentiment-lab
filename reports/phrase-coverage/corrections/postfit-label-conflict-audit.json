@@ -1,0 +1,21 @@
+{
+  "cohorts": {
+    "broad1205": {
+      "single_binary_polarity": 1205
+    },
+    "old1205": {
+      "includes_neutral": 27,
+      "single_binary_polarity": 1178
+    },
+    "old1206": {
+      "includes_neutral": 27,
+      "single_binary_polarity": 1179
+    }
+  },
+  "eligible_train_trees": 6039,
+  "matched_train_trees": 8544,
+  "note": "Old cohort was filtered for conflicts only among selected triple endpoints; broad cohort was screened across eligible train-root trees. Neutral and opposing-polarity group counts are exclusive. This is a cohort-selection difference, not evidence of causation.",
+  "original_test_opened": false,
+  "scope": "exact normalized selected keys across eligible historical train-root trees only",
+  "stage": "post-fit post-freeze post-dev, model-free diagnostic"
+}

@@ -1,0 +1,93 @@
+{
+  "allowed_roots": 6047,
+  "amendment": {
+    "old_padding_sha256": {
+      "461": "95cca252807fc862a081fd27f8916122e6166750c7f11946f13fc1524bc466f4",
+      "467": "36f8f090af7411a524ee8c6680673d179f131ee01776bf12917764da6cab5ee9"
+    },
+    "partner_candidates": [
+      896,
+      845,
+      585,
+      335,
+      301
+    ],
+    "partner_slot": null,
+    "special_slot": 137,
+    "trials": [
+      {
+        "deficits": {
+          "0:61": 1
+        },
+        "feasible": false,
+        "matched": 1205,
+        "partner_length": 7,
+        "partner_slot": 896
+      },
+      {
+        "deficits": {
+          "0:61": 1
+        },
+        "feasible": false,
+        "matched": 1205,
+        "partner_length": 12,
+        "partner_slot": 845
+      },
+      {
+        "deficits": {
+          "0:61": 1
+        },
+        "feasible": false,
+        "matched": 1205,
+        "partner_length": 9,
+        "partner_slot": 585
+      },
+      {
+        "deficits": {
+          "0:61": 1
+        },
+        "feasible": false,
+        "matched": 1205,
+        "partner_length": 32,
+        "partner_slot": 335
+      },
+      {
+        "deficits": {
+          "0:61": 1
+        },
+        "feasible": false,
+        "matched": 1205,
+        "partner_length": 10,
+        "partner_slot": 301
+      }
+    ]
+  },
+  "amendment_sha256": "acce2182d37afab04ee7781b493d22e1d2c408f42dbe81a980c942a9ca12569e",
+  "deficits": {
+    "0:61": 1
+  },
+  "eligible_groups": 43937,
+  "eligible_roots": 5093,
+  "feasible": false,
+  "matched": 1205,
+  "model_predictions_used": false,
+  "needed": 1206,
+  "note": "Post-feasibility amendment; two swapped token lengths; exact padded batch maxima in both seeds.",
+  "old_selection_sha256": "79c423bfda8fad651e27d6bd1f5136106909dc34934e8f9071b19b3318a972e7",
+  "old_source_roots": 861,
+  "original_test_opened": false,
+  "pool_counters": {
+    "neutral_or_conflicting_groups": 56295,
+    "old_source_roots_only": 6220,
+    "unmatched_length_or_label": 968
+  },
+  "pool_unique_groups": 107420,
+  "root_counters": {
+    "ambiguous_roots": 20,
+    "excluded_occurrences": 10865,
+    "held_roots": 2485,
+    "matched_roots": 8544
+  },
+  "seconds": 32.004,
+  "selection_code_sha256": "45ccca418ed64f794cd5036f2fe884ac1b864774f2ceb9ee025c68bd81b7f009"
+}
