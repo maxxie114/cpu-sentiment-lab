@@ -1,0 +1,16 @@
+source and storage verified
+BEGIN 2026-12-27T09:50:32Z depth6 seed=503 segments=25
+committed 503 depth6 3220 charged_s 1664.93
+committed 503 depth6 3450 charged_s 1753.03
+committed 503 depth6 3680 charged_s 1839.16
+committed 503 depth6 3910 charged_s 1928.17
+committed 503 depth6 4140 charged_s 2012.9
+committed 503 depth6 4370 charged_s 2098.7
+committed 503 depth6 4600 charged_s 2188.75
+committed 503 depth6 4830 charged_s 2285.57
+committed 503 depth6 4893 charged_s 2311.87
+committed 503 depth6 4956 charged_s 2340.01
+committed 503 depth6 5019 charged_s 2366.27
+committed 503 depth6 5082 charged_s 2394.47
+END 2026-12-27T10:04:52Z depth6 seed=503
+e62d0eea8e04cc3da41f233f581e4ff5e5482807fd60d22ee4b4d82b55aee4b6  depth-run-v1/arms/503-depth6/done.json
