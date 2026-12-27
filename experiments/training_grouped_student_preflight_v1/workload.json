@@ -1,0 +1,12 @@
+{
+  "inner_max": 1064,
+  "inner_min": 915,
+  "margin_4k_bytes": 4300800,
+  "movable_floor": 52368,
+  "padded": 99700056,
+  "padding_share": 0.15427321324674081,
+  "positions": 84319008,
+  "teacher_fit_rows": 1059360,
+  "teacher_queries": 264840,
+  "scaled_student_seconds": 1505.1382240462408
+}
