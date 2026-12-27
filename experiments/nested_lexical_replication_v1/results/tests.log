@@ -1,0 +1,40 @@
+4 training folds only. 24 standalone models, 29,232 new decisions.
+{'teacher_seconds': 101.97633796599257, 'teacher_cpu_s': 198.25169624399993, 'teacher_peak_mib': 625.42, 'targets': 227770, 'max_logit_error': 2.3803812654321632e-06, 'steps': 28536, 'states': 24, 'bytes': 310274112, 'charged_s': 1288.3891451960153, 'max_arm_s': 65.07173707100446, 'training_s': 1278.5908965430135, 'cpu_s': 2521.4116910529997, 'peak_mib': 819.63, 'closed_reservations': 72, 'min_disk_slack': 52213408}
+aligned_minus_rotated net 139 pp 1.4265 seeded [0.8415, 2.0115] convolution [0.8415, 2.0115]
+aligned_minus_uniform net 101 pp 1.0365 seeded [0.4823, 1.5805] convolution [0.4823, 1.5907]
+rotated_minus_uniform net -38 pp -0.39 seeded [-0.9031, 0.1334] convolution [-0.9031, 0.1232]
+Replication decision: True (not independent validation)
+test_all (test_replication.Records) ... ok
+test_bad_dropout (test_replication.Records) ... ok
+test_bad_midpoint (test_replication.Records) ... ok
+test_bad_patterns (test_replication.Records) ... ok
+test_bad_state (test_replication.Records) ... ok
+test_budget_carry (test_replication.Records) ... ok
+test_cross_fold (test_replication.Records) ... ok
+test_decisions (test_replication.Records) ... ok
+test_empirical (test_replication.Records) ... ok
+test_fold0 (test_replication.Records) ... ok
+test_gate (test_replication.Records) ... ok
+test_histogram_gate (test_replication.Records) ... ok
+test_inner_fit (test_replication.Records) ... ok
+test_interval (test_replication.Records) ... ok
+test_label_trace (test_replication.Records) ... ok
+test_no_effect (test_replication.Records) ... ok
+test_open_clock (test_replication.Records) ... ok
+test_paired_sign (test_replication.Records) ... ok
+test_pilot (test_replication.Records) ... ok
+test_prior_mismatch (test_replication.Records) ... ok
+test_query_double_count (test_replication.Records) ... ok
+test_rotation_assignment (test_replication.Records) ... ok
+test_storage (test_replication.Records) ... ok
+test_swap_terminal (test_replication.Records) ... ok
+test_teacher_bound (test_replication.Records) ... ok
+test_test_flag (test_replication.Records) ... ok
+test_wrong_cache (test_replication.Records) ... ok
+test_wrong_loss (test_replication.Records) ... ok
+test_wrong_start (test_replication.Records) ... ok
+
+----------------------------------------------------------------------
+Ran 29 tests in 0.086s
+
+OK
