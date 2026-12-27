@@ -1,0 +1,7 @@
+{
+  "freeze": "3c40e6d4ed1a2b565f81e28b617675e5b4d5783eb117bc6f632cc241b146ccfc",
+  "original_dev_opened": false,
+  "original_test_opened": false,
+  "protocol": "fcfa8483d10b61a1a5f4c8441092a66e14759283421f2ecf26b3860d14ac50ba",
+  "scope": "Training-only. Fixed pools are diagnostics, not standalone Transformer accuracy or release evidence."
+}

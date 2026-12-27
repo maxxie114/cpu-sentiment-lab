@@ -1,0 +1,19 @@
+{
+  "draws": 20000,
+  "freeze": "3c40e6d4ed1a2b565f81e28b617675e5b4d5783eb117bc6f632cc241b146ccfc",
+  "gate": {
+    "beats_plain": true,
+    "both": true,
+    "folds": true,
+    "loss": true,
+    "net": true,
+    "purged_positive": true
+  },
+  "intervals": 12,
+  "max_ce_error": 7.771561172376096e-16,
+  "protocol": "fcfa8483d10b61a1a5f4c8441092a66e14759283421f2ecf26b3860d14ac50ba",
+  "receipt": "0adb185b3c0cfd248c9e3e1a0b8f5cecef8a891e5815ddba65f799a012dbc68b",
+  "roots": 6047,
+  "student_decisions": 12094,
+  "unique_lexical_decisions": 21838
+}

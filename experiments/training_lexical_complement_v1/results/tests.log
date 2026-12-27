@@ -1,0 +1,33 @@
+18 fits, 21,838 unique lexical decisions, 12,094 cached student decisions; no new Transformer inference.
+{'fit_seconds': 107.79398394001328, 'cpu_s': 213.834135578, 'peak_mib': 397.33203125}
+matched_block primary (pp) 2.15809 resampled [1.74467, 2.56325] convolution [1.75294, 2.57152]
+purged primary (pp) 2.1829 resampled [1.76947, 2.58806] convolution [1.77774, 2.59633]
+Consider testing single-student transfer: True (not independent evidence)
+test_control_drift (test_lexical_results.Evidence) ... ok
+test_convolution (test_lexical_results.Evidence) ... ok
+test_coverage (test_lexical_results.Evidence) ... ok
+test_deviation (test_lexical_results.Evidence) ... ok
+test_duplicate_ledger (test_lexical_results.Evidence) ... ok
+test_feature_count (test_lexical_results.Evidence) ... ok
+test_gate (test_lexical_results.Evidence) ... ok
+test_gradient (test_lexical_results.Evidence) ... ok
+test_history (test_lexical_results.Evidence) ... ok
+test_interval (test_lexical_results.Evidence) ... ok
+test_lexical_not_doubled (test_lexical_results.Evidence) ... ok
+test_loss (test_lexical_results.Evidence) ... ok
+test_membership (test_lexical_results.Evidence) ... ok
+test_model (test_lexical_results.Evidence) ... ok
+test_no_variation (test_lexical_results.Evidence) ... ok
+test_overall_seed (test_lexical_results.Evidence) ... ok
+test_pins (test_lexical_results.Evidence) ... ok
+test_policy (test_lexical_results.Evidence) ... ok
+test_quasi (test_lexical_results.Evidence) ... ok
+test_seed_switch (test_lexical_results.Evidence) ... ok
+test_sensitivity (test_lexical_results.Evidence) ... ok
+test_sign_bound (test_lexical_results.Evidence) ... ok
+test_six_residuals (test_lexical_results.Evidence) ... ok
+
+----------------------------------------------------------------------
+Ran 23 tests in 0.053s
+
+OK
