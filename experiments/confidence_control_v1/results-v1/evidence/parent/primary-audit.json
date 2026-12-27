@@ -1,0 +1,73 @@
+{
+  "contrasts": {
+    "anneal_minus_edit": {
+      "anonymous_patterns": {
+        "++-": 1,
+        "++0": 1,
+        "+-0": 2,
+        "+0+": 7,
+        "+0-": 5,
+        "+00": 25,
+        "-+-": 2,
+        "-+0": 3,
+        "---": 2,
+        "--0": 1,
+        "-0+": 4,
+        "-0-": 5,
+        "-00": 22,
+        "0++": 8,
+        "0+-": 9,
+        "0+0": 24,
+        "0-+": 5,
+        "0--": 3,
+        "0-0": 21,
+        "00+": 18,
+        "00-": 20,
+        "000": 684
+      },
+      "unique_rows_changing": 188
+    },
+    "edit_minus_replay": {
+      "anonymous_patterns": {
+        "++0": 2,
+        "+-+": 3,
+        "+--": 2,
+        "+-0": 6,
+        "+0+": 4,
+        "+0-": 4,
+        "+00": 21,
+        "-++": 1,
+        "-+-": 3,
+        "-+0": 8,
+        "--+": 2,
+        "---": 1,
+        "--0": 2,
+        "-0+": 4,
+        "-0-": 6,
+        "-00": 20,
+        "0++": 6,
+        "0+-": 4,
+        "0+0": 22,
+        "0-+": 6,
+        "0--": 2,
+        "0-0": 24,
+        "00+": 16,
+        "00-": 20,
+        "000": 683
+      },
+      "unique_rows_changing": 189
+    }
+  },
+  "freeze_sha256": "39ee9553a4c8c1fe9592e0542aa49afd9e9035e53d0799db3d5b7cb4b49eee08",
+  "grouped_draws": 20000,
+  "max_abs_ce_difference": 8.067614809537105e-08,
+  "patterns_in_seed_order": [
+    503,
+    509,
+    521
+  ],
+  "receipt_sha256": "40dcdc328d4c9b16bb904276ca50fdb1411b9f065da16e5ca8903bf9f784e7d2",
+  "report_sha256": "504f4ff03b2f62d00c71c86697bb8661284706c36607d15b9f04e42d3116a144",
+  "scope": "Recalculation using saved private logits, not new inference or independent validation.",
+  "strict_predictions": 7848
+}

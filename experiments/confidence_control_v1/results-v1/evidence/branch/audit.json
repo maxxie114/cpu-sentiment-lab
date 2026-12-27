@@ -1,0 +1,11 @@
+{
+  "draws": 20000,
+  "freeze": "e0b79f49aa7731fe75afed3360aae9defdfd5b422f0273d01690fc474cf76295",
+  "new_predictions": 7848,
+  "pairs_verified": 9,
+  "parent_predictions": 2616,
+  "receipt": "af50c6a0fc45dd15840c9f5d933ae75f5d8d4b2befe9fd8c307c745844011ed6",
+  "report": "85514bf1645ce67b9f30b5a12edebed8f95189a093c6fc07ae97b459171309ce",
+  "scope": "Arithmetic audit only, no new inference.",
+  "verified_predictions": 10464
+}

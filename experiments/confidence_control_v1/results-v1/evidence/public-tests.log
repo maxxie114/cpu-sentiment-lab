@@ -1,0 +1,18 @@
+Verified public locks, 12 summaries, 9 pairs, and conditional quantiles from anonymous counts.
+aligned_minus_rotated +0.0382 pp
+aligned_minus_capped +0.0765 pp
+capped_minus_replay +0.2676 pp
+Exact replay of the seeded Monte Carlo draws and model inference require private evidence.
+test_bad_mass_and_types (test_verify_confidence.AggregateChecks) ... ok
+test_balanced_within_row (test_verify_confidence.AggregateChecks) ... ok
+test_changed_checkpoint (test_verify_confidence.AggregateChecks) ... ok
+test_entire_public_record (test_verify_confidence.AggregateChecks) ... ok
+test_fully_enumerated_small_examples (test_verify_confidence.AggregateChecks) ... ok
+test_no_changes (test_verify_confidence.AggregateChecks) ... ok
+test_sign_reversal (test_verify_confidence.AggregateChecks) ... ok
+test_swapped_control (test_verify_confidence.AggregateChecks) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 1.870s
+
+OK
