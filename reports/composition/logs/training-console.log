@@ -1,0 +1,89 @@
+=== STAGE fit ===
+swapped 449 batch 16 / 64
+swapped 449 batch 32 / 64
+swapped 449 batch 48 / 64
+swapped 449 batch 64 / 64
+complete swapped 449 internal 0.9282407407407407
+true 449 batch 16 / 64
+true 449 batch 32 / 64
+true 449 batch 48 / 64
+true 449 batch 64 / 64
+complete true 449 internal 0.9282407407407407
+swapped 457 batch 16 / 64
+swapped 457 batch 32 / 64
+swapped 457 batch 48 / 64
+swapped 457 batch 64 / 64
+complete swapped 457 internal 0.9293981481481481
+true 457 batch 16 / 64
+true 457 batch 32 / 64
+true 457 batch 48 / 64
+true 457 batch 64 / 64
+complete true 457 internal 0.9282407407407407
+=== STAGE freeze ===
+freeze c97c030c981bd1ac7c8041d3a466252a8dc9c381678b0236f046806b99604523 nominee 457
+=== STAGE dev ===
+{
+  "freeze_sha256": "c97c030c981bd1ac7c8041d3a466252a8dc9c381678b0236f046806b99604523",
+  "adaptive_after_prior_dev": true,
+  "split": "original repeatedly reused SST development",
+  "primary": "binary accuracy",
+  "results": {
+    "swapped-449": {
+      "name": "swapped-449",
+      "n": 872,
+      "correct": 726,
+      "accuracy": 0.8325688242912292,
+      "cross_entropy": 0.5470650792121887,
+      "model_sha256": "8cbc359d633ceb60fb527a8f8c70d7d3985b5c3645a1483649ba352b0ba0cd90",
+      "dev_rows_sha256": "afdac0539efed194fef3b65cd6e9f62e1b1f2227f92f63bbe4f6ee839bc89b7f"
+    },
+    "true-449": {
+      "name": "true-449",
+      "n": 872,
+      "correct": 728,
+      "accuracy": 0.8348624110221863,
+      "cross_entropy": 0.5444421768188477,
+      "model_sha256": "fa382889941047b1b00bf71aecd5de01e543f680d49c5d86fdb16316736a73c7",
+      "dev_rows_sha256": "afdac0539efed194fef3b65cd6e9f62e1b1f2227f92f63bbe4f6ee839bc89b7f"
+    },
+    "swapped-457": {
+      "name": "swapped-457",
+      "n": 872,
+      "correct": 730,
+      "accuracy": 0.8371559381484985,
+      "cross_entropy": 0.5388895869255066,
+      "model_sha256": "ce82efe6ab1106b982f9fa762b740acf21d85ab4aa5c8c8ef1d25ce73a75b718",
+      "dev_rows_sha256": "afdac0539efed194fef3b65cd6e9f62e1b1f2227f92f63bbe4f6ee839bc89b7f"
+    },
+    "true-457": {
+      "name": "true-457",
+      "n": 872,
+      "correct": 730,
+      "accuracy": 0.8371559381484985,
+      "cross_entropy": 0.5351558327674866,
+      "model_sha256": "e19e8bf1ca3d35790f8dd6c8b9f7318549ce408d2c2e20970c089f91e96c4932",
+      "dev_rows_sha256": "afdac0539efed194fef3b65cd6e9f62e1b1f2227f92f63bbe4f6ee839bc89b7f"
+    }
+  },
+  "paired": [
+    {
+      "seed": 449,
+      "true_minus_swapped": 0.0022935779816513763,
+      "corrected": 2,
+      "newly_wrong": 0
+    },
+    {
+      "seed": 457,
+      "true_minus_swapped": 0.0,
+      "corrected": 1,
+      "newly_wrong": 1
+    }
+  ],
+  "primary_mean_true_minus_swapped": 0.0011467889908256881,
+  "paired_group_bootstrap_95": [
+    -0.0011467889908256881,
+    0.0034403669724770644
+  ],
+  "caveat": "Two fixed continuation seeds, one shared trained starting checkpoint, repeatedly reused dev; interval is descriptive only.",
+  "original_test_opened": false
+}

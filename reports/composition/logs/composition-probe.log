@@ -1,0 +1,93 @@
+{
+  "split": "same 1024 training triples used by both arms",
+  "adaptive_after_dev": true,
+  "results": {
+    "fixed-seed201": {
+      "model_sha256": "48098cd2ef048d74265b76009ab8112f480c9df9bf6ba7f56dfd57ebd048207a",
+      "relations": {
+        "true": {
+          "n": 1024,
+          "mean_softplus": 0.7439579693600535,
+          "sign_satisfied": 800,
+          "fraction_sign_satisfied": 0.78125
+        },
+        "swapped": {
+          "n": 1024,
+          "mean_softplus": 0.8711779401637614,
+          "sign_satisfied": 782,
+          "fraction_sign_satisfied": 0.763671875
+        }
+      }
+    },
+    "swapped-449": {
+      "model_sha256": "8cbc359d633ceb60fb527a8f8c70d7d3985b5c3645a1483649ba352b0ba0cd90",
+      "relations": {
+        "true": {
+          "n": 1024,
+          "mean_softplus": 0.6644347640685737,
+          "sign_satisfied": 817,
+          "fraction_sign_satisfied": 0.7978515625
+        },
+        "swapped": {
+          "n": 1024,
+          "mean_softplus": 0.7469461816363037,
+          "sign_satisfied": 805,
+          "fraction_sign_satisfied": 0.7861328125
+        }
+      }
+    },
+    "true-449": {
+      "model_sha256": "fa382889941047b1b00bf71aecd5de01e543f680d49c5d86fdb16316736a73c7",
+      "relations": {
+        "true": {
+          "n": 1024,
+          "mean_softplus": 0.656984368339181,
+          "sign_satisfied": 818,
+          "fraction_sign_satisfied": 0.798828125
+        },
+        "swapped": {
+          "n": 1024,
+          "mean_softplus": 0.7625829172320664,
+          "sign_satisfied": 800,
+          "fraction_sign_satisfied": 0.78125
+        }
+      }
+    },
+    "swapped-457": {
+      "model_sha256": "ce82efe6ab1106b982f9fa762b740acf21d85ab4aa5c8c8ef1d25ce73a75b718",
+      "relations": {
+        "true": {
+          "n": 1024,
+          "mean_softplus": 0.6686470680870116,
+          "sign_satisfied": 819,
+          "fraction_sign_satisfied": 0.7998046875
+        },
+        "swapped": {
+          "n": 1024,
+          "mean_softplus": 0.7520242789760232,
+          "sign_satisfied": 802,
+          "fraction_sign_satisfied": 0.783203125
+        }
+      }
+    },
+    "true-457": {
+      "model_sha256": "e19e8bf1ca3d35790f8dd6c8b9f7318549ce408d2c2e20970c089f91e96c4932",
+      "relations": {
+        "true": {
+          "n": 1024,
+          "mean_softplus": 0.6587081719189882,
+          "sign_satisfied": 817,
+          "fraction_sign_satisfied": 0.7978515625
+        },
+        "swapped": {
+          "n": 1024,
+          "mean_softplus": 0.7665940569713712,
+          "sign_satisfied": 796,
+          "fraction_sign_satisfied": 0.77734375
+        }
+      }
+    }
+  },
+  "original_test_opened": false,
+  "caveat": "Training-set relation fit only; neither binary accuracy nor held-out evidence. Results cannot establish causal compositional generalization."
+}
