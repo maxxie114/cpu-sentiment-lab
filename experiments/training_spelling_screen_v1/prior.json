@@ -1,0 +1,352 @@
+{
+  "coverage": 5774,
+  "design": "125467400aea24815795fd4710da4ef026afce09897647f98591b24a6a8f58ce",
+  "folds": [
+    {
+      "fold": 0,
+      "methods": {
+        "all": {
+          "correct": 906,
+          "dropped": 0,
+          "fit_hash": "3fd88971177fe2db1fda170331937443523f8a41d1036e207f7dd57cf9cf1bbd",
+          "iterations": 49,
+          "max_score_error": 4.428080124796452e-11,
+          "n_fit": 65035,
+          "penalty": 65.59808328675236,
+          "sse": 831.6821730033826
+        },
+        "matched_block": {
+          "correct": 869,
+          "dropped": 8172,
+          "fit_hash": "1c760551a118501c2d2f440a13a56fdae673a5450c6cc296708b27a0dfe2126c",
+          "iterations": 49,
+          "max_score_error": 4.6340709047854034e-11,
+          "n_fit": 56863,
+          "penalty": 57.3853217504018,
+          "sse": 872.3886805939874
+        },
+        "placebo": {
+          "correct": 907,
+          "dropped": 8172,
+          "fit_hash": "ec943f4e47ddb54e7d4cb184beaf33771758784edf45a0a1b654370039c22196",
+          "iterations": 49,
+          "max_score_error": 4.650435592168378e-11,
+          "n_fit": 56863,
+          "penalty": 57.40918104749337,
+          "sse": 826.6433328305818
+        },
+        "purged": {
+          "correct": 869,
+          "dropped": 8172,
+          "fit_hash": "1c760551a118501c2d2f440a13a56fdae673a5450c6cc296708b27a0dfe2126c",
+          "iterations": 49,
+          "max_score_error": 4.6340709047854034e-11,
+          "n_fit": 56863,
+          "penalty": 57.3853217504018,
+          "sse": 872.3886805939874
+        }
+      },
+      "n_exposed": 8172,
+      "n_matched": 8172,
+      "n_query": 1175,
+      "paired": {
+        "all_minus_purged": {
+          "fixed": 41,
+          "lost": 4
+        },
+        "placebo_minus_matched_block": {
+          "fixed": 44,
+          "lost": 6
+        }
+      },
+      "roots_with_span": 1128
+    },
+    {
+      "fold": 1,
+      "methods": {
+        "all": {
+          "correct": 979,
+          "dropped": 0,
+          "fit_hash": "6fa6c52d5fb142c8e957160a6d18000532d497c8068eb857d3a6102b4896250f",
+          "iterations": 49,
+          "max_score_error": 2.1950552486771358e-11,
+          "n_fit": 64966,
+          "penalty": 65.53485135747155,
+          "sse": 863.8799432227579
+        },
+        "matched_block": {
+          "correct": 950,
+          "dropped": 8246,
+          "fit_hash": "7ef43e514988a1b6b62c3cb4291a3d76806b0a8c17dce0caff896699a1fe17ab",
+          "iterations": 50,
+          "max_score_error": 1.7622098225089644e-11,
+          "n_fit": 56720,
+          "penalty": 57.24742644914529,
+          "sse": 904.0985416117878
+        },
+        "placebo": {
+          "correct": 983,
+          "dropped": 8246,
+          "fit_hash": "4373a986018ed47b521bd16508266adc794721fb536efef7f6a1fb987fbe3f77",
+          "iterations": 49,
+          "max_score_error": 2.6731783453470825e-11,
+          "n_fit": 56720,
+          "penalty": 57.27285737116441,
+          "sse": 859.0102867769681
+        },
+        "purged": {
+          "correct": 950,
+          "dropped": 8248,
+          "fit_hash": "d7eca3e517f9aa4e0a2b443f70a13cd57e6b0be0a6d233912c1d5c36d1ea7554",
+          "iterations": 49,
+          "max_score_error": 2.6108087913812028e-11,
+          "n_fit": 56718,
+          "penalty": 57.244916153668186,
+          "sse": 904.1031884852121
+        }
+      },
+      "n_exposed": 8248,
+      "n_matched": 8246,
+      "n_query": 1244,
+      "paired": {
+        "all_minus_purged": {
+          "fixed": 33,
+          "lost": 4
+        },
+        "placebo_minus_matched_block": {
+          "fixed": 40,
+          "lost": 7
+        }
+      },
+      "roots_with_span": 1180
+    },
+    {
+      "fold": 2,
+      "methods": {
+        "all": {
+          "correct": 931,
+          "dropped": 0,
+          "fit_hash": "7aee3d5d26d57d711e875b49b9236f5c289c066766de31cdc40bd007e788a444",
+          "iterations": 50,
+          "max_score_error": 2.707248314415267e-11,
+          "n_fit": 65005,
+          "penalty": 65.57205910025085,
+          "sse": 852.0630554678673
+        },
+        "matched_block": {
+          "correct": 909,
+          "dropped": 7778,
+          "fit_hash": "1a74aa2c4c5125b0d5294fd695390a14eb4898254851ee58ce12b15d1611bb35",
+          "iterations": 49,
+          "max_score_error": 2.4646451546317394e-11,
+          "n_fit": 57227,
+          "penalty": 57.78903673456651,
+          "sse": 889.2484311360868
+        },
+        "placebo": {
+          "correct": 936,
+          "dropped": 7778,
+          "fit_hash": "279a349d262c8c678817f2a0727651087338fc20afd995d2cdc64b615181725b",
+          "iterations": 48,
+          "max_score_error": 2.936538512354758e-11,
+          "n_fit": 57227,
+          "penalty": 57.774137904315985,
+          "sse": 848.1225519239351
+        },
+        "purged": {
+          "correct": 909,
+          "dropped": 7780,
+          "fit_hash": "8be31f17365ac8304b37f34ef26e8ae3329a5d7c03bf246ddba42955cd07125a",
+          "iterations": 49,
+          "max_score_error": 2.7327973217694534e-11,
+          "n_fit": 57225,
+          "penalty": 57.785520598539684,
+          "sse": 889.2260345495679
+        }
+      },
+      "n_exposed": 7780,
+      "n_matched": 7778,
+      "n_query": 1205,
+      "paired": {
+        "all_minus_purged": {
+          "fixed": 26,
+          "lost": 4
+        },
+        "placebo_minus_matched_block": {
+          "fixed": 33,
+          "lost": 6
+        }
+      },
+      "roots_with_span": 1155
+    },
+    {
+      "fold": 3,
+      "methods": {
+        "all": {
+          "correct": 929,
+          "dropped": 0,
+          "fit_hash": "f5d0e7af8c08ec3e5740e4fa6d2a7f6569ca5948b87c7a582a5b021c66db419f",
+          "iterations": 50,
+          "max_score_error": 2.922362352109076e-11,
+          "n_fit": 65001,
+          "penalty": 65.5527245287797,
+          "sse": 867.4831493691049
+        },
+        "matched_block": {
+          "correct": 893,
+          "dropped": 8036,
+          "fit_hash": "b7fe2738b9088c0a2deaefb7e138a0f820c8614fc857e8be069d0d8de6bf1f0e",
+          "iterations": 50,
+          "max_score_error": 2.7205598884805227e-11,
+          "n_fit": 56965,
+          "penalty": 57.463948813358655,
+          "sse": 907.7167952459572
+        },
+        "placebo": {
+          "correct": 929,
+          "dropped": 8036,
+          "fit_hash": "c756d6608183d6303a375860ee0e1d840eda908c34e03c774a633cbdd889fb0b",
+          "iterations": 49,
+          "max_score_error": 2.3653967673453735e-11,
+          "n_fit": 56965,
+          "penalty": 57.50395895340173,
+          "sse": 862.2993566877278
+        },
+        "purged": {
+          "correct": 892,
+          "dropped": 8037,
+          "fit_hash": "86d7b83d54ac94422e380d16298ab5e39ffe963fec129c6bf57e09922e0d6634",
+          "iterations": 49,
+          "max_score_error": 2.586658665038044e-11,
+          "n_fit": 56964,
+          "penalty": 57.462381236918496,
+          "sse": 907.7241409067163
+        }
+      },
+      "n_exposed": 8037,
+      "n_matched": 8036,
+      "n_query": 1209,
+      "paired": {
+        "all_minus_purged": {
+          "fixed": 41,
+          "lost": 4
+        },
+        "placebo_minus_matched_block": {
+          "fixed": 46,
+          "lost": 10
+        }
+      },
+      "roots_with_span": 1153
+    },
+    {
+      "fold": 4,
+      "methods": {
+        "all": {
+          "correct": 961,
+          "dropped": 0,
+          "fit_hash": "0bd6e12ee84a9a504d01d11faf2ffef6db85e47382260d73806a1c179d7104f2",
+          "iterations": 51,
+          "max_score_error": 1.576289099247674e-11,
+          "n_fit": 64996,
+          "penalty": 65.56530205372171,
+          "sse": 847.5204411585794
+        },
+        "matched_block": {
+          "correct": 926,
+          "dropped": 8132,
+          "fit_hash": "e424703acb6a267cc7d1bca08a1c62805a3aed2fb1491a151aae9a0d2cb0f273",
+          "iterations": 49,
+          "max_score_error": 2.2639320973460997e-11,
+          "n_fit": 56864,
+          "penalty": 57.46832524387722,
+          "sse": 886.0288463195639
+        },
+        "placebo": {
+          "correct": 966,
+          "dropped": 8132,
+          "fit_hash": "b9ad21a62807918ad55780cac146b7b4b4b1e1b0e941b614ef537ab515f7d4c7",
+          "iterations": 48,
+          "max_score_error": 3.292884021011133e-11,
+          "n_fit": 56864,
+          "penalty": 57.39228966527733,
+          "sse": 843.9384144492855
+        },
+        "purged": {
+          "correct": 926,
+          "dropped": 8133,
+          "fit_hash": "053cd54c2b9681772e17e0012225684ede335411f1ad6bc8bb6004168224b461",
+          "iterations": 50,
+          "max_score_error": 2.2363222385024528e-11,
+          "n_fit": 56863,
+          "penalty": 57.46720362614741,
+          "sse": 886.0309746263297
+        }
+      },
+      "n_exposed": 8133,
+      "n_matched": 8132,
+      "n_query": 1214,
+      "paired": {
+        "all_minus_purged": {
+          "fixed": 39,
+          "lost": 4
+        },
+        "placebo_minus_matched_block": {
+          "fixed": 43,
+          "lost": 3
+        }
+      },
+      "roots_with_span": 1158
+    }
+  ],
+  "manifest": "c91b02b08f41fad26327bc4293764f7fddb6d313b93cef4c0b67bb304fea0d5a",
+  "max_abs_error": 4.650435592168378e-11,
+  "n": 6047,
+  "nonroot_rows": 60168,
+  "paired": {
+    "all_minus_purged": {
+      "difference": 0.02645940135604432,
+      "fixed": 180,
+      "lost": 20
+    },
+    "placebo_minus_matched_block": {
+      "difference": 0.0287745989746982,
+      "fixed": 206,
+      "lost": 32
+    }
+  },
+  "primary": "placebo_minus_matched_block",
+  "prior": "2c9992278ecf50838f034327806b11e006e2584587e811677f92b6c265f3d584",
+  "runtime": {
+    "numpy": "2.0.2",
+    "peak_mib": 239.8671875,
+    "process_cpu_s": 20.051506314999997,
+    "scipy": "1.13.1",
+    "seconds": 11.961314456002583
+  },
+  "scope": "Training-fold concordance only. No original dev, historical internal split, test or teacher model reads.",
+  "solver_count": 19,
+  "source": "67414c962d04e527b5f75ac0a6f37e7d68ff82769a9533360741826b6ba3a6d6",
+  "summary": {
+    "all": {
+      "agreement": 0.7782371423846536,
+      "correct": 4706,
+      "mse": 0.7049162828215134
+    },
+    "matched_block": {
+      "agreement": 0.7519431122870845,
+      "correct": 4547,
+      "mse": 0.7374700338857918
+    },
+    "placebo": {
+      "agreement": 0.7807177112617827,
+      "correct": 4721,
+      "mse": 0.7011764416518105
+    },
+    "purged": {
+      "agreement": 0.7517777410286093,
+      "correct": 4546,
+      "mse": 0.7374686653153321
+    }
+  },
+  "unique_nonroot": 60163
+}

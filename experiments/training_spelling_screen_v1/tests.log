@@ -1,0 +1,34 @@
+All five fully purged training sets verified. Real minus rotated: 42 real minus archived identity: 2 folds ahead of rotation: 4 advance: False
+----------------------------------------------------------------------
+Ran 18 tests in 0.004s
+
+OK
+test_gate (test_sharing.Fixture) ... ok
+test_nonletters (test_sharing.Fixture) ... ok
+test_roles (test_sharing.Fixture) ... ok
+test_sparse_group (test_sharing.Fixture) ... ok
+test_start_end (test_sharing.Fixture) ... ok
+test_unique (test_sharing.Fixture) ... ok
+test_all_exposures (test_sparse.Matrices) ... ok
+test_drift (test_sparse.Matrices) ... ok
+test_energy (test_sparse.Matrices) ... ok
+test_initial_and_continuation_share (test_sparse.Matrices) ... ok
+test_nonfinite (test_sparse.Matrices) ... ok
+test_tie_and_direction (test_sparse.Matrices) ... ok
+test_bad_loss (test_screen_public.Public) ... ok
+test_duplicate_solver (test_screen_public.Public) ... ok
+test_gate_override (test_screen_public.Public) ... ok
+test_missing_exclusion (test_screen_public.Public) ... ok
+test_partial_solver (test_screen_public.Public) ... ok
+test_precision (test_screen_public.Public) ... ok
+test_reference (test_screen_public.Public) ... ok
+test_result (test_screen_public.Public) ... ok
+test_rotation (test_screen_public.Public) ... ok
+test_slice_counts (test_screen_public.Public) ... ok
+test_suppression (test_screen_public.Public) ... ok
+test_wrong_membership (test_screen_public.Public) ... ok
+
+----------------------------------------------------------------------
+Ran 24 tests in 0.010s
+
+OK
