@@ -1,0 +1,14 @@
+{
+  "freeze": "fb9475b4da08dc02851858b1604bdd59930086545aadff81c4015857ade9f5f6",
+  "indices": {
+    "1": "d45a6596b11a2990042f705ec2216d4c6f5237b6e710e5ba3c745acef43413d0",
+    "2": "383acdccab5017a069fd648cf01ed161db52c9b95214c26143869e512fa83cb6",
+    "3": "a6d97712859eeccad9b311a133f2d86d26f5336483112861930dd1ae0f37ef4b",
+    "4": "c466591286f8290fcc9f5e17ab222f86b754b49344e6d84edbeb71ec969c5e58"
+  },
+  "original_dev_opened": false,
+  "original_test_opened": false,
+  "pilot_included": false,
+  "protocol": "bc9a2cf4ea53541438ac6e68b215b675f31bb201618dc1bd537a4cc33b2cc89f",
+  "targets": "8ae330f021e1d700cb65fec90b2c1e2e79f7d7e1e47df0d0eb20f836470a3808"
+}
