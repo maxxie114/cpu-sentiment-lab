@@ -1,0 +1,10 @@
+{
+  "counts_match": true,
+  "gate": true,
+  "largest_abs_summary_error": 2.220446049250313e-16,
+  "logit_vectors": 9064,
+  "protocol": "21c75f111dca16ae0a0d107872da2ffef4985bb884b18c3534d79e35759f8a15",
+  "receipt": "aac182c0674b57f13a0fe6d9f6f9b7650b587fd52410e7b6ffead1edb8bcddf1",
+  "report": "9720db1795d6fa4e688d92b3c52032276899e81ff7ee426b24c42797f2906b7a",
+  "scalar_response_pairs": 1133
+}
