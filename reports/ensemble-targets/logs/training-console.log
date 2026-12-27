@@ -1,0 +1,78 @@
+=== STAGE fit ===
+ensemble 461 batch 16 / 38
+ensemble 461 batch 32 / 38
+ensemble 461 batch 38 / 38
+complete ensemble 461 internal 0.9282407407407407
+ensemble 467 batch 16 / 38
+ensemble 467 batch 32 / 38
+ensemble 467 batch 38 / 38
+complete ensemble 467 internal 0.9305555555555556
+=== STAGE freeze ===
+freeze 979dfad5b8c6e292e9700837f183e1dcde78844bb7bc625e61908e524424318e nominee 467
+=== STAGE dev ===
+{
+  "freeze_sha256": "979dfad5b8c6e292e9700837f183e1dcde78844bb7bc625e61908e524424318e",
+  "old_control_freeze": "623f2fdb44ea64f189576df9e2c0308023f6cf0a8cf475299f40676dfdeb1c1a",
+  "adaptive_after_prior_dev": true,
+  "split": "original repeatedly reused SST development",
+  "primary": "binary accuracy",
+  "results": {
+    "ensemble-461": {
+      "name": "ensemble-461",
+      "n": 872,
+      "correct": 727,
+      "accuracy": 0.8337156176567078,
+      "cross_entropy": 0.5520416498184204,
+      "model_sha256": "387b7b05e076ea931e1463f5d4481aea565f48f37a6086d08716567e96c647f2",
+      "dev_rows_sha256": "afdac0539efed194fef3b65cd6e9f62e1b1f2227f92f63bbe4f6ee839bc89b7f"
+    },
+    "ensemble-467": {
+      "name": "ensemble-467",
+      "n": 872,
+      "correct": 726,
+      "accuracy": 0.8325688242912292,
+      "cross_entropy": 0.5600476861000061,
+      "model_sha256": "37f18063cd3b51c75abbafa9ec4da3aeff581661ac559fd82c4c4e431b0354bf",
+      "dev_rows_sha256": "afdac0539efed194fef3b65cd6e9f62e1b1f2227f92f63bbe4f6ee839bc89b7f"
+    },
+    "teacher-461": {
+      "accuracy": 0.8371559381484985,
+      "correct": 730,
+      "cross_entropy": 0.5696779489517212,
+      "dev_rows_sha256": "afdac0539efed194fef3b65cd6e9f62e1b1f2227f92f63bbe4f6ee839bc89b7f",
+      "model_sha256": "e10dca865f217afa98ed280b9918d60e0e71665063a1d733d42d48a38b2ad6e6",
+      "n": 872,
+      "name": "teacher-461"
+    },
+    "teacher-467": {
+      "accuracy": 0.838302731513977,
+      "correct": 731,
+      "cross_entropy": 0.5762811899185181,
+      "dev_rows_sha256": "afdac0539efed194fef3b65cd6e9f62e1b1f2227f92f63bbe4f6ee839bc89b7f",
+      "model_sha256": "fd7c4255db4b6821dc6f20fc648ad6e70a643a7b98596e06be5a6d95ab3de662",
+      "n": 872,
+      "name": "teacher-467"
+    }
+  },
+  "paired": [
+    {
+      "seed": 461,
+      "ensemble_minus_teacher": -0.0034403669724770644,
+      "corrected": 0,
+      "newly_wrong": 3
+    },
+    {
+      "seed": 467,
+      "ensemble_minus_teacher": -0.005733944954128441,
+      "corrected": 0,
+      "newly_wrong": 5
+    }
+  ],
+  "primary_mean_ensemble_minus_teacher": -0.0045871559633027525,
+  "paired_group_bootstrap_95": [
+    -0.008027522935779817,
+    -0.0017201834862385322
+  ],
+  "caveat": "Equal role-selected training targets; confidence and polarity vary, sources correlated, prior dev repeatedly reused; not independent validation.",
+  "original_test_opened": false
+}

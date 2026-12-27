@@ -1,0 +1,48 @@
+{
+  "margin_cap": 5.0,
+  "mixture_vs_gold_disagreements": 12,
+  "n": 1206,
+  "original_teacher_sha256": "7e7c37c68f71b5b7bbc3f977f169ae583647b835048b79ad072dfbf76e3ce0bf",
+  "original_test_opened": false,
+  "selected_sha256": "79c423bfda8fad651e27d6bd1f5136106909dc34934e8f9071b19b3318a972e7",
+  "selection_used_model_scores": false,
+  "sha256": "40549ad4360ec1baa62e2295abd3c65e9aec6f1363b84eefa40b6dfea41c466d",
+  "shape": [
+    1206,
+    2
+  ],
+  "source_archives": {
+    "incumbent": "3ea23c5dfc96b4c095d0496c29d31195c6cec56430efaa361db29644e36a0e0c",
+    "pretext": "b48cc71f4e67286e7aebf7a3f9252f7428686b5e2ca41918848cc7ce68f8517c"
+  },
+  "source_models": {
+    "incumbent": {
+      "tensor_sha256": "83a30a24fd10e4a25e37f2a2fa6a22b9c0e40eea07cfc72f594f0b8e15f9c18d",
+      "weights": "7de6e5b1b6a578da1de3bd52cd00ab948557301c875bdac82ba6b75d2089a32b"
+    },
+    "pretext": {
+      "tensor_sha256": "b38dd6418180103dd31eaed9688e8fb4b483063551fd405480925a3181399e70",
+      "weights": "b26f37200bac8b58eaec1896ccd4b3dd2552255832cd4ab55590d746d5530dd3"
+    },
+    "seed201": {
+      "tensor_sha256": "f8f38dd07d5efc046bc3cdf4388dbf5835933dfcd10f4c15ae1fd8a03af7b4fa",
+      "weights": "48098cd2ef048d74265b76009ab8112f480c9df9bf6ba7f56dfd57ebd048207a"
+    }
+  },
+  "source_order": [
+    "distilbert",
+    "seed201",
+    "incumbent",
+    "pretext"
+  ],
+  "teacher_vs_mixture_direction_disagreements": 6,
+  "temperature": 2.5,
+  "tensor_sha256": "ec82e5599d83f5a90fb395196e7feb1a43a787fd6af0fee35c37961fc9ed0227",
+  "verification": "each student source repeated deterministic training-only forwards exactly; token IDs identical",
+  "weights": [
+    0.25,
+    0.25,
+    0.25,
+    0.25
+  ]
+}
