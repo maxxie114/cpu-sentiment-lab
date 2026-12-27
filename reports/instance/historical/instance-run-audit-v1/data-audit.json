@@ -1,0 +1,40 @@
+{
+  "audit": {
+    "conflict_groups": 5,
+    "conflict_rows": 10,
+    "dev_overlap_keys": 0,
+    "dev_overlap_phrase_rows": 0,
+    "dev_overlap_root_rows": 0,
+    "duplicate_rows_removed": 7180,
+    "expanded": {
+      "n": 67079,
+      "negative": 29690,
+      "positive": 37389
+    },
+    "matched_roots": {
+      "n": 6911,
+      "negative": 3305,
+      "positive": 3606
+    },
+    "raw_glue_train": {
+      "n": 67349,
+      "negative": 29780,
+      "positive": 37569
+    },
+    "raw_roots": {
+      "n": 6920,
+      "negative": 3310,
+      "positive": 3610
+    },
+    "root_key_matches_in_raw_glue": 6805,
+    "root_rows_removed_for_control": 9,
+    "source_revision": "8d51e7e4887a4caaa95b3fbebbf53c0490b58bbb",
+    "source_sha256": "c7921283b75a42e685f50edecb96798607ea0fcbfd0739ee8975f22c12d55f09",
+    "source_url": "https://huggingface.co/datasets/stanfordnlp/sst2/resolve/8d51e7e4887a4caaa95b3fbebbf53c0490b58bbb/data/train-00000-of-00001.parquet"
+  },
+  "internal": "0d8f7bc8f0c3cdb4974d4fe5715db0a2c8e7fa13e52bde5e0db9683184f4dc73",
+  "n_dev": 872,
+  "n_internal": 864,
+  "n_roots": 6047,
+  "roots": "08d2ad34e3724079286765e281afd57247342751002cb8cb7a882126a68b43e4"
+}
