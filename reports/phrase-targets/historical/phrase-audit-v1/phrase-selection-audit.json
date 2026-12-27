@@ -1,0 +1,16 @@
+{
+  "available_negative": 668,
+  "available_positive": 949,
+  "counters": {
+    "neutral_or_conflicting_groups_excluded": 977
+  },
+  "feasible": true,
+  "note": "Conflicts assessed among selected train-triple endpoints, not claimed corpus-wide; no teacher/model scores used for selection.",
+  "original_test_opened": false,
+  "selected_negative": 668,
+  "selected_positive": 668,
+  "selected_sha256": "1b63ef17d2d0577f525f5a36c84971e1659499690b831a08b64963a65485913b",
+  "source_audit_sha256": "b539963aa3831318563e60671e14316597231a1c619bb799db55ffbc6e27af89",
+  "source_triples": "be0641b162b7380ab863f6582fa31c692ec1ca37e159d2198abf82165d0b914a",
+  "unique_endpoint_groups": 2594
+}

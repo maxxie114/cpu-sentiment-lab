@@ -1,0 +1,85 @@
+=== STAGE fit ===
+teacher 461 batch 16 / 38
+teacher 461 batch 32 / 38
+teacher 461 batch 38 / 38
+complete teacher 461 internal 0.9293981481481481
+gold 461 batch 16 / 38
+gold 461 batch 32 / 38
+gold 461 batch 38 / 38
+complete gold 461 internal 0.9293981481481481
+teacher 467 batch 16 / 38
+teacher 467 batch 32 / 38
+teacher 467 batch 38 / 38
+complete teacher 467 internal 0.9293981481481481
+gold 467 batch 16 / 38
+gold 467 batch 32 / 38
+gold 467 batch 38 / 38
+complete gold 467 internal 0.9305555555555556
+=== STAGE freeze ===
+freeze 623f2fdb44ea64f189576df9e2c0308023f6cf0a8cf475299f40676dfdeb1c1a nominee 467
+=== STAGE dev ===
+{
+  "freeze_sha256": "623f2fdb44ea64f189576df9e2c0308023f6cf0a8cf475299f40676dfdeb1c1a",
+  "adaptive_after_prior_dev": true,
+  "split": "original repeatedly reused SST development",
+  "primary": "binary accuracy",
+  "results": {
+    "teacher-461": {
+      "name": "teacher-461",
+      "n": 872,
+      "correct": 730,
+      "accuracy": 0.8371559381484985,
+      "cross_entropy": 0.5696779489517212,
+      "model_sha256": "e10dca865f217afa98ed280b9918d60e0e71665063a1d733d42d48a38b2ad6e6",
+      "dev_rows_sha256": "afdac0539efed194fef3b65cd6e9f62e1b1f2227f92f63bbe4f6ee839bc89b7f"
+    },
+    "gold-461": {
+      "name": "gold-461",
+      "n": 872,
+      "correct": 732,
+      "accuracy": 0.8394495248794556,
+      "cross_entropy": 0.5701629519462585,
+      "model_sha256": "2a251ce5c0db82b3587038336c613d766c85a74c7f89fb840f9973204b082c22",
+      "dev_rows_sha256": "afdac0539efed194fef3b65cd6e9f62e1b1f2227f92f63bbe4f6ee839bc89b7f"
+    },
+    "teacher-467": {
+      "name": "teacher-467",
+      "n": 872,
+      "correct": 731,
+      "accuracy": 0.838302731513977,
+      "cross_entropy": 0.5762811899185181,
+      "model_sha256": "fd7c4255db4b6821dc6f20fc648ad6e70a643a7b98596e06be5a6d95ab3de662",
+      "dev_rows_sha256": "afdac0539efed194fef3b65cd6e9f62e1b1f2227f92f63bbe4f6ee839bc89b7f"
+    },
+    "gold-467": {
+      "name": "gold-467",
+      "n": 872,
+      "correct": 727,
+      "accuracy": 0.8337156176567078,
+      "cross_entropy": 0.5847970843315125,
+      "model_sha256": "bd92a77ef49a06cfffb4532cbcdcbab19c51ecfbf9a10799d55ec70eb8466ed3",
+      "dev_rows_sha256": "afdac0539efed194fef3b65cd6e9f62e1b1f2227f92f63bbe4f6ee839bc89b7f"
+    }
+  },
+  "paired": [
+    {
+      "seed": 461,
+      "gold_minus_teacher": 0.0022935779816513763,
+      "corrected": 4,
+      "newly_wrong": 2
+    },
+    {
+      "seed": 467,
+      "gold_minus_teacher": -0.0045871559633027525,
+      "corrected": 2,
+      "newly_wrong": 6
+    }
+  ],
+  "primary_mean_gold_minus_teacher": -0.0011467889908256881,
+  "paired_group_bootstrap_95": [
+    -0.005160550458715597,
+    0.0028669724770642203
+  ],
+  "caveat": "Both target confidence and direction can change; two fixed continuation seeds share one trained base and reused dev.",
+  "original_test_opened": false
+}

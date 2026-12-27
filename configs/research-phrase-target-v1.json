@@ -1,0 +1,20 @@
+{
+  "seeds": [461, 467],
+  "arms": ["teacher", "gold"],
+  "phrases_per_batch": 32,
+  "roots_per_batch": 48,
+  "epochs": 1,
+  "learning_rate": 0.000065,
+  "weight_decay": 0.02,
+  "gradient_clip": 1.0,
+  "label_smoothing": 0.025,
+  "anchor_weight": 0.30,
+  "temperature": 2.5,
+  "teacher_margin_cap": 5.0,
+  "gold_target_margin": 5.0,
+  "phrase_weight": 0.40,
+  "checkpoint_every": 16,
+  "bootstrap_seed": 20270103,
+  "bootstrap_replicates": 10000,
+  "protocol": "Matched identical human-labeled SST train-tree phrases, comparing fixed-margin gold vs frozen pretrained-teacher KL targets. Same roots, inputs, two target graphs, seed and optimizer; binary task only; reused SST dev is exploratory; original tests sealed."
+}

@@ -1,0 +1,23 @@
+{
+  "n": 1206,
+  "original_test_opened": false,
+  "repeat_inference": "two deterministic train-phrase passes exactly equal",
+  "selected_sha256": "79c423bfda8fad651e27d6bd1f5136106909dc34934e8f9071b19b3318a972e7",
+  "selection_used_teacher_scores": false,
+  "sha256": "7e7c37c68f71b5b7bbc3f977f169ae583647b835048b79ad072dfbf76e3ce0bf",
+  "shape": [
+    1206,
+    2
+  ],
+  "teacher_assets": {
+    "README.md": "75f17282923fea5b541df92640e2d8646c4ff5e8e3e16ed0a7e4e50ee7588851",
+    "config.json": "582122c8f414793d131e10022ce9ba04e3811a9da6389137ee2f18665b4f4d15",
+    "model.safetensors": "7c3919835e442510166d267fe7cbe847e0c51cd26d9ba07b89a57b952b49b8aa",
+    "tokenizer_config.json": "5ab9097b4149371c5fd52b2d6e26cb6f9c07c0d19fcfdda895b1adad6b57c3e0",
+    "vocab.txt": "07eced375cec144d27c900241f3e339478dec958f92fddbc551f295c992038a3"
+  },
+  "teacher_gold_disagree": 14,
+  "teacher_revision": "714eb0fa89d2f80546fda750413ed43d93601a13",
+  "tensor_sha256": "6cfcc12ab08cb6e29b01e09ebbf26c04283d36e072726e49786d913aa1ecb091",
+  "tokenization": "teacher/student input IDs identical"
+}
