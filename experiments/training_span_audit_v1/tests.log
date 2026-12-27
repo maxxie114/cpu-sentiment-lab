@@ -1,0 +1,10 @@
+5774 / 6047 training roots have a matching span; 19 distinct fit sets.
+all_minus_purged fixed/lost: 180 20 difference pp: 2.6459
+placebo_minus_matched_block fixed/lost: 206 32 difference pp: 2.8775
+Training-only simulation; not a student or held-out score.
+----------------------------------------------------------------------
+Ran 8 tests in 0.002s
+
+OK
+.................                                                        [100%]
+17 passed in 0.20s
