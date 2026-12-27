@@ -1,0 +1,13 @@
+verified source, storage and memory, available bytes 5694824448 required 5040000000
+BEGIN 2026-12-27T12:40:20Z lexical-prime seed=503 segments=8
+lexical SGD 503 steps 12 cosine -5.278039063873904e-05 0.7235934577778925
+committed 503 prime 690 charged_s 149.83
+committed 503 prime 1380 charged_s 293.5
+committed 503 prime 2070 charged_s 436.25
+committed 503 prime 2760 charged_s 581.33
+committed 503 prime 3450 charged_s 728.48
+committed 503 prime 4140 charged_s 874.45
+committed 503 prime 4830 charged_s 1023.15
+committed 503 prime 5082 charged_s 1077.94
+END 2026-12-27T12:59:01Z lexical-prime seed=503
+586a825ab54cb6ec1b7a6c5f66b569fb64f52c946a9dafd92adc3fb6f9a273d6  lexical-prime-run-v1/arms/503-prime/done.json
