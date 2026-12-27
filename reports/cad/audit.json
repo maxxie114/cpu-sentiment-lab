@@ -1,0 +1,33 @@
+{
+  "counters": {
+    "eligible_groups": 403,
+    "no_eligible_aligned_sentence": 954,
+    "no_exact_known_train_origin": 3,
+    "no_shared_context": 309,
+    "under_three_sentences": 38
+  },
+  "known_imdb_train_rows": 25000,
+  "mean_negative_teacher_margin": -6.982025146484375,
+  "mean_positive_teacher_margin": 7.521111965179443,
+  "min_pairs": 120,
+  "original_test_opened": false,
+  "provisional_sentence_pairs": 501,
+  "provisional_sha256": "d07144741aae36ffe9a97c7408cc343147a0e3c4f2df713b8bf825562081f7c6",
+  "selected_id_hash": "9dbbc7f6e216fc95ab79c29da3de8e4313ea668560b2632d32a464fbae205c7e",
+  "selected_pairs": 266,
+  "teacher_gated_pairs_before_group_cap": 305,
+  "teacher_provenance": {
+    "alignment": "d07144741aae36ffe9a97c7408cc343147a0e3c4f2df713b8bf825562081f7c6",
+    "assets": {
+      "README.md": "75f17282923fea5b541df92640e2d8646c4ff5e8e3e16ed0a7e4e50ee7588851",
+      "config.json": "582122c8f414793d131e10022ce9ba04e3811a9da6389137ee2f18665b4f4d15",
+      "model.safetensors": "7c3919835e442510166d267fe7cbe847e0c51cd26d9ba07b89a57b952b49b8aa",
+      "tokenizer_config.json": "5ab9097b4149371c5fd52b2d6e26cb6f9c07c0d19fcfdda895b1adad6b57c3e0",
+      "vocab.txt": "07eced375cec144d27c900241f3e339478dec958f92fddbc551f295c992038a3"
+    },
+    "revision": "714eb0fa89d2f80546fda750413ed43d93601a13",
+    "teacher": "distilbert/distilbert-base-uncased-finetuned-sst-2-english",
+    "token_limit": 64
+  },
+  "train_doc_pairs": 1707
+}

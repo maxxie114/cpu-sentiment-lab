@@ -1,0 +1,32 @@
+replay 117 epoch 1 seconds 60.8
+replay 117 epoch 2 seconds 118.1
+complete replay 117 {'n': 864, 'correct': 798, 'accuracy': 0.9236111111111112, 'ce': 0.22116616368293762}
+symmetric 117 epoch 1 seconds 67.4
+symmetric 117 epoch 2 seconds 134.2
+complete symmetric 117 {'n': 864, 'correct': 795, 'accuracy': 0.9201388888888888, 'ce': 0.21969611942768097}
+signed 117 epoch 1 seconds 65.6
+signed 117 epoch 2 seconds 130.3
+complete signed 117 {'n': 864, 'correct': 798, 'accuracy': 0.9236111111111112, 'ce': 0.22210760414600372}
+replay 129 epoch 1 seconds 57.5
+replay 129 epoch 2 seconds 113.2
+complete replay 129 {'n': 864, 'correct': 801, 'accuracy': 0.9270833333333334, 'ce': 0.22260631620883942}
+symmetric 129 epoch 1 seconds 67.3
+symmetric 129 epoch 2 seconds 131.3
+complete symmetric 129 {'n': 864, 'correct': 798, 'accuracy': 0.9236111111111112, 'ce': 0.21808332204818726}
+signed 129 epoch 1 seconds 62.9
+signed 129 epoch 2 seconds 124.2
+complete signed 129 {'n': 864, 'correct': 800, 'accuracy': 0.9259259259259259, 'ce': 0.22350218892097473}
+replay 143 epoch 1 seconds 60.6
+replay 143 epoch 2 seconds 117.1
+complete replay 143 {'n': 864, 'correct': 800, 'accuracy': 0.9259259259259259, 'ce': 0.2199683040380478}
+symmetric 143 epoch 1 seconds 67.6
+symmetric 143 epoch 2 seconds 130.4
+complete symmetric 143 {'n': 864, 'correct': 799, 'accuracy': 0.9247685185185185, 'ce': 0.21781222522258759}
+signed 143 epoch 1 seconds 63.7
+signed 143 epoch 2 seconds 125.5
+complete signed 143 {'n': 864, 'correct': 797, 'accuracy': 0.9224537037037037, 'ce': 0.21894679963588715}
+all arms complete; next freeze, then dev
+Frozen nomination replay 129 {'accuracy': 0.9270833333333334, 'ce': 0.22260631620883942, 'correct': 801, 'n': 864}
+replay [(117, 722), (129, 722), (143, 723)]
+symmetric [(117, 727), (129, 725), (143, 723)]
+signed [(117, 720), (129, 720), (143, 721)]

@@ -1,0 +1,116 @@
+{
+  "corpus_tests_opened": false,
+  "freeze_sha256": "e435006ae7debc3807fdf801600f9fc22adc41892e2791797ba788c74ce2ecd5",
+  "lock": {
+    "limitations": "Pairs share templates and adjectives, no population accuracy estimate; language is deliberately controlled and not independently human annotated.",
+    "pairs": 96,
+    "probe_sha256": "6eab152fdd6c903bfa9d44545c30655e0d89ae91b1606db80cd677bdd60b7bb8",
+    "provenance": "New deterministic authored synthetic sentence pairs; no examples read from a corpus or test; target is the film.",
+    "selection": "No use for nomination, training, tuning or production promotion. Compare locked SST-dev arm and seed nomination with incumbent only.",
+    "source_sha256": "027e9df4011cd14eb028ade85f6d887b700336ca525ddbceb9d11b9280593fe0"
+  },
+  "metrics": {
+    "incumbent": {
+      "by_frame": {
+        "expectation_foil_first": {
+          "both_correct": 1,
+          "orientation_correct": 9,
+          "pairs": 12,
+          "single_correct": 13
+        },
+        "expectation_target_first": {
+          "both_correct": 0,
+          "orientation_correct": 8,
+          "pairs": 12,
+          "single_correct": 11
+        },
+        "negation_foil_first": {
+          "both_correct": 0,
+          "orientation_correct": 0,
+          "pairs": 12,
+          "single_correct": 10
+        },
+        "negation_target_first": {
+          "both_correct": 1,
+          "orientation_correct": 11,
+          "pairs": 12,
+          "single_correct": 13
+        },
+        "referent_foil_first": {
+          "both_correct": 0,
+          "orientation_correct": 9,
+          "pairs": 24,
+          "single_correct": 21
+        },
+        "referent_target_first": {
+          "both_correct": 6,
+          "orientation_correct": 19,
+          "pairs": 24,
+          "single_correct": 30
+        }
+      },
+      "overall": {
+        "both_correct": 8,
+        "orientation_correct": 56,
+        "pairs": 96,
+        "single_correct": 98
+      }
+    },
+    "nominated": {
+      "by_frame": {
+        "expectation_foil_first": {
+          "both_correct": 1,
+          "orientation_correct": 12,
+          "pairs": 12,
+          "single_correct": 13
+        },
+        "expectation_target_first": {
+          "both_correct": 0,
+          "orientation_correct": 2,
+          "pairs": 12,
+          "single_correct": 11
+        },
+        "negation_foil_first": {
+          "both_correct": 0,
+          "orientation_correct": 1,
+          "pairs": 12,
+          "single_correct": 11
+        },
+        "negation_target_first": {
+          "both_correct": 1,
+          "orientation_correct": 12,
+          "pairs": 12,
+          "single_correct": 13
+        },
+        "referent_foil_first": {
+          "both_correct": 0,
+          "orientation_correct": 8,
+          "pairs": 24,
+          "single_correct": 21
+        },
+        "referent_target_first": {
+          "both_correct": 6,
+          "orientation_correct": 20,
+          "pairs": 24,
+          "single_correct": 30
+        }
+      },
+      "overall": {
+        "both_correct": 8,
+        "orientation_correct": 55,
+        "pairs": 96,
+        "single_correct": 99
+      }
+    }
+  },
+  "nomination": {
+    "arm": "replay",
+    "internal": {
+      "accuracy": 0.9270833333333334,
+      "ce": 0.22260631620883942,
+      "correct": 801,
+      "n": 864
+    },
+    "seed": 129
+  }
+}

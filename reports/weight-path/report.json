@@ -1,0 +1,63 @@
+{
+  "dev": [
+    {
+      "alpha": 0.0,
+      "slices": {
+        "contrast": {
+          "accuracy": 0.723404255319149,
+          "ce": 1.0548458099365234,
+          "correct": 102,
+          "n": 141
+        },
+        "negation": {
+          "accuracy": 0.7166666666666667,
+          "ce": 0.9211790561676025,
+          "correct": 129,
+          "n": 180
+        },
+        "overall": {
+          "accuracy": 0.8165137614678899,
+          "ce": 0.67808997631073,
+          "correct": 712,
+          "n": 872
+        }
+      }
+    },
+    {
+      "alpha": 1.0,
+      "slices": {
+        "contrast": {
+          "accuracy": 0.7446808510638298,
+          "ce": 1.0573126077651978,
+          "correct": 105,
+          "n": 141
+        },
+        "negation": {
+          "accuracy": 0.7277777777777777,
+          "ce": 0.9682989120483398,
+          "correct": 131,
+          "n": 180
+        },
+        "overall": {
+          "accuracy": 0.8222477064220184,
+          "ce": 0.6842399835586548,
+          "correct": 717,
+          "n": 872
+        }
+      }
+    }
+  ],
+  "freeze_sha256": "434b0f8751a6795bf03e148b7103cf3a6992738c9302d949ebb1c39d12aa0ddb",
+  "max_rss_mib": 509.58,
+  "nomination": {
+    "alpha": 0.0,
+    "internal": {
+      "accuracy": 0.9293981481481481,
+      "ce": 0.2873430550098419,
+      "correct": 803,
+      "n": 864
+    }
+  },
+  "original_test_opened": false,
+  "seconds": 17.597941197998807
+}

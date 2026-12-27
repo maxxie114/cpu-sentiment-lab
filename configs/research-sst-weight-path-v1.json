@@ -1,0 +1,5 @@
+{
+  "coefficients_on_confidence": [0.0, 0.25, 0.5, 0.75, 1.0],
+  "incumbent_freeze_sha256": "a07112b0f444fdcc755087dd57245c823b509d6cd175a345a24f045679410ee7",
+  "selection": "Same-architecture, same-lineage parameter path, no fitting. Nominate by old train-internal accuracy then CE then smaller alpha. Report original SST dev on endpoints and nominee only, after freeze. No original test."
+}

@@ -1,0 +1,8 @@
+{
+  "limitations": "Pairs share templates and adjectives, no population accuracy estimate; language is deliberately controlled and not independently human annotated.",
+  "pairs": 96,
+  "probe_sha256": "6eab152fdd6c903bfa9d44545c30655e0d89ae91b1606db80cd677bdd60b7bb8",
+  "provenance": "New deterministic authored synthetic sentence pairs; no examples read from a corpus or test; target is the film.",
+  "selection": "No use for nomination, training, tuning or production promotion. Compare locked SST-dev arm and seed nomination with incumbent only.",
+  "source_sha256": "027e9df4011cd14eb028ade85f6d887b700336ca525ddbceb9d11b9280593fe0"
+}

@@ -1,0 +1,159 @@
+{
+  "arms": {
+    "authentic-pair": [
+      {
+        "seconds": 59.298323474000426,
+        "seed": 31,
+        "slices": {
+          "contrast": {
+            "accuracy": 0.7304964539007093,
+            "ce": 0.691679835319519,
+            "correct": 103,
+            "n": 141
+          },
+          "negation": {
+            "accuracy": 0.7444444444444445,
+            "ce": 0.6107082962989807,
+            "correct": 134,
+            "n": 180
+          },
+          "overall": {
+            "accuracy": 0.8302752293577982,
+            "ce": 0.46456652879714966,
+            "correct": 724,
+            "n": 872
+          }
+        }
+      },
+      {
+        "seconds": 58.21461322700088,
+        "seed": 47,
+        "slices": {
+          "contrast": {
+            "accuracy": 0.7304964539007093,
+            "ce": 0.6787964105606079,
+            "correct": 103,
+            "n": 141
+          },
+          "negation": {
+            "accuracy": 0.7611111111111111,
+            "ce": 0.6057929396629333,
+            "correct": 137,
+            "n": 180
+          },
+          "overall": {
+            "accuracy": 0.8348623853211009,
+            "ce": 0.45482638478279114,
+            "correct": 728,
+            "n": 872
+          }
+        }
+      }
+    ],
+    "stratum-shuffled": [
+      {
+        "seconds": 57.92885692699929,
+        "seed": 31,
+        "slices": {
+          "contrast": {
+            "accuracy": 0.7304964539007093,
+            "ce": 0.6795977354049683,
+            "correct": 103,
+            "n": 141
+          },
+          "negation": {
+            "accuracy": 0.7444444444444445,
+            "ce": 0.6047624945640564,
+            "correct": 134,
+            "n": 180
+          },
+          "overall": {
+            "accuracy": 0.8314220183486238,
+            "ce": 0.4586453437805176,
+            "correct": 725,
+            "n": 872
+          }
+        }
+      },
+      {
+        "seconds": 60.277170407000085,
+        "seed": 47,
+        "slices": {
+          "contrast": {
+            "accuracy": 0.7446808510638298,
+            "ce": 0.6611122488975525,
+            "correct": 105,
+            "n": 141
+          },
+          "negation": {
+            "accuracy": 0.75,
+            "ce": 0.5839110612869263,
+            "correct": 135,
+            "n": 180
+          },
+          "overall": {
+            "accuracy": 0.8337155963302753,
+            "ce": 0.4453413486480713,
+            "correct": 727,
+            "n": 872
+          }
+        }
+      }
+    ]
+  },
+  "authentic_minus_shuffled": {
+    "contrast": {
+      "draws": 10000,
+      "groups": 141,
+      "high_pp": 0.0,
+      "low_pp": -2.8368794326241136,
+      "mean_pp": -0.7092198581560284
+    },
+    "negation": {
+      "draws": 10000,
+      "groups": 180,
+      "high_pp": 2.7777777777777777,
+      "low_pp": -0.5555555555555556,
+      "mean_pp": 0.5555555555555556
+    },
+    "overall": {
+      "draws": 10000,
+      "groups": 872,
+      "high_pp": 0.45871559633027525,
+      "low_pp": -0.45871559633027525,
+      "mean_pp": 0.0
+    }
+  },
+  "initial": {
+    "contrast": {
+      "accuracy": 0.7446808510638298,
+      "ce": 1.0573126077651978,
+      "correct": 105,
+      "n": 141
+    },
+    "negation": {
+      "accuracy": 0.7277777777777777,
+      "ce": 0.9682989120483398,
+      "correct": 131,
+      "n": 180
+    },
+    "overall": {
+      "accuracy": 0.8222477064220184,
+      "ce": 0.6842399835586548,
+      "correct": 717,
+      "n": 872
+    }
+  },
+  "max_rss_mib": 533.29,
+  "nomination": {
+    "arm": "authentic-pair",
+    "internal": {
+      "accuracy": 0.9317129629629629,
+      "ce": 0.2189883291721344,
+      "correct": 805,
+      "n": 864
+    },
+    "seed": 31
+  },
+  "original_test_opened": false
+}

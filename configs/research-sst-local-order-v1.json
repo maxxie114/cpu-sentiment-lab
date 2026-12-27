@@ -1,0 +1,27 @@
+{
+  "base_model": {
+    "model.safetensors": "3f7488822af46101482a7f16d303c8b14daa0ce2d0c5f6d7510729a2f9ecf349",
+    "model.json": "1ed8c9d83ad8cc319e8a38604ddd85a8ac50e301d88c215fd760949e8ada5881",
+    "vocab.txt": "07eced375cec144d27c900241f3e339478dec958f92fddbc551f295c992038a3"
+  },
+  "seeds": [117,129,143],
+  "arms": ["replay","symmetric","signed"],
+  "epochs": 2,
+  "batch_pairs": 48,
+  "roots_per_step": 48,
+  "base_lr": 0.00005,
+  "adapter_lr": 0.00025,
+  "adapter_width": 64,
+  "weight_decay": 0.02,
+  "grad_clip": 1.0,
+  "label_smoothing": 0.025,
+  "ranking_margin": 0.5,
+  "ranking_weight": 0.35,
+  "pair_weight": 0.55,
+  "root_anchor_weight": 0.2,
+  "anchor_temperature": 2.0,
+  "checkpoint_every": 16,
+  "bootstrap_draws": 10000,
+  "bootstrap_seed": 18419,
+  "selection": "Final checkpoint each arm and seed; nominate one artifact using only the historical internal train-root split (max accuracy, then min CE, then earlier arm and seed). One joint SST dev score only after all final weights and nomination are frozen. No test; grouped paired intervals are exploratory."
+}
