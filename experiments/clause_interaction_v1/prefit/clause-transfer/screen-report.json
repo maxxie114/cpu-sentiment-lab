@@ -1,0 +1,86 @@
+{
+  "cpu_s": 139.80284548400002,
+  "elapsed_by_model": {
+    "student": 5.227963899997121,
+    "teacher": 66.62481023299915
+  },
+  "original_test_opened": false,
+  "peak_mib": 843.82,
+  "protocol": "21c75f111dca16ae0a0d107872da2ffef4985bb884b18c3534d79e35759f8a15",
+  "reserved_scored": 0,
+  "summary": {
+    "contrast": {
+      "mean": 0.5037772882378838,
+      "mean_abs_difference": 0.5039864360601081,
+      "median": 0.5013618800704988,
+      "same_strict_sign": 624,
+      "teacher_greater": 1127
+    },
+    "criteria": {
+      "headroom": true,
+      "teacher_mean": true,
+      "teacher_positive": true
+    },
+    "eligible": true,
+    "n": 1133,
+    "student": {
+      "although": {
+        "mean": -0.023345994494736295,
+        "median": -0.008371561892282109,
+        "negative": 673,
+        "positive": 460,
+        "sd": 0.17457086621687554,
+        "zero": 0
+      },
+      "although_reversals": 192,
+      "both_expected": 82,
+      "but": {
+        "mean": -0.017262408814311698,
+        "median": -0.004538967016913087,
+        "negative": 612,
+        "positive": 521,
+        "sd": 0.17659603060582502,
+        "zero": 0
+      },
+      "but_reversals": 212,
+      "interaction": {
+        "mean": 0.0030417928402122984,
+        "median": 0.0008612296766433158,
+        "negative": 507,
+        "positive": 626,
+        "sd": 0.03019142599098611,
+        "zero": 0
+      }
+    },
+    "teacher": {
+      "although": {
+        "mean": -0.36519009588465057,
+        "median": -0.2923267911327372,
+        "negative": 1083,
+        "positive": 50,
+        "sd": 0.3181462433293319,
+        "zero": 0
+      },
+      "although_reversals": 501,
+      "both_expected": 1082,
+      "but": {
+        "mean": 0.6484480662715416,
+        "median": 0.7609798276676778,
+        "negative": 1,
+        "positive": 1132,
+        "sd": 0.2616105842787445,
+        "zero": 0
+      },
+      "but_reversals": 904,
+      "interaction": {
+        "mean": 0.5068190810780961,
+        "median": 0.5024184257636185,
+        "negative": 2,
+        "positive": 1131,
+        "sd": 0.23954959694479616,
+        "zero": 0
+      }
+    }
+  },
+  "wall_s": 71.85564336300013
+}

@@ -1,0 +1,106 @@
+{
+  "anchor": "old-l2sp-461",
+  "arch": {
+    "dropout": 0.12,
+    "heads": 4,
+    "layers": 3,
+    "max_len": 64,
+    "vocab_size": 30522,
+    "width": 256
+  },
+  "budget_s": 360.0,
+  "ce_weight": 0.75,
+  "checkpoints": [
+    71,
+    142,
+    213,
+    284
+  ],
+  "contrasts": [
+    "true_minus_null",
+    "true_minus_parent",
+    "null_minus_parent"
+  ],
+  "decay": 0.02,
+  "draws": 20000,
+  "engine": "5f7eab6dbcb1f7c7991854ce3d40b347d740e40971e5e9845b4e314a0392f2bc",
+  "epochs": 4,
+  "evaluator": "04eb318d0c8535d643280fe0f773fd07ba31dcf6c1ccf3cbf775b56cec7ccb9a",
+  "frozen_embedding": "0186498fddbd23f6815ab48ce32653f7d9db77707f594870772a60bb2365e49a",
+  "lr": 0.00018,
+  "metric_helper": "235e3a5b18e566224aceb3143e5d1f919998c0ac0363a1a8900a430a7e340340",
+  "n_roots": 5479,
+  "name": "clause-interaction-transfer-v1",
+  "nominee": "unchanged seed201",
+  "order": [
+    "557-null",
+    "557-true",
+    "563-true",
+    "563-null"
+  ],
+  "ordered_inputs": "37f0ba260ddf9de6945fa76fa6c4bf1298a2783ce1d751c0ae670985f36ad4a8",
+  "origin": "81423f87571da809fe04b3fdf9046f1db652ecb0814056629a212399d4feeda0",
+  "original_test_opened": false,
+  "parent_freeze": "cf19e88b8bddef919e9cbb70838b33e93ea5e7a064074f1a906d35d61b7a303b",
+  "parent_model": "573582a9d01f1dd3465937e51277601bd64b17d65168233bcd93618f011997f7",
+  "parent_prediction": "d690e74f6b7a2f4424513fc49320ba80ab95e15695e58931cb626cb6673083a8",
+  "parent_report": "6850f66248e53ead27c069faef0510b8f5cf836fe0cfc9efb1f6a54af65373bc",
+  "primary": "true_minus_null",
+  "reservation_s": 105.0,
+  "reserved_digest": "92d46e3950512b682601edc55a692f771161c7822a8548117b96105894aaad52",
+  "reserved_pairs": 284,
+  "rng": 20270103,
+  "root_order": "bea7cbdd1b6c733da7e4166b32464347971a3d2b0a84e197ab6a4a3eec4672e8",
+  "rows": "afdac0539efed194fef3b65cd6e9f62e1b1f2227f92f63bbe4f6ee839bc89b7f",
+  "runtime": {
+    "cpu": "Intel(R) Xeon(R) Processor @ 2.90GHz",
+    "env": {
+      "MKL_NUM_THREADS": "2",
+      "NUMEXPR_NUM_THREADS": "2",
+      "OMP_NUM_THREADS": "2",
+      "OPENBLAS_NUM_THREADS": "2"
+    },
+    "kernel": "6.18.67",
+    "machine": "x86_64",
+    "numpy_build": "5fffb35eb220f733b8a1e23c4159825c746bd0b0664a11e5efca8a95e16596fa",
+    "packages": {
+      "numpy": "2.0.2",
+      "pyarrow": "19.0.1",
+      "safetensors": "0.5.3",
+      "scikit-learn": "1.6.1",
+      "scipy": "1.13.1",
+      "tokenizers": "0.21.0",
+      "torch": "2.5.1+cpu",
+      "transformers": "4.48.3"
+    },
+    "python": "3.9.25",
+    "torch_build": "ece527338e8b75c5f451a57d5f188b56ebd6a6a3a60075ee1a5c467823127ec0"
+  },
+  "schedules": {
+    "557": "dcb2e65c12fcecea96ea4c8bfba1a5fc4cb73ce40adfcecc438a29df7b892d85",
+    "563": "90d54ea0b28ccdedac7dbe7f225f88a16cb8d5f277f95f25714c7c11c9342c80"
+  },
+  "scope": "Repeatedly reused development; two shuffles, one trained parent. Synthetic scores describe behavior, not accuracy.",
+  "screen": "21c75f111dca16ae0a0d107872da2ffef4985bb884b18c3534d79e35759f8a15",
+  "screen_audit": "0b78f192cc350a8ead84bbe9e737ccf182cccb37613334c3b791aeda1f9172ef",
+  "screen_receipt": "aac182c0674b57f13a0fe6d9f6f9b7650b587fd52410e7b6ffead1edb8bcddf1",
+  "seeds": [
+    557,
+    563
+  ],
+  "smoothing": 0.035,
+  "source": {
+    "DESIGN.md": "e686bf400c5382bb0b284582106bbb2c9bc7f34bca6c7a7579eb3425d800d21f",
+    "fit_interaction.py": "88fd9d1b0ef3de7c36205819a870ed7d2728375674e83e8224822668c22954cd",
+    "interaction.py": "59f8d0db8062abc36efbdd9032f7de6d84aec2a80f118addac2be8115db9d6d3",
+    "score_interaction.py": "bcf2394c5c54997c5271702b06239544220677ce114e48f8f8752201c2d9c39a",
+    "screen-audit.json": "0b78f192cc350a8ead84bbe9e737ccf182cccb37613334c3b791aeda1f9172ef",
+    "screen-report.json": "9720db1795d6fa4e688d92b3c52032276899e81ff7ee426b24c42797f2906b7a",
+    "test_interaction.py": "e21a2eba4b4ebe420b184ec27a414e42d4ecb245971ffb38a4df79c1beb31e2f"
+  },
+  "steps": 284,
+  "synthetic_weight": 1.0,
+  "target_digest": "1a29ffd027453e464ed47687b9df9035c48aec8fb17cc70d80cacbeddd509cb0",
+  "train_digest": "2d3d324b62a253e2cab7d1be48c49cf6b4593a4866df4de876bac868a7a11cb4",
+  "training_pairs": 1133
+}
