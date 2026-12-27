@@ -1,0 +1,45 @@
+Verified 4 folds, 4,872 roots, 9,744 paired decisions, six intervals, 28 table rows.
+Original lexical and student freezes, purged inputs, query order, counts, CE and repair/regression totals agree.
+Rotated ratio agreement net 177 plain net 145 ratio-only contrast (pp) 0.3284 bounds [-0.2258, 0.9031]
+Ordinary ratio agreement net 187 plain net 159 ratio-only contrast (pp) 0.2874 bounds [-0.2258, 0.8005]
+test_agree (test_operator.Toy) ... ok
+test_bad_lexical (test_operator.Toy) ... ok
+test_binary_cache (test_operator.Toy) ... ok
+test_cosine_rescale (test_operator.Toy) ... ok
+test_invert_reference (test_operator.Toy) ... ok
+test_mask (test_operator.Toy) ... ok
+test_no_change (test_operator.Toy) ... ok
+test_numerics (test_operator.Toy) ... ok
+test_scale_zero (test_operator.Toy) ... ok
+test_tie (test_operator.Toy) ... ok
+test_counts (test_proxy.Distribution) ... ok
+test_exact_small (test_proxy.Distribution) ... ok
+test_opposite (test_proxy.Distribution) ... ok
+test_plan (test_proxy.Distribution) ... ok
+test_sparse (test_proxy.Distribution) ... ok
+test_stratified (test_proxy.Distribution) ... ok
+test_cosine (test_proxy.Evidence) ... ok
+test_extra_matched (test_proxy.Evidence) ... ok
+test_fold_zero (test_proxy.Evidence) ... ok
+test_interval (test_proxy.Evidence) ... ok
+test_inventory (test_proxy.Evidence) ... ok
+test_loss (test_proxy.Evidence) ... ok
+test_magnitude (test_proxy.Evidence) ... ok
+test_mismatched_fold (test_proxy.Evidence) ... ok
+test_net (test_proxy.Evidence) ... ok
+test_parent (test_proxy.Evidence) ... ok
+test_portable (test_proxy.Evidence) ... ok
+test_shift (test_proxy.Evidence) ... ok
+test_solver (test_proxy.Evidence) ... ok
+test_specificity (test_proxy.Evidence) ... ok
+test_truth (test_proxy.Evidence) ... ok
+test_changed_destination (test_interface.Interface) ... ok
+test_integrity (test_interface.Interface) ... ok
+test_not_folder (test_interface.Interface) ... ok
+test_relative_parent (test_interface.Interface) ... ok
+test_unpaired_parents (test_interface.Interface) ... ok
+
+----------------------------------------------------------------------
+Ran 36 tests in 4.258s
+
+OK

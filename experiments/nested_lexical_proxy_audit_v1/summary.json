@@ -1,0 +1,227 @@
+{
+  "contrasts": {
+    "rotated": {
+      "plain": {
+        "away": 284,
+        "both_away": 37,
+        "both_toward": 56,
+        "by_truth": {
+          "right": {
+            "decisions": 8152,
+            "delta_ce": -0.05161136059652727,
+            "fixes": 310,
+            "losses": 168,
+            "net": 142
+          },
+          "wrong": {
+            "decisions": 1592,
+            "delta_ce": 0.005046598534750091,
+            "fixes": 116,
+            "losses": 119,
+            "net": -3
+          }
+        },
+        "cosine_delta": 0.07153331905162919,
+        "interval_pp": [
+          0.90311986863711,
+          2.0730706075533663
+        ],
+        "net": 145,
+        "opposite": 22,
+        "per_seed_net": [
+          72,
+          73
+        ],
+        "pp": 1.4880952380952381,
+        "toward": 429
+      },
+      "ratio": {
+        "away": 268,
+        "both_away": 30,
+        "both_toward": 63,
+        "by_truth": {
+          "right": {
+            "decisions": 8174,
+            "delta_ce": -0.05481833391722743,
+            "fixes": 319,
+            "losses": 161,
+            "net": 158
+          },
+          "wrong": {
+            "decisions": 1570,
+            "delta_ce": 0.02253721956933008,
+            "fixes": 107,
+            "losses": 126,
+            "net": -19
+          }
+        },
+        "cosine_delta": 0.06921740440675694,
+        "interval_pp": [
+          1.2315270935960592,
+          2.4014778325123154
+        ],
+        "net": 177,
+        "opposite": 22,
+        "per_seed_net": [
+          54,
+          123
+        ],
+        "pp": 1.8165024630541873,
+        "toward": 445
+      },
+      "specificity": {
+        "away": 73,
+        "both_away": 7,
+        "both_toward": 14,
+        "interval_pp": [
+          -0.2257799671592775,
+          0.90311986863711
+        ],
+        "net": 32,
+        "opposite": 3,
+        "per_seed_net": [
+          -9,
+          25
+        ],
+        "pp": 0.3284072249589491,
+        "toward": 89
+      }
+    },
+    "uniform": {
+      "plain": {
+        "away": 254,
+        "both_away": 28,
+        "both_toward": 46,
+        "by_truth": {
+          "right": {
+            "decisions": 8152,
+            "delta_ce": -0.03191766447256433,
+            "fixes": 288,
+            "losses": 158,
+            "net": 130
+          },
+          "wrong": {
+            "decisions": 1592,
+            "delta_ce": -0.42960735704540576,
+            "fixes": 96,
+            "losses": 125,
+            "net": -29
+          }
+        },
+        "cosine_delta": 0.06566526462320055,
+        "interval_pp": [
+          1.0775862068965518,
+          2.185960591133005
+        ],
+        "net": 159,
+        "opposite": 24,
+        "per_seed_net": [
+          97,
+          62
+        ],
+        "pp": 1.6317733990147782,
+        "toward": 413
+      },
+      "ratio": {
+        "away": 240,
+        "both_away": 24,
+        "both_toward": 50,
+        "by_truth": {
+          "right": {
+            "decisions": 8174,
+            "delta_ce": -0.030348838028598973,
+            "fixes": 295,
+            "losses": 151,
+            "net": 144
+          },
+          "wrong": {
+            "decisions": 1570,
+            "delta_ce": -0.44334796888589967,
+            "fixes": 89,
+            "losses": 132,
+            "net": -43
+          }
+        },
+        "cosine_delta": 0.06212736717405232,
+        "interval_pp": [
+          1.3649425287356323,
+          2.4733169129720856
+        ],
+        "net": 187,
+        "opposite": 24,
+        "per_seed_net": [
+          69,
+          118
+        ],
+        "pp": 1.9191297208538587,
+        "toward": 427
+      },
+      "specificity": {
+        "away": 68,
+        "both_away": 5,
+        "both_toward": 9,
+        "interval_pp": [
+          -0.2257799671592775,
+          0.8004926108374384
+        ],
+        "net": 28,
+        "opposite": 6,
+        "per_seed_net": [
+          -14,
+          28
+        ],
+        "pp": 0.28735632183908044,
+        "toward": 82
+      }
+    }
+  },
+  "decisions": 9744,
+  "discordant": 425,
+  "max_alternate_cosine_gap": 1.2378134073287583e-09,
+  "policies": {
+    "aligned": {
+      "agreement": {
+        "plain": 8536,
+        "ratio": 8586
+      },
+      "ce": 0.3948389935554936,
+      "correct": 8054,
+      "cosine": {
+        "plain": 0.885019539489982,
+        "ratio": 0.9051681153292682
+      },
+      "mean_abs": 2.196930364865526
+    },
+    "rotated": {
+      "agreement": {
+        "plain": 8391,
+        "ratio": 8409
+      },
+      "ce": 0.4371934297947761,
+      "correct": 7915,
+      "cosine": {
+        "plain": 0.8134862204383528,
+        "ratio": 0.8359507109225113
+      },
+      "mean_abs": 1.9005811786266082
+    },
+    "uniform": {
+      "agreement": {
+        "plain": 8377,
+        "ratio": 8399
+      },
+      "ce": 0.49173223177353864,
+      "correct": 7953,
+      "cosine": {
+        "plain": 0.8193542748667815,
+        "ratio": 0.8430407481552159
+      },
+      "mean_abs": 3.038113976674967
+    }
+  },
+  "proxy_correct": {
+    "plain": 4076,
+    "ratio": 4087
+  },
+  "roots": 4872
+}
