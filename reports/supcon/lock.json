@@ -1,0 +1,72 @@
+{
+  "adaptive_after_prior_dev": true,
+  "adaptive_supcon_source": "081427e70922264255e8db9f79bb16aa8632ec12ad3230a6cadaef5d57a74c7c",
+  "base": {
+    "model.json": "dd091810de52da328706db3d1c2b101b9cbb7df338e30c644f75831da0118f3a",
+    "model.safetensors": "48098cd2ef048d74265b76009ab8112f480c9df9bf6ba7f56dfd57ebd048207a",
+    "vocab.txt": "07eced375cec144d27c900241f3e339478dec958f92fddbc551f295c992038a3"
+  },
+  "control_evidence": {
+    "controls": {
+      "401": {
+        "bundle": {
+          "model.json": "9ddfc507f3fff85b50987862276abb01d12898a261eb98942afde2f93a2ab077",
+          "model.safetensors": "572451e3b0fb9f992d31775c66563e7a55879e6f55012ab1404402c7616c60f4",
+          "vocab.txt": "07eced375cec144d27c900241f3e339478dec958f92fddbc551f295c992038a3"
+        },
+        "prediction_sha256": "f4a83219542cc56adc22938d4c243ecef01b1c5254b412b94664e86f1d4f790e"
+      },
+      "409": {
+        "bundle": {
+          "model.json": "94eeb9943866285c1a37a7db96169feeec349b144a6514cb2336923982051043",
+          "model.safetensors": "aafb4971ac778ac53cc15edaa147365cfcc776d91991b04e97c49b0f5c9804d6",
+          "vocab.txt": "07eced375cec144d27c900241f3e339478dec958f92fddbc551f295c992038a3"
+        },
+        "prediction_sha256": "20b2567f7cef9e4a2a9dd3b96600ee6e79787de197043c1d20aee0b5b7785e7e"
+      }
+    },
+    "prior_freeze_sha256": "703becb90359681894dc88b8a5727c3e2e9e2eb165a3eb94a55b7ab0cd87ab4f"
+  },
+  "dataset": {
+    "sst/stsa.binary.dev": "02fedc82855dbdcabe82c65ed1af6c6570788eaac51073cdb35ee8c7784426d1",
+    "sst/stsa.binary.train": "71c04bcc41291fa47454dd670df701b14ee9249156babeaac404cfe2c8d74338",
+    "sst/stsa.fine.dev": "b2f76c62b960f9fda5c6d751edb125abab4f878eb94a8754239b7f4af647f4c3",
+    "sst/stsa.fine.train": "9b52b5f686ed438d4d0274c385369251b3d579b578fddd340ba8a9bae2ca4bee",
+    "train-00000-of-00001.parquet": "c7921283b75a42e685f50edecb96798607ea0fcbfd0739ee8975f22c12d55f09"
+  },
+  "lineage": "Random-initialized Transformer; inherits pretrained DistilBERT SST-2 supervision and pretrained WordPiece vocabulary",
+  "old_tests_opened": false,
+  "prior_config": "c4fd68f81261b63fddae1508b1dc8bf489c6048ee181af3fa1798377b54ecfff",
+  "protocol": {
+    "arms": [
+      "supcon"
+    ],
+    "batch": 96,
+    "checkpoint_every": 16,
+    "epochs": 1,
+    "lr": 6.5e-05,
+    "rdrop_weight": 0.0,
+    "seeds": [
+      401,
+      409
+    ],
+    "self_weight": 0.3,
+    "smoothing": 0.025,
+    "supcon_temp": 0.3,
+    "supcon_weight": 0.1,
+    "teacher_margin_cap": 5.0,
+    "temperature": 2.5,
+    "weight_decay": 0.02
+  },
+  "source": {
+    "data.py": "76570abe9976e62c00b409dea9f090a53332e06bff85dc5353b9f8357e160d49",
+    "kd_cache.py": "4c11b898a9a753de6093a6accdac5e56693242fa9626fc18b70581d0d70ea9fd",
+    "model.py": "89b49c292210b17b2d01b65440e2e8a59764b0e907ff026184b67b3e78f46088",
+    "rdrop_continuation.py": "050ca7a2fea65f1d1028c61c387a72afc0c306d96f8dc6085b372cd698134c13",
+    "repr_data.py": "68dcd61815bae2b74987f46ba11a0a471f341773e16a780db4aa81e1feeb0c59",
+    "repr_model.py": "b6d5bc78865d95b3f01165f3217a9e55bd992681bb04463cc7e1ef10a7ee248d",
+    "repr_train.py": "eab634c385a1b9ccbf1dd60c7585bdf5fa4728241d28e64138f50795c15f57ef",
+    "scratch_data.py": "61c93cb947cea7406f62abeae81939a148bd87d5af90a8b0d62912bf7bb6e858",
+    "scratch_plus.py": "c1b50ab6f7df615c7c8a8749069da7de85bcba41c5a3134f5d1ced4ff062d89f"
+  }
+}
