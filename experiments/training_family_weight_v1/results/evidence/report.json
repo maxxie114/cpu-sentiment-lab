@@ -1,0 +1,148 @@
+{
+  "consider_replication": false,
+  "contrasts": {
+    "family_minus_rotated": {
+      "ce_change": -0.005195926957881403,
+      "difference": -0.004680851063829788,
+      "fixed": 69,
+      "interval": [
+        -0.01446808510638298,
+        0.005106382978723404
+      ],
+      "lost": 80,
+      "n": 2350,
+      "seeds": {
+        "601": {
+          "difference": -0.005106382978723404,
+          "fixed": 30,
+          "lost": 36
+        },
+        "607": {
+          "difference": -0.00425531914893617,
+          "fixed": 39,
+          "lost": 44
+        }
+      }
+    },
+    "family_minus_uniform": {
+      "ce_change": -0.009146276339648596,
+      "difference": 0.000851063829787234,
+      "fixed": 74,
+      "interval": [
+        -0.00978723404255319,
+        0.01148936170212766
+      ],
+      "lost": 72,
+      "n": 2350,
+      "seeds": {
+        "601": {
+          "difference": -0.001702127659574468,
+          "fixed": 30,
+          "lost": 32
+        },
+        "607": {
+          "difference": 0.003404255319148936,
+          "fixed": 44,
+          "lost": 40
+        }
+      }
+    },
+    "rotated_minus_uniform": {
+      "ce_change": -0.003950349381767193,
+      "difference": 0.005531914893617021,
+      "fixed": 69,
+      "interval": [
+        -0.003404255319148936,
+        0.01446808510638298
+      ],
+      "lost": 56,
+      "n": 2350,
+      "seeds": {
+        "601": {
+          "difference": 0.003404255319148936,
+          "fixed": 35,
+          "lost": 31
+        },
+        "607": {
+          "difference": 0.007659574468085106,
+          "fixed": 34,
+          "lost": 25
+        }
+      }
+    }
+  },
+  "cpu_s": 8.471902785,
+  "draws": 20000,
+  "elapsed_s": 6.861859873999492,
+  "freeze": "4b26c8db239fce7e7d7d9b0aae15331c78d34a093eb5c7cdf0f0c0fe5dda2e93",
+  "gate": {
+    "log_loss_both": true,
+    "net_both": false,
+    "strict_both_starts": false
+  },
+  "models": {
+    "601-family": {
+      "accuracy": 0.7736170212765957,
+      "ce": 0.5971694007852348,
+      "correct": 909,
+      "n": 1175
+    },
+    "601-rotated": {
+      "accuracy": 0.7787234042553192,
+      "ce": 0.6167336913204134,
+      "correct": 915,
+      "n": 1175
+    },
+    "601-uniform": {
+      "accuracy": 0.7753191489361703,
+      "ce": 0.611134991599374,
+      "correct": 911,
+      "n": 1175
+    },
+    "607-family": {
+      "accuracy": 0.7974468085106383,
+      "ce": 0.5461478644463725,
+      "correct": 937,
+      "n": 1175
+    },
+    "607-rotated": {
+      "accuracy": 0.8017021276595745,
+      "ce": 0.5369754278269568,
+      "correct": 942,
+      "n": 1175
+    },
+    "607-uniform": {
+      "accuracy": 0.7940425531914893,
+      "ce": 0.5504748263115307,
+      "correct": 933,
+      "n": 1175
+    }
+  },
+  "original_dev_opened": false,
+  "original_test_opened": false,
+  "pooled": {
+    "family": {
+      "accuracy": 0.7855319148936171,
+      "ce": 0.5716586326158037,
+      "correct": 1846,
+      "n": 2350
+    },
+    "rotated": {
+      "accuracy": 0.7902127659574468,
+      "ce": 0.5768545595736851,
+      "correct": 1857,
+      "n": 2350
+    },
+    "uniform": {
+      "accuracy": 0.7846808510638298,
+      "ce": 0.5808049089554523,
+      "correct": 1844,
+      "n": 2350
+    }
+  },
+  "primary": "family_minus_rotated",
+  "protocol": "4e4d37bbd565cba7772ccaf7dd5847fd642bb9eb650d688b97986cca596e70c2",
+  "rng": 20270106,
+  "roots": 1175,
+  "scope": "Exploratory training fold 0. Pretrained WordPiece vocabulary only. No official validation or promotion."
+}
