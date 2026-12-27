@@ -1,0 +1,8 @@
+synthetic identity bfa61207283ae3ceed0a2f4da5123821716f10d2d82a4189addfe5ac56611f24
+step 6 anonymous after update MiB 1043.3 max RSS MiB 1155.7 total anon+kernel MiB 2770.9
+step 7 anonymous after update MiB 1934.5 max RSS MiB 2046.9 total anon+kernel MiB 3663.8
+step 11 anonymous after update MiB 1954.8 max RSS MiB 2067.3 total anon+kernel MiB 3684.2
+step 16 anonymous after update MiB 1844.4 max RSS MiB 2067.1 total anon+kernel MiB 3573.5
+step 24 anonymous after update MiB 1844.4 max RSS MiB 2067.1 total anon+kernel MiB 3573.6
+step 39 anonymous after update MiB 1844.5 max RSS MiB 2067.1 total anon+kernel MiB 3573.6
+synthetic 39 elapsed 19.449257138001485 sampled anon MiB 1954.828125 peak group after update MiB 3684.1875

@@ -1,0 +1,17 @@
+13 linked records and replay prefixes. Two unclosed reservations charged at 180 seconds each.
+Partial seed 503: 2990/5082, charged 1573.608989s, remaining 826.391011s. No score.
+test_last_record_change (test_verify_recovery.RecoveryTests) ... ok
+test_late_close (test_verify_recovery.RecoveryTests) ... ok
+test_missing_open (test_verify_recovery.RecoveryTests) ... ok
+test_no_false_completion (test_verify_recovery.RecoveryTests) ... ok
+test_signaled_wrong_rng (test_verify_recovery.RecoveryTests) ... ok
+test_snapshot (test_verify_recovery.RecoveryTests) ... ok
+test_unrecorded_refund (test_verify_recovery.RecoveryTests) ... ok
+test_wrong_payload (test_verify_recovery.RecoveryTests) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.008s
+
+OK
+13 linked records and replay prefixes. Two unclosed reservations charged at 180 seconds each.
+Partial seed 503: 2990/5082, charged 1573.608989s, remaining 826.391011s. No score.

@@ -1,0 +1,38 @@
+{
+  "archive_roundtrip_confirmed": true,
+  "charged_s": 1573.608988926997,
+  "completed_seeds": 0,
+  "frozen": false,
+  "full_steps": 5082,
+  "jemalloc_library_sha256": "99d2ff028c115cfba4d8e249bca417e03b36e650b257550e687b52ac40be65bf",
+  "max_ram_bytes": 4294967296,
+  "private_payloads_checked": 13,
+  "protocol_sha256": "867dafff986f89998faf34a57c022cdff3ec79951dee4588abd72601840ff599",
+  "remaining_s": 826.391011073003,
+  "scope": "Partial seed only. Observation after the third window; no evaluation. OOM counts and archive verification are operator observations, not derivable from anonymous hashes.",
+  "scored": false,
+  "seed": 503,
+  "synthetic_identity": "bfa61207283ae3ceed0a2f4da5123821716f10d2d82a4189addfe5ac56611f24",
+  "terminal_record_sha256": "2304a5430c8c50b1652e3edafe5643f7c6e80f67ec42ff639c88570ea4509492",
+  "through_step": 2990,
+  "windows": [
+    {
+      "number": 1,
+      "oom_kill_total": 1,
+      "result": "exit 137",
+      "step": 230
+    },
+    {
+      "number": 2,
+      "oom_kill_total": 2,
+      "result": "SIGKILL",
+      "step": 230
+    },
+    {
+      "number": 3,
+      "oom_kill_total": 2,
+      "result": "exit 0 at planned boundary",
+      "step": 2990
+    }
+  ]
+}
