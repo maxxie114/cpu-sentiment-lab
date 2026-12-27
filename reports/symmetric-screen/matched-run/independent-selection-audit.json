@@ -1,0 +1,19 @@
+{
+  "stage": "post-selection, pre-training, read-only independent review",
+  "method": "independent reconstruction of exact selected keys and eligible train-tree occurrences",
+  "selected_slots": 756,
+  "per_label": 378,
+  "distinct_designated_witness_roots_per_arm": 756,
+  "shared_designated_witness_roots": 0,
+  "selected_pair_label_and_untruncated_token_lengths_match": true,
+  "selected_key_neutral_or_opposing_binary_grade_groups": 0,
+  "selected_old_keys_in_any_original_broad_witness_tree": 0,
+  "selected_broad_keys_in_any_original_old_witness_tree": 0,
+  "all_8544_train_roots_match_canonical_text_and_grade_multiset": true,
+  "eligible_historical_train_root_trees": 6039,
+  "all_selected_witnesses_verified": true,
+  "selection_and_public_package_hashes_verified": true,
+  "model_inference_or_training_performed": false,
+  "original_test_opened": false,
+  "limitations": "Exact normalized keys only; not near-duplicate or corpus-wide disjointness. Public publication is not an independently trusted timestamp or blind preregistration."
+}

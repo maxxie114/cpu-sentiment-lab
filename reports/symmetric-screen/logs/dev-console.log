@@ -1,0 +1,64 @@
+{
+  "freeze_sha256": "4e3d1b14a24bf13bec3694ab534498d39534832207682fdc675aebf4915d6f78",
+  "split": "original repeatedly reused SST dev",
+  "primary": "binary accuracy",
+  "results": {
+    "old-461": {
+      "name": "old-461",
+      "n": 872,
+      "correct": 734,
+      "accuracy": 0.8417431116104126,
+      "cross_entropy": 0.5965306758880615,
+      "model_sha256": "122e3dc824072cf5b507e4e3815e19dbae1a82021550a0f3cdf5d121050b6c4f",
+      "dev_rows_sha256": "afdac0539efed194fef3b65cd6e9f62e1b1f2227f92f63bbe4f6ee839bc89b7f"
+    },
+    "broad-461": {
+      "name": "broad-461",
+      "n": 872,
+      "correct": 730,
+      "accuracy": 0.8371559381484985,
+      "cross_entropy": 0.5815969109535217,
+      "model_sha256": "ba2261bfc40fda020a7df06f5b39b2b1882ef5f185df1a5f33a2a84662dd17ca",
+      "dev_rows_sha256": "afdac0539efed194fef3b65cd6e9f62e1b1f2227f92f63bbe4f6ee839bc89b7f"
+    },
+    "old-467": {
+      "name": "old-467",
+      "n": 872,
+      "correct": 734,
+      "accuracy": 0.8417431116104126,
+      "cross_entropy": 0.5783675909042358,
+      "model_sha256": "0d70491423b908146ab3d14c1620f87620cae3517181d59cc2b29740fa07ec1c",
+      "dev_rows_sha256": "afdac0539efed194fef3b65cd6e9f62e1b1f2227f92f63bbe4f6ee839bc89b7f"
+    },
+    "broad-467": {
+      "name": "broad-467",
+      "n": 872,
+      "correct": 735,
+      "accuracy": 0.8428899049758911,
+      "cross_entropy": 0.5767078399658203,
+      "model_sha256": "1bc4850c6ee7f8eec0ce647b1fa046b7642da1717a4e754f3ea1fadae27ad414",
+      "dev_rows_sha256": "afdac0539efed194fef3b65cd6e9f62e1b1f2227f92f63bbe4f6ee839bc89b7f"
+    }
+  },
+  "paired": [
+    {
+      "seed": 461,
+      "broad_minus_old": -0.0045871559633027525,
+      "corrected": 3,
+      "newly_wrong": 7
+    },
+    {
+      "seed": 467,
+      "broad_minus_old": 0.0011467889908256881,
+      "corrected": 7,
+      "newly_wrong": 6
+    }
+  ],
+  "primary_mean_broad_minus_old": -0.0017201834862385322,
+  "paired_group_bootstrap_95": [
+    -0.007454128440366973,
+    0.0034403669724770644
+  ],
+  "caveat": "Post-prior-dev adaptive symmetric source selection, reused dev, two seeds share one base; source sets differ in content and difficulty.",
+  "original_test_opened": false
+}

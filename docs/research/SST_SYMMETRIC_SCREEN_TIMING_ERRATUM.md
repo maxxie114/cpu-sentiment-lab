@@ -1,0 +1,9 @@
+# Timing qualification: parallel feasibility review
+
+This is a post-run correction to the provenance description, not a change to the original protocol, selection, weights, checkpoints or reused-dev scores.
+
+The follow-up design/code/input-hash package was publicly available and download-verified before the **final 756-slot selection was generated**. That selection package was publicly available and download-verified before fitting. However, a separate read-only reviewer was asked to assess the prospective filters before the design package was published. Its delayed report says it independently scanned eligible training-tree data and computed aggregate feasibility counts. The report arrived only after the study had completed; the reviewer’s actual scan time relative to package publication is not established by the available report.
+
+Consequently, do **not** claim that the published design package preceded every prospective feasibility scan, or treat it as a blind preregistration or independently trusted timestamp. The assistant carrying out the selection did not receive this review's findings before publication; previous study outcomes and audits were already known to the research process. The final selected indices were generated after package publication and before training. The late review used no model outputs or original SST/IMDb/Yelp test examples.
+
+The reviewer reported that the initial conflict and cross-tree-key filters leave 1,058 candidate pairs across 782 old designated roots, consistent with the recorded final-selection audit. It estimated a root/class-constrained maximum of 387 pairs per class; this is an external review estimate, not a new separately verified optimization result. The predeclared deterministic root-choice-then-balance rule selected **378 per class**, and was not designed to maximize sample count. No model was retrained and the exploratory −0.17 pp reused-dev contrast remains unchanged.
