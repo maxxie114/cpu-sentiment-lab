@@ -1,0 +1,10 @@
+Checked 6 feature views, 5 training folds and 3 independently reconstructed views.
+counts 4506 / 6047 74.516 percent
+full 5028 / 6047 83.149 percent
+leading 4954 / 6047 81.925 percent
+permuted 3862 / 6047 63.866 percent
+rounded 4954 / 6047 81.925 percent
+tail 4441 / 6047 73.441 percent
+Full minus leading: 1.2237 pp. Training probe only, not an independent student result.
+............                                                             [100%]
+12 passed in 1.27s

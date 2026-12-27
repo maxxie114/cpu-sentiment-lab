@@ -1,0 +1,51 @@
+{
+  "aggregate": "2c9992278ecf50838f034327806b11e006e2584587e811677f92b6c265f3d584",
+  "checks": {
+    "full": {
+      "by_fold": [
+        969,
+        1023,
+        1003,
+        1006,
+        1027
+      ],
+      "correct": 5028,
+      "fixed": 212,
+      "lost": 138,
+      "max_relative_penalty_error": 7.750469821488082e-09,
+      "sse_error": 1.984014033951098e-06
+    },
+    "leading": {
+      "by_fold": [
+        955,
+        1008,
+        989,
+        992,
+        1010
+      ],
+      "correct": 4954,
+      "fixed": 0,
+      "lost": 0,
+      "max_relative_penalty_error": 9.570621894994247e-08,
+      "sse_error": 0.0009232529600922135
+    },
+    "rounded": {
+      "by_fold": [
+        955,
+        1008,
+        989,
+        992,
+        1010
+      ],
+      "correct": 4954,
+      "fixed": 0,
+      "lost": 0,
+      "max_relative_penalty_error": 2.220446049250313e-16,
+      "sse_error": 0.0
+    }
+  },
+  "folds": 5,
+  "peak_mib": 577.18359375,
+  "variance_retained": 0.6600774105206549,
+  "wall_s": 5.426749829999608
+}
