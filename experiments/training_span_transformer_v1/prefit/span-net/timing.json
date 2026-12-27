@@ -1,0 +1,259 @@
+{
+  "all_projection_s": 1058.6218186602782,
+  "arch": {
+    "dropout": 0.12,
+    "heads": 4,
+    "layers": 2,
+    "lexical": 32,
+    "max_len": 64,
+    "vocab_size": 30522,
+    "width": 64
+  },
+  "arm_projection_s": 53.25166954566339,
+  "checkpoint_bytes": 13253432,
+  "folds": [
+    {
+      "fold": 0,
+      "labels_digest": "635da91a8d720a28b1606dfc4dc7a73fa846a73a2b307ca49b4cf42ef95ecd2c",
+      "lengths_digest": "938b68d83ea1de6893334c1878cae42b5dfe8e5cea5fe38830cfe8cf7af5c84d",
+      "matched": 8172,
+      "methods": {
+        "matched_block": {
+          "exposed_phrases_left": 0,
+          "fit_hash": "1c760551a118501c2d2f440a13a56fdae673a5450c6cc296708b27a0dfe2126c",
+          "n": 56863,
+          "ordered_hash": "85cce96fe6c22d7b14c3247e10e12cfed9a34ade059f1a39a1f238b059f7023b",
+          "positions": 735362,
+          "positive": 31951
+        },
+        "placebo": {
+          "exposed_phrases_left": 8172,
+          "fit_hash": "ec943f4e47ddb54e7d4cb184beaf33771758784edf45a0a1b654370039c22196",
+          "n": 56863,
+          "ordered_hash": "8f3f8e84086af37164da8a9128f3979d642a6c13928fe58ed84b9be525104bc6",
+          "positions": 735362,
+          "positive": 31951
+        }
+      },
+      "overlap_roots": 1128,
+      "query_count": 1175,
+      "query_indices": "951ad7f449f82b5f592635930c60f8ab93990d38017589fc545763321ef951a7"
+    },
+    {
+      "fold": 1,
+      "labels_digest": "45f63d67a350323e43cebe9930dde0f55fc77114608b7b85f755e74409156fb4",
+      "lengths_digest": "5bae5c9b3e102e214ba807d5c816dfed1d547ad38191113604d9aaeda327e981",
+      "matched": 8246,
+      "methods": {
+        "matched_block": {
+          "exposed_phrases_left": 2,
+          "fit_hash": "7ef43e514988a1b6b62c3cb4291a3d76806b0a8c17dce0caff896699a1fe17ab",
+          "n": 56720,
+          "ordered_hash": "64c23e616ee41d5cd8ee99eff0399ab42ebb39b55301f8a952f87ef94b8470f2",
+          "positions": 733106,
+          "positive": 31919
+        },
+        "placebo": {
+          "exposed_phrases_left": 8248,
+          "fit_hash": "4373a986018ed47b521bd16508266adc794721fb536efef7f6a1fb987fbe3f77",
+          "n": 56720,
+          "ordered_hash": "cf55c0fe1764806ad7b77a5fcf6b0273d0ad23787939f485656695c1b926e587",
+          "positions": 733106,
+          "positive": 31919
+        }
+      },
+      "overlap_roots": 1180,
+      "query_count": 1244,
+      "query_indices": "d45a6596b11a2990042f705ec2216d4c6f5237b6e710e5ba3c745acef43413d0"
+    },
+    {
+      "fold": 2,
+      "labels_digest": "2e3a09e57b557f8bf93b31aee1f2c09f8cb4b70e922fe8d2546e3682a0ab783f",
+      "lengths_digest": "bd3e92fbfe77fd97061d0a19d5f9b1e9b807e53e6fc8b069238b3855237af226",
+      "matched": 7778,
+      "methods": {
+        "matched_block": {
+          "exposed_phrases_left": 2,
+          "fit_hash": "1a74aa2c4c5125b0d5294fd695390a14eb4898254851ee58ce12b15d1611bb35",
+          "n": 57227,
+          "ordered_hash": "4ef52881b6cf8a905ab29d94abdaddf71caeeb9f55768ba23bf19e0f0be39138",
+          "positions": 742671,
+          "positive": 32037
+        },
+        "placebo": {
+          "exposed_phrases_left": 7780,
+          "fit_hash": "279a349d262c8c678817f2a0727651087338fc20afd995d2cdc64b615181725b",
+          "n": 57227,
+          "ordered_hash": "1f2f83b42287ba1a7c217eefd852ef250a142b5d19f604c3b882fd672485b78a",
+          "positions": 742671,
+          "positive": 32037
+        }
+      },
+      "overlap_roots": 1155,
+      "query_count": 1205,
+      "query_indices": "383acdccab5017a069fd648cf01ed161db52c9b95214c26143869e512fa83cb6"
+    },
+    {
+      "fold": 3,
+      "labels_digest": "1f0f72e42d8106adf913e98173a280b0ac0326c00818749c5183374686e9498a",
+      "lengths_digest": "a75c55feff0e12e88aa151bf48acdba837f2c3adb79ab11930374439f34993ed",
+      "matched": 8036,
+      "methods": {
+        "matched_block": {
+          "exposed_phrases_left": 1,
+          "fit_hash": "b7fe2738b9088c0a2deaefb7e138a0f820c8614fc857e8be069d0d8de6bf1f0e",
+          "n": 56965,
+          "ordered_hash": "1dfc2dd4aca122b85b3ca15b65d299fb3959b0f82cb9b6df870ac5f1b6e017f4",
+          "positions": 735844,
+          "positive": 31826
+        },
+        "placebo": {
+          "exposed_phrases_left": 8037,
+          "fit_hash": "c756d6608183d6303a375860ee0e1d840eda908c34e03c774a633cbdd889fb0b",
+          "n": 56965,
+          "ordered_hash": "272a84bd85cf376cbdc0ad008e12bb9cb7eb5c3445040ee70cd77460d87db58e",
+          "positions": 735844,
+          "positive": 31826
+        }
+      },
+      "overlap_roots": 1153,
+      "query_count": 1209,
+      "query_indices": "a6d97712859eeccad9b311a133f2d86d26f5336483112861930dd1ae0f37ef4b"
+    },
+    {
+      "fold": 4,
+      "labels_digest": "1e3484d5394a6384f9abe12257cd0733ab022414098dca67a89d6e540e735b7b",
+      "lengths_digest": "955ab903964ee161798c915cca807ea3bb607c61b3d7439f76b78e89591d74f2",
+      "matched": 8132,
+      "methods": {
+        "matched_block": {
+          "exposed_phrases_left": 1,
+          "fit_hash": "e424703acb6a267cc7d1bca08a1c62805a3aed2fb1491a151aae9a0d2cb0f273",
+          "n": 56864,
+          "ordered_hash": "b3260920c6f56933d5cd667a2fee98d38fe48fe6af63318cd9b1852f5db40fa3",
+          "positions": 734921,
+          "positive": 31927
+        },
+        "placebo": {
+          "exposed_phrases_left": 8133,
+          "fit_hash": "b9ad21a62807918ad55780cac146b7b4b4b1e1b0e941b614ef537ab515f7d4c7",
+          "n": 56864,
+          "ordered_hash": "24ae73f5d532700f3f7b939ac6a05de8f37eda2976c72447597a60708c4a2f64",
+          "positions": 734921,
+          "positive": 31927
+        }
+      },
+      "overlap_roots": 1158,
+      "query_count": 1214,
+      "query_indices": "c466591286f8290fcc9f5e17ab222f86b754b49344e6d84edbeb71ec969c5e58"
+    }
+  ],
+  "max_steps": 1196,
+  "mean_step_s": 0.04452480731242758,
+  "note": "No real fit. 48 representative shape probes plus 3 excluded warmups; two CPU threads. No data preparation, state I/O or evaluation in projection.",
+  "parameters": 1062786,
+  "peak_mib": 570.21,
+  "required_bytes": 1742192192,
+  "seconds": [
+    0.01839003799977945,
+    0.0164298269955907,
+    0.01828215400018962,
+    0.017712774002575316,
+    0.01968714199756505,
+    0.018421826003759634,
+    0.0183769069990376,
+    0.018228895001811907,
+    0.018207052002253477,
+    0.021713574999012053,
+    0.020933126004820224,
+    0.02092162399640074,
+    0.023623604996828362,
+    0.02272962999995798,
+    0.021519825000723358,
+    0.023384467996947933,
+    0.02429894699889701,
+    0.025007086995174177,
+    0.025203474004229065,
+    0.02436176599439932,
+    0.02627270900120493,
+    0.030389783998543862,
+    0.027685668996127788,
+    0.0267769580023014,
+    0.033608707002713345,
+    0.02979452200088417,
+    0.03098876700096298,
+    0.03647711700614309,
+    0.03344454200123437,
+    0.036815079001826234,
+    0.039008968000416644,
+    0.04038267100258963,
+    0.03948087000026135,
+    0.039452511999115814,
+    0.03924871100025484,
+    0.042138259996136185,
+    0.04472992899536621,
+    0.04432200900191674,
+    0.04803915299999062,
+    0.054999809006403666,
+    0.053905359003692865,
+    0.055340595994493924,
+    0.07310331299959216,
+    0.07391563300188864,
+    0.07421611499739811,
+    0.17462194099789485,
+    0.2710108350001974,
+    0.1995864709970192
+  ],
+  "synthetic_end": "4a52ea01a332a366266ddcc521d79d3f855608e3952fd1747c904ecc7a2c363a",
+  "synthetic_start": "4a164666d2f879f237de0df63bfe5924a76c84df042cbebb689d221b6df47d95",
+  "widths": [
+    4,
+    4,
+    4,
+    4,
+    5,
+    5,
+    5,
+    5,
+    5,
+    6,
+    6,
+    6,
+    7,
+    7,
+    7,
+    7,
+    8,
+    8,
+    8,
+    9,
+    9,
+    10,
+    10,
+    10,
+    11,
+    11,
+    11,
+    13,
+    13,
+    13,
+    15,
+    15,
+    15,
+    17,
+    17,
+    18,
+    20,
+    20,
+    21,
+    24,
+    24,
+    25,
+    30,
+    31,
+    32,
+    58,
+    62,
+    64
+  ]
+}
