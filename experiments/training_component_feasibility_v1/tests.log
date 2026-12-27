@@ -1,0 +1,63 @@
+Checked 66,210 inputs and all 25 numerical rows from the aggregate commitments.
+PR64 source, PR66 roster and pair-audit commitments agree; four historical query orders, fit sets and induced graph counts match.
+Structural categories: {'direct': 8, 'via_queries': 0, 'removed_bridge': 945, 'separate': 3919}
+Additional exclusions: 23972 of 227770 fit incidences
+Proposed blocks: [(1210, 13242), (1209, 13242), (1210, 13242), (1209, 13242), (1209, 13242)] feasible: True crossing components: 0 edges: 0
+test_banned (test_graph.Logic) ... ok
+test_categories (test_graph.Logic) ... ok
+test_crossing (test_graph.Logic) ... ok
+test_direct_bag (test_graph.Logic) ... ok
+test_directions (test_graph.Logic) ... ok
+test_feasible (test_graph.Logic) ... ok
+test_full_profile (test_graph.Logic) ... ok
+test_incomplete_removal (test_graph.Logic) ... ok
+test_known_cost (test_graph.Logic) ... ok
+test_missing_vertex (test_graph.Logic) ... ok
+test_roots_first (test_graph.Logic) ... ok
+test_roster_failure (test_graph.Logic) ... ok
+test_singleton_blocks (test_graph.Logic) ... ok
+test_subset_profile (test_graph.Logic) ... ok
+test_unseen_branch (test_graph.Logic) ... ok
+test_witness (test_graph.Logic) ... ok
+test_category (test_structure.Public) ... ok
+test_complete (test_structure.Public) ... ok
+test_component_size (test_structure.Public) ... ok
+test_double_count (test_structure.Public) ... ok
+test_double_use (test_structure.Public) ... ok
+test_edge (test_structure.Public) ... ok
+test_edge_crossing (test_structure.Public) ... ok
+test_empty_commitment (test_structure.Public) ... ok
+test_exclusion_bound (test_structure.Public) ... ok
+test_fit_subset (test_structure.Public) ... ok
+test_inclusion (test_structure.Public) ... ok
+test_inconsistent_crossing (test_structure.Public) ... ok
+test_inconsistent_graph (test_structure.Public) ... ok
+test_missing_fold (test_structure.Public) ... ok
+test_near_boundary (test_structure.Public) ... ok
+test_partial_external (test_structure.Public) ... ok
+test_proposed_fit (test_structure.Public) ... ok
+test_retained_phrase (test_structure.Public) ... ok
+test_rootless (test_structure.Public) ... ok
+test_same_total (test_structure.Public) ... ok
+test_shared_removed (test_structure.Public) ... ok
+test_source (test_structure.Public) ... ok
+test_unordered_pairs (test_structure.Public) ... ok
+test_vertex (test_structure.Public) ... ok
+test_different_edges (test_operator.Operator) ... ok
+test_duplicate (test_operator.Operator) ... ok
+test_empty_arms (test_operator.Operator) ... ok
+test_enumeration (test_operator.Operator) ... ok
+test_mixed_order (test_operator.Operator) ... ok
+test_multiset_repeats (test_operator.Operator) ... ok
+test_no_edges (test_operator.Operator) ... ok
+test_sparse_disjoint (test_operator.Operator) ... ok
+test_star_loss (test_operator.Operator) ... ok
+
+----------------------------------------------------------------------
+Ran 49 tests in 0.023s
+
+OK
+Checked 66,210 inputs and all 25 numerical rows from the aggregate commitments.
+Structural categories: {'direct': 8, 'via_queries': 0, 'removed_bridge': 945, 'separate': 3919}
+Additional exclusions: 23972 of 227770 fit incidences
+Proposed blocks: [(1210, 13242), (1209, 13242), (1210, 13242), (1209, 13242), (1209, 13242)] feasible: True crossing components: 0 edges: 0
