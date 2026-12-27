@@ -1,0 +1,126 @@
+{
+  "arm_cap_seconds": 240.0,
+  "arms": [
+    "503-capped",
+    "503-aligned",
+    "503-rotated",
+    "509-aligned",
+    "509-rotated",
+    "509-capped",
+    "521-rotated",
+    "521-capped",
+    "521-aligned"
+  ],
+  "bootstrap_seed": 20261228,
+  "boundaries": [
+    63,
+    126,
+    189,
+    252
+  ],
+  "dependencies": {
+    "audit_predictions.py": "e15e12a2c8539708c129fb13223cd22fa2a43683f24dc612d5f8282cfb8141d9",
+    "contrast.json": "1d94cabb8a62bea080b60c7c73f87e99c5895957dbcab48785ef4bf36266f03e",
+    "evaluate_frozen.py": "04eb318d0c8535d643280fe0f773fd07ba31dcf6c1ccf3cbf775b56cec7ccb9a",
+    "root_contrast.py": "b87d19eb6f3463fc735ee31fc6362871ecc2c0d50064c06de01a2ebcd53fe1e4",
+    "signal_audit.py": "f2e9c7b37cec87ef651118bd6f0ef2102b07c8b1cdcaeb679ab11a4f9926c333"
+  },
+  "draws": 20000,
+  "manifest": "c91b02b08f41fad26327bc4293764f7fddb6d313b93cef4c0b67bb304fea0d5a",
+  "nominee": "unchanged seed201",
+  "origin": {
+    "503": {
+      "final_rng": "bc874dafc32a0f1bf33cf246dd376615e548610d0a3f03374c626c64e3fe3c9e",
+      "initial": "41756534e25ddeb6441d02ebf23577fb89f745db561191f0bf103e24b97a7759",
+      "plan": "097f7c75811dea9d474156cc4729cdf6f4dcf71baa070087f286144dd83d20ba",
+      "record": "dd53c6fa01bd5396c4e411751e068cb00c7d0490f48b2ff17fcdada057234d47",
+      "replay": "c4367994ce397fde2729365f3f733ad0e7646d662d7b9c8508025ba0df5c0376",
+      "state": "15635d518eeccd259ef28a3a14f5075b472661ee5cd30ba76de399d848ba4302",
+      "trace": {
+        "126": "0e7417fd35ccbe998700db3020550eef1ba17f8e167d498f6a683a304c59e70c",
+        "189": "e06feba0d6c2a398d03b314bdfc083cf850a581cdea8ef6f94b066d3ab951c30",
+        "252": "4c6a5d3cbdef8559a4eaa0a6fba45efb737be7711613ddd6f86f99a803243591",
+        "63": "0ee1522f5d0edfb6c6a819744b2fb0cd7f965fc293bbc856648125a2588cbc51"
+      }
+    },
+    "509": {
+      "final_rng": "425bb13439f358e79f2032861eaaf252e44364e233e26a3b333203721adb640d",
+      "initial": "8fd871384d385e4e2b5c4080be23f6b68b2157596e1a0f4710c058efa90be6f1",
+      "plan": "48ed8189548edf1c0cb417e256fcd1291226354e128c4927932f4322284a72a4",
+      "record": "06b5b6184fd010f6d35259e15e54ab51d49ee5919282fa1cc6d19dc62833dc3c",
+      "replay": "f47742d488ad2023893b796d045ac25c147e86b6c6c383402b44eb740e12f948",
+      "state": "09df8d7addd4fb8649aeed73817c0fd12dec369cb12fcdfe545bae87e4674a90",
+      "trace": {
+        "126": "78740c79800b96da5d627005cbcf1cee48000d557c783bd56db90518aaca98c2",
+        "189": "f462ac795c152e79ea381a85585cbf709e8347d41cd320c26c9ef4d9e17a6f94",
+        "252": "bae9f3aaab2ca81cf88f70bce04609638e97b04858e5a2bdba91e76cd092877e",
+        "63": "4712930f3d1966ee839b3c9221c6eeab83696a343e7a58e893e9619318f3594b"
+      }
+    },
+    "521": {
+      "final_rng": "8caac8ce78f5ead142b2cb9ba01315319e32fe6729bae42c6e80778553f4cca1",
+      "initial": "5fb71b7e36405d3c7d5a618683f175659953f314d34f3ae9030de0714ad0201b",
+      "plan": "d15cbf88d62f4c06db2e34e584d54682382749912f627e04a548ce50a1b74399",
+      "record": "17b18fa25d9362fc8b4288534aee5c4795cb2e86d39a229cec103a37eb789111",
+      "replay": "2f10514f91b146a3376a6e128377fc99367a48070d153e92872ba69f3a37c1af",
+      "state": "a4284d409325b7c54c3c8cc33b729ee82a4e2fba689a0f2d9aeba902261bfd94",
+      "trace": {
+        "126": "7ca3ca2778d8eaed8a16c08ff87fc385cf529758a7386519aebaa2b5cf988e69",
+        "189": "4988cedbd7ac16bf80293df005a0ef9188106d351133312f6b8fdaa8e76bea88",
+        "252": "40bc53ff35608d5537d0475f37bd0f9e629e190ab1000c237f85a2cf32ebf898",
+        "63": "b49fb4ac37d783fefeac55fee229041c63f7d79ea692c84b6b3986f43c5edc21"
+      }
+    }
+  },
+  "original_test_opened": false,
+  "parent_audit": "21ea6435b0300589ab2c4e66ceb0f239491eda7aabe5bc0d8451ab7b29fa478c",
+  "parent_freeze": "39ee9553a4c8c1fe9592e0542aa49afd9e9035e53d0799db3d5b7cb4b49eee08",
+  "parent_protocol": "7a4a04d28e2d1c830746a6ce47f48756b3245c5d23faa5309dd8078e2f5d7920",
+  "parent_receipt": "40dcdc328d4c9b16bb904276ca50fdb1411b9f065da16e5ca8903bf9f784e7d2",
+  "pretrained_teacher": "714eb0fa89d2f80546fda750413ed43d93601a13",
+  "primary": "aligned_minus_rotated",
+  "runtime": {
+    "cpu": "Intel(R) Xeon(R) Processor @ 2.90GHz",
+    "env": {
+      "MKL_NUM_THREADS": "2",
+      "NUMEXPR_NUM_THREADS": "2",
+      "OMP_NUM_THREADS": "2",
+      "OPENBLAS_NUM_THREADS": "2"
+    },
+    "kernel": "6.18.67",
+    "machine": "x86_64",
+    "numpy_build": "5fffb35eb220f733b8a1e23c4159825c746bd0b0664a11e5efca8a95e16596fa",
+    "packages": {
+      "numpy": "2.0.2",
+      "pyarrow": "19.0.1",
+      "safetensors": "0.5.3",
+      "scikit-learn": "1.6.1",
+      "scipy": "1.13.1",
+      "tokenizers": "0.21.0",
+      "torch": "2.5.1+cpu",
+      "transformers": "4.48.3"
+    },
+    "python": "3.9.25",
+    "torch_build": "ece527338e8b75c5f451a57d5f188b56ebd6a6a3a60075ee1a5c467823127ec0"
+  },
+  "scope": "Post-parent validation only; repeated SST dev; no selection, new test or independent-evidence claim.",
+  "secondary": [
+    "aligned_minus_capped",
+    "capped_minus_replay"
+  ],
+  "sources": {
+    "DESIGN.md": "fbda76ae35a98b75c6fbe0cddff4914769970595cbe396ccce5cc0ed1e08e667",
+    "confidence_eval.py": "801c8bfb255070c78d5fa3cc7d4eebcc6611150f9bf8461f4fe03b27fb9676a2",
+    "confidence_metrics.py": "ef5ec896dae5354ea60c994c51daa1df25864264a7c8f532701d13b6fb94479a",
+    "confidence_root.py": "412384139bd5da2ccbc5fabb04fb61ec27102269f6de9757d645c6198d1c11d5",
+    "test_confidence_root.py": "f8011d70f301b9dffe7ed75c3d92d556bfc0db0c7a727c65ac1132c5340462b4"
+  },
+  "starting_step": 4830,
+  "steps_per_branch": 252,
+  "study": "root-confidence-v1",
+  "targets": [
+    "41b9e048d351e20e31f81d28f964222b6a36e57d841dc0af1213c99f986ed8b0",
+    "f4855fe415c422d8f4d35b267cb063dcf5cdcdf27c79cd2b0375e4e6d3cde451",
+    "20f0058b5c9903e374232ff5d7eaab93a363de112b3fadf85a31a4e417d3532b"
+  ]
+}

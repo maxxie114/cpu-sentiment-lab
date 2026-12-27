@@ -1,0 +1,173 @@
+{
+  "audit": "f4802d99f1dff40cbb2e54abbc8ca466b963a6347c363fe3db7e12c7a95cc949",
+  "contrasts": {
+    "aligned_minus_capped": {
+      "conditional_quantiles": [
+        -0.0045871559633027525,
+        0.0061162079510703364
+      ],
+      "patterns": {
+        "+00": 5,
+        "-00": 4,
+        "0++": 3,
+        "0+-": 1,
+        "0+0": 6,
+        "0--": 1,
+        "0-0": 4,
+        "00+": 6,
+        "00-": 11,
+        "000": 831
+      }
+    },
+    "aligned_minus_rotated": {
+      "conditional_quantiles": [
+        -0.004969418960244648,
+        0.005733944954128441
+      ],
+      "patterns": {
+        "+00": 8,
+        "-00": 2,
+        "0++": 1,
+        "0+0": 9,
+        "0-0": 11,
+        "00+": 7,
+        "00-": 12,
+        "000": 822
+      }
+    },
+    "capped_minus_replay": {
+      "conditional_quantiles": [
+        -0.004204892966360856,
+        0.0095565749235474
+      ],
+      "patterns": {
+        "+0+": 1,
+        "+0-": 1,
+        "+00": 11,
+        "-00": 8,
+        "0++": 2,
+        "0+0": 9,
+        "0--": 2,
+        "0-0": 8,
+        "00+": 15,
+        "00-": 14,
+        "000": 801
+      }
+    }
+  },
+  "means": {
+    "aligned": {
+      "accuracy": 0.7981651376146789,
+      "binary_brier": 0.17788526169607008,
+      "cross_entropy": 0.738162895043691,
+      "errors_at_least_95": 116,
+      "mean_winning_probability": 0.9623603674363447,
+      "mean_winning_probability_on_errors": 0.9200962410445231
+    },
+    "capped": {
+      "accuracy": 0.7974006116207951,
+      "binary_brier": 0.18281991301302966,
+      "cross_entropy": 0.7959372401237488,
+      "errors_at_least_95": 128.66666666666666,
+      "mean_winning_probability": 0.9658469588643482,
+      "mean_winning_probability_on_errors": 0.9323148618556321
+    },
+    "replay": {
+      "accuracy": 0.7947247706422018,
+      "binary_brier": 0.17978283465594888,
+      "cross_entropy": 0.6910666227340698,
+      "errors_at_least_95": 122,
+      "mean_winning_probability": 0.9563386314729512,
+      "mean_winning_probability_on_errors": 0.919355080797157
+    },
+    "rotated": {
+      "accuracy": 0.797782874617737,
+      "binary_brier": 0.182927893286484,
+      "cross_entropy": 0.7886026700337728,
+      "errors_at_least_95": 127.33333333333333,
+      "mean_winning_probability": 0.9662303421860532,
+      "mean_winning_probability_on_errors": 0.934216809408742
+    }
+  },
+  "quality": {
+    "503-aligned": {
+      "binary_brier": 0.17454178785611135,
+      "errors_at_least_95": 114,
+      "mean_winning_probability": 0.9650825116146993,
+      "mean_winning_probability_on_errors": 0.9263313227237602
+    },
+    "503-capped": {
+      "binary_brier": 0.1785997018770584,
+      "errors_at_least_95": 131,
+      "mean_winning_probability": 0.9682014100545301,
+      "mean_winning_probability_on_errors": 0.9349688940433046
+    },
+    "503-replay": {
+      "binary_brier": 0.17777046976242464,
+      "errors_at_least_95": 119,
+      "mean_winning_probability": 0.9551391524840428,
+      "mean_winning_probability_on_errors": 0.9179513739885244
+    },
+    "503-rotated": {
+      "binary_brier": 0.18126857808235539,
+      "errors_at_least_95": 125,
+      "mean_winning_probability": 0.9633969757901912,
+      "mean_winning_probability_on_errors": 0.9252467354348872
+    },
+    "509-aligned": {
+      "binary_brier": 0.1753903912096672,
+      "errors_at_least_95": 118,
+      "mean_winning_probability": 0.9613163022459583,
+      "mean_winning_probability_on_errors": 0.9226335244802353
+    },
+    "509-capped": {
+      "binary_brier": 0.18092413162455975,
+      "errors_at_least_95": 128,
+      "mean_winning_probability": 0.9654988357625914,
+      "mean_winning_probability_on_errors": 0.9264872035385442
+    },
+    "509-replay": {
+      "binary_brier": 0.17754776700815275,
+      "errors_at_least_95": 125,
+      "mean_winning_probability": 0.9556662995219791,
+      "mean_winning_probability_on_errors": 0.9151555393524603
+    },
+    "509-rotated": {
+      "binary_brier": 0.17811027771632224,
+      "errors_at_least_95": 124,
+      "mean_winning_probability": 0.9684135052478736,
+      "mean_winning_probability_on_errors": 0.9377842134252364
+    },
+    "521-aligned": {
+      "binary_brier": 0.18372360602243168,
+      "errors_at_least_95": 116,
+      "mean_winning_probability": 0.9606822884483766,
+      "mean_winning_probability_on_errors": 0.9113238759295741
+    },
+    "521-capped": {
+      "binary_brier": 0.18893590553747083,
+      "errors_at_least_95": 127,
+      "mean_winning_probability": 0.9638406307759232,
+      "mean_winning_probability_on_errors": 0.9354884879850472
+    },
+    "521-replay": {
+      "binary_brier": 0.18403026719726923,
+      "errors_at_least_95": 122,
+      "mean_winning_probability": 0.9582104424128316,
+      "mean_winning_probability_on_errors": 0.9249583290504861
+    },
+    "521-rotated": {
+      "binary_brier": 0.18940482406077438,
+      "errors_at_least_95": 133,
+      "mean_winning_probability": 0.9668805455200948,
+      "mean_winning_probability_on_errors": 0.9396194793661022
+    }
+  },
+  "report": "85514bf1645ce67b9f30b5a12edebed8f95189a093c6fc07ae97b459171309ce",
+  "scope": "Supplemental descriptive only. Quantiles by convolution; official estimates unchanged.",
+  "seed_order": [
+    503,
+    509,
+    521
+  ]
+}

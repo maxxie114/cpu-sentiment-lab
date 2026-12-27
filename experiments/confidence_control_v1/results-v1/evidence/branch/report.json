@@ -1,0 +1,196 @@
+{
+  "contrasts": {
+    "aligned_minus_capped": {
+      "by_seed": [
+        {
+          "ce_change": -0.05801337957382202,
+          "corrected": 5,
+          "difference": 0.0011467889908256881,
+          "newly_wrong": 4,
+          "seed": 503
+        },
+        {
+          "ce_change": -0.058728039264678955,
+          "corrected": 10,
+          "difference": 0.005733944954128441,
+          "newly_wrong": 5,
+          "seed": 509
+        },
+        {
+          "ce_change": -0.05658161640167236,
+          "corrected": 9,
+          "difference": -0.0045871559633027525,
+          "newly_wrong": 13,
+          "seed": 521
+        }
+      ],
+      "descriptive_percentile_95": [
+        -0.0045871559633027525,
+        0.0061162079510703364
+      ],
+      "mean": 0.0007645259938837921,
+      "mean_ce_change": -0.05777434508005778,
+      "seed_sd": 0.00517115797342075
+    },
+    "aligned_minus_rotated": {
+      "by_seed": [
+        {
+          "ce_change": -0.038575947284698486,
+          "corrected": 8,
+          "difference": 0.006880733944954129,
+          "newly_wrong": 2,
+          "seed": 503
+        },
+        {
+          "ce_change": -0.04728829860687256,
+          "corrected": 10,
+          "difference": -0.0011467889908256881,
+          "newly_wrong": 11,
+          "seed": 509
+        },
+        {
+          "ce_change": -0.06545507907867432,
+          "corrected": 8,
+          "difference": -0.0045871559633027525,
+          "newly_wrong": 12,
+          "seed": 521
+        }
+      ],
+      "descriptive_percentile_95": [
+        -0.004969418960244648,
+        0.005733944954128441
+      ],
+      "mean": 0.00038226299694189603,
+      "mean_ce_change": -0.05043977499008179,
+      "seed_sd": 0.005884864036062941
+    },
+    "capped_minus_replay": {
+      "by_seed": [
+        {
+          "ce_change": 0.10507416725158691,
+          "corrected": 13,
+          "difference": 0.005733944954128441,
+          "newly_wrong": 8,
+          "seed": 503
+        },
+        {
+          "ce_change": 0.10852545499801636,
+          "corrected": 11,
+          "difference": 0.0011467889908256881,
+          "newly_wrong": 10,
+          "seed": 509
+        },
+        {
+          "ce_change": 0.1010122299194336,
+          "corrected": 18,
+          "difference": 0.0011467889908256881,
+          "newly_wrong": 17,
+          "seed": 521
+        }
+      ],
+      "descriptive_percentile_95": [
+        -0.004204892966360856,
+        0.0095565749235474
+      ],
+      "mean": 0.002675840978593272,
+      "mean_ce_change": 0.10487061738967896,
+      "seed_sd": 0.0026483957302276414
+    }
+  },
+  "cpu_including_checks_s": 65.16623512800001,
+  "draws": 20000,
+  "endpoints": {
+    "503-aligned": {
+      "accuracy": 0.8038990825688074,
+      "correct": 701,
+      "cross_entropy": 0.7286574840545654,
+      "n": 872
+    },
+    "503-capped": {
+      "accuracy": 0.8027522935779816,
+      "correct": 700,
+      "cross_entropy": 0.7866708636283875,
+      "n": 872
+    },
+    "503-replay": {
+      "accuracy": 0.7970183486238532,
+      "correct": 695,
+      "cross_entropy": 0.6815966963768005,
+      "n": 872
+    },
+    "503-rotated": {
+      "accuracy": 0.7970183486238532,
+      "correct": 695,
+      "cross_entropy": 0.7672334313392639,
+      "n": 872
+    },
+    "509-aligned": {
+      "accuracy": 0.8027522935779816,
+      "correct": 700,
+      "cross_entropy": 0.7341753244400024,
+      "n": 872
+    },
+    "509-capped": {
+      "accuracy": 0.7970183486238532,
+      "correct": 695,
+      "cross_entropy": 0.7929033637046814,
+      "n": 872
+    },
+    "509-replay": {
+      "accuracy": 0.7958715596330275,
+      "correct": 694,
+      "cross_entropy": 0.684377908706665,
+      "n": 872
+    },
+    "509-rotated": {
+      "accuracy": 0.8038990825688074,
+      "correct": 701,
+      "cross_entropy": 0.781463623046875,
+      "n": 872
+    },
+    "521-aligned": {
+      "accuracy": 0.7878440366972477,
+      "correct": 687,
+      "cross_entropy": 0.7516558766365051,
+      "n": 872
+    },
+    "521-capped": {
+      "accuracy": 0.7924311926605505,
+      "correct": 691,
+      "cross_entropy": 0.8082374930381775,
+      "n": 872
+    },
+    "521-replay": {
+      "accuracy": 0.7912844036697247,
+      "correct": 690,
+      "cross_entropy": 0.7072252631187439,
+      "n": 872
+    },
+    "521-rotated": {
+      "accuracy": 0.7924311926605505,
+      "correct": 691,
+      "cross_entropy": 0.8171109557151794,
+      "n": 872
+    }
+  },
+  "freeze": "e0b79f49aa7731fe75afed3360aae9defdfd5b422f0273d01690fc474cf76295",
+  "groups": 872,
+  "new_inferences": 9,
+  "nominee": "unchanged seed201",
+  "original_test_opened": false,
+  "parent_receipt": "40dcdc328d4c9b16bb904276ca50fdb1411b9f065da16e5ca8903bf9f784e7d2",
+  "primary": "aligned_minus_rotated",
+  "protocol": "2802244c6a219f0f71c4fe9f9648028b1db56eb43d5084314eec70041d47822b",
+  "reused_endpoints": [
+    "503-replay",
+    "509-replay",
+    "521-replay"
+  ],
+  "rng": 20261228,
+  "scope": "Adaptive reused SST dev; three initialization seeds, one deterministic rotation, not independent validation.",
+  "secondary": [
+    "aligned_minus_capped",
+    "capped_minus_replay"
+  ],
+  "wall_including_checks_s": 54.25951195599919
+}
