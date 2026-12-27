@@ -1,0 +1,28 @@
+Verified 75 linked records, all six endpoint summaries, paired counts and exposure reconciliation.
+Six minus three: -1.2997 pp. Locked percentile interval in pp: [-2.6758, 0.0382]
+Supplemental discrete quantiles in pp: [-2.6376, 0.0382]
+503-depth6 charged s 2394.593 segment wall s 2020.125
+503-replay charged s 1113.494 segment wall s 1109.684
+509-depth6 charged s 1946.639 segment wall s 1943.916
+509-replay charged s 1028.546 segment wall s 1026.687
+521-depth6 charged s 1899.199 segment wall s 1896.362
+521-replay charged s 1138.607 segment wall s 1136.866
+Private logs, model bytes and exact seeded row ordering are not reproduced by the public checker.
+test_bad_correction_direction (test_depth_report.VerifyStudy) ... ok
+test_incomplete_receipt_cannot_be_refunded (test_depth_report.VerifyStudy) ... ok
+test_incorrect_recovered_clock (test_depth_report.VerifyStudy) ... ok
+test_invalid_law (test_depth_report.VerifyStudy) ... ok
+test_invalid_pattern (test_depth_report.VerifyStudy) ... ok
+test_known_small_laws (test_depth_report.VerifyStudy) ... ok
+test_public_study (test_depth_report.VerifyStudy) ... ok
+test_replay_prefix_corruption (test_depth_report.VerifyStudy) ... ok
+test_bad_inputs (test_exposure.Coverage) ... ok
+test_bins_and_joint_direction (test_exposure.Coverage) ... ok
+test_length_includes_special_tokens (test_exposure.Coverage) ... ok
+test_malformed_count_rejected (test_exposure.Coverage) ... ok
+test_strata_use_pooled_not_group_weights (test_exposure.Coverage) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 0.010s
+
+OK

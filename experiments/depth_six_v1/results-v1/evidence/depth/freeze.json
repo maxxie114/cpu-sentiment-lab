@@ -1,0 +1,39 @@
+{
+  "arms": {
+    "503-depth6": {
+      "binding": "371537ccb6ce37ecd0729cbed472ee6f8097854d9b79f8ba67ad8d07bf99c596",
+      "charged_s": 2394.5927058720117,
+      "endpoint": "a4dcfdb8bf673b8ae508e33cbbb0566660accf8c9d4cda3c7ba14530ec49cf50",
+      "history": "c8509c6965a0cf9cfd9bb6e15b836914341ff8a69307a559fee89322bf1da73e",
+      "initial": "31b193358cb48ba47a3867188b155f4eefc0791b1c19a6ab3fe6cdc6f8b02df8",
+      "rng": "bc874dafc32a0f1bf33cf246dd376615e548610d0a3f03374c626c64e3fe3c9e",
+      "steps": 5082,
+      "trace": "8342921eaec3f31ab5cd95539b628d36df08948188da2d07cdfb6078f8d73a90"
+    },
+    "509-depth6": {
+      "binding": "7f54ce345aad14c4ad91e5c6a072bad5aa8a440166395e40c122392c15e576ec",
+      "charged_s": 1946.638709634004,
+      "endpoint": "84ec1770f8d51b5074fef3cc709bb91fbd2334fb57f44227c75ac30f6e5b9661",
+      "history": "65677c70d8574cde12b81eebc2a90728bb0ce11d607ed048c0ff8f8c06adafeb",
+      "initial": "262b125b25741509745304ae4d0c8b67e3b04adb9f361a5886c26d5e2c816fb7",
+      "rng": "425bb13439f358e79f2032861eaaf252e44364e233e26a3b333203721adb640d",
+      "steps": 5082,
+      "trace": "6f832005fd81e6522969ac201d04ac164eb173eddc90a86e9620f7dce7642d74"
+    },
+    "521-depth6": {
+      "binding": "4624f7a5b5aecb6dabf851fe492b2e6bc95bc8b0b8a377f6cdeb19150dcf5776",
+      "charged_s": 1899.198932488005,
+      "endpoint": "384ff4dee0b3d36f4fa585164a6d0871bdb0e7e95dce2fe1e17fd33869012ed1",
+      "history": "38c6a21df4a808f669aa1ce94a9433ca5be9e488578a5d9bd04c12485cb5982b",
+      "initial": "afad4e6ec562825ec332e15aeaa23b7e96e1a1366a63dd6e716bb461275ba05a",
+      "rng": "8caac8ce78f5ead142b2cb9ba01315319e32fe6729bae42c6e80778553f4cca1",
+      "steps": 5082,
+      "trace": "36921bda9a5652426bcb6f5259a67233dee90cac7c0034bf0b24f2894805831e"
+    }
+  },
+  "nominee": "unchanged seed201",
+  "original_test_opened": false,
+  "parent_freeze": "39ee9553a4c8c1fe9592e0542aa49afd9e9035e53d0799db3d5b7cb4b49eee08",
+  "parent_receipt": "40dcdc328d4c9b16bb904276ca50fdb1411b9f065da16e5ca8903bf9f784e7d2",
+  "protocol": "867dafff986f89998faf34a57c022cdff3ec79951dee4588abd72601840ff599"
+}

@@ -1,0 +1,87 @@
+{
+  "by_seed": [
+    {
+      "ce_change": -0.03971642255783081,
+      "corrected": 47,
+      "difference": -0.02522935779816514,
+      "newly_wrong": 69,
+      "seed": 503
+    },
+    {
+      "ce_change": 0.00587916374206543,
+      "corrected": 49,
+      "difference": 0.0034403669724770644,
+      "newly_wrong": 46,
+      "seed": 509
+    },
+    {
+      "ce_change": 0.015229642391204834,
+      "corrected": 43,
+      "difference": -0.017201834862385322,
+      "newly_wrong": 58,
+      "seed": 521
+    }
+  ],
+  "cpu_including_checks_s": 60.633945923999995,
+  "descriptive_percentile_95": [
+    -0.026758409785932722,
+    0.00038226299694189603
+  ],
+  "draws": 20000,
+  "endpoints": {
+    "503-depth6": {
+      "accuracy": 0.7717889908256881,
+      "correct": 673,
+      "cross_entropy": 0.6418802738189697,
+      "n": 872
+    },
+    "503-replay": {
+      "accuracy": 0.7970183486238532,
+      "correct": 695,
+      "cross_entropy": 0.6815966963768005,
+      "n": 872
+    },
+    "509-depth6": {
+      "accuracy": 0.7993119266055045,
+      "correct": 697,
+      "cross_entropy": 0.6902570724487305,
+      "n": 872
+    },
+    "509-replay": {
+      "accuracy": 0.7958715596330275,
+      "correct": 694,
+      "cross_entropy": 0.684377908706665,
+      "n": 872
+    },
+    "521-depth6": {
+      "accuracy": 0.7740825688073395,
+      "correct": 675,
+      "cross_entropy": 0.7224549055099487,
+      "n": 872
+    },
+    "521-replay": {
+      "accuracy": 0.7912844036697247,
+      "correct": 690,
+      "cross_entropy": 0.7072252631187439,
+      "n": 872
+    }
+  },
+  "freeze": "75bfe222ecb6e5697fd102fc4c9f2b39bceb4f401143bafd804ac671fa10a3d5",
+  "groups": 872,
+  "mean": -0.012996941896024464,
+  "mean_ce_change": -0.006202538808186849,
+  "nominee": "unchanged seed201",
+  "original_test_opened": false,
+  "parent_receipt": "40dcdc328d4c9b16bb904276ca50fdb1411b9f065da16e5ca8903bf9f784e7d2",
+  "primary": "depth6_minus_replay",
+  "protocol": "867dafff986f89998faf34a57c022cdff3ec79951dee4588abd72601840ff599",
+  "reused": [
+    "503-replay",
+    "509-replay",
+    "521-replay"
+  ],
+  "rng": 20261229,
+  "scope": "Reused SST dev, three paired seeds. Equal training exposure, not equal compute. Descriptive only.",
+  "seed_sd": 0.014790169818159867,
+  "wall_including_checks_s": 53.60485065299872
+}
