@@ -1,0 +1,153 @@
+{
+  "admission": 1040000000,
+  "base": "8300039993b851443c2954937e7c1fd6b98653f7",
+  "bootstrap": "whole components; one vote per sampled root",
+  "cap": 16000000,
+  "cells": [
+    "0-ratio",
+    "0-plain",
+    "1-ratio",
+    "1-plain",
+    "2-ratio",
+    "2-plain",
+    "3-ratio",
+    "3-plain",
+    "4-ratio",
+    "4-plain"
+  ],
+  "comparators": {
+    "1": {
+      "fit": 56718,
+      "fit_hash": "d7eca3e517f9aa4e0a2b443f70a13cd57e6b0be0a6d233912c1d5c36d1ea7554",
+      "queries": 1244,
+      "query_hash": "d45a6596b11a2990042f705ec2216d4c6f5237b6e710e5ba3c745acef43413d0"
+    },
+    "2": {
+      "fit": 57225,
+      "fit_hash": "8be31f17365ac8304b37f34ef26e8ae3329a5d7c03bf246ddba42955cd07125a",
+      "queries": 1205,
+      "query_hash": "383acdccab5017a069fd648cf01ed161db52c9b95214c26143869e512fa83cb6"
+    },
+    "3": {
+      "fit": 56964,
+      "fit_hash": "86d7b83d54ac94422e380d16298ab5e39ffe963fec129c6bf57e09922e0d6634",
+      "queries": 1209,
+      "query_hash": "a6d97712859eeccad9b311a133f2d86d26f5336483112861930dd1ae0f37ef4b"
+    },
+    "4": {
+      "fit": 56863,
+      "fit_hash": "053cd54c2b9681772e17e0012225684ede335411f1ad6bc8bb6004168224b461",
+      "queries": 1214,
+      "query_hash": "c466591286f8290fcc9f5e17ab222f86b754b49344e6d84edbeb71ec969c5e58"
+    }
+  },
+  "draws": 20000,
+  "earlier_audit": "b656b81f93c838c978d88b00e6e8c0583cdfead72a765fc675a7126e50cefcad",
+  "earlier_freeze": "3c40e6d4ed1a2b565f81e28b617675e5b4d5783eb117bc6f632cc241b146ccfc",
+  "earlier_report": "8f6685e484272344b9611c01e0f5d579674b5bbb4500e302bdeefff03c11e3e3",
+  "graph": "88bbefc23018352a0944485b7a9d9e6c05f7b5a3880e107df03825f99b0a5a52",
+  "group_map": "7054c2f82da86f4f3d5b96967c5d63ee77005a45d635a6b5e91880edd1d9baad",
+  "helpers": {
+    "anchors.py": "5592050c3e590299916ac89121566379fb2d2d6f060bf913e4b68f655a517892",
+    "census.py": "ff8b2c4a4fc29931711ab7e6cf9a9be4fd9d8e1cd5d2b602d6f4f289f1f65561",
+    "cohorts.py": "c2e8b111119bf97aa43bd7f8b8dc8b3a6bbbb7f7050a15f8066ac3f82e67db80",
+    "components.py": "2d8c4c012752dd64043a048d86c5d21711d9bdedcba59bc8eabf4d4eaa0550d2",
+    "graph_tools.py": "67d9b1533389ab6142fac5a96d6d45b6ca155dda4858a4fe4512f761753b59ea",
+    "span_probe.py": "67414c962d04e527b5f75ac0a6f37e7d68ff82769a9533360741826b6ba3a6d6",
+    "verify_structure.py": "a97be7b8daba706dd46f1ba46fdd220f0a9d4c846738b2f961725bbe4383b98c"
+  },
+  "lexical": "fcfa8483d10b61a1a5f4c8441092a66e14759283421f2ecf26b3860d14ac50ba",
+  "material_net_at_most": -49,
+  "membership": "0df93edfe6846b2b6c41a0f1e2ee69101b689630ecf0386e4926d42ade1d1c8d",
+  "name": "grouped-lexical-v1",
+  "new_neural_models": 0,
+  "old": [
+    "1",
+    "2",
+    "3",
+    "4"
+  ],
+  "original_dev_opened": false,
+  "original_test_opened": false,
+  "penalty": 0.25,
+  "plan": "32cbedff961eb12a087606d50351631a82c440576c3aeda8487956357341e704",
+  "primary": "ratio_grouped_minus_purged",
+  "reserve": 1000000000,
+  "rng": 20270112,
+  "runtime": {
+    "numpy": "2.0.2",
+    "python": "3.9.25",
+    "scipy": "1.13.1"
+  },
+  "source": {
+    "PLAN.md": "32cbedff961eb12a087606d50351631a82c440576c3aeda8487956357341e704",
+    "compare.py": "830e0764ab4bf45f01300a242c3b94e51adc572da259af05f4501283b0a4a625",
+    "grouped.py": "ac343c4e7d7fac6acf5c3d5a466243ccc03b7868c9a6e1fe3c36e8abebd3a4c5",
+    "linear.py": "fdb2d7bf72952a36ac2110f7ce6558f1576fefcf0bea641ef2ce9c2bd0d594b4",
+    "test_grouped.py": "72f2c2302bc2bafcdd380cd560ccb8dbbaca5059093a7bbb048bf5642bf75934",
+    "verify_design.py": "2c417810f20680f19e2831230d848ffaa94facaa05be00679243c72efdba260e"
+  },
+  "split": {
+    "assignment": "905760384e52d209b34e33024d5f70e416de27bfccfa4b2d2a04c9b47676b101",
+    "blocks": {
+      "0": {
+        "components": 3610,
+        "fit": 52968,
+        "fit_hash": "25bcc8cbdc07c2c626100318b9e6ec2a7a81f2d74deaa56a41dd4fd900d923bf",
+        "fit_roots": 4837,
+        "queries": 1210,
+        "query_hash": "b7318a91d1c8fed754747315a1ac6faac518cd42f4ad11a1291ba2fa917d6778",
+        "rootless_withheld": 4482,
+        "rows": 13242
+      },
+      "1": {
+        "components": 3866,
+        "fit": 52968,
+        "fit_hash": "d12a322015f4e53e0f585a34c2182788c6671a49c9ede5092d01fe8eea2d7bd1",
+        "fit_roots": 4838,
+        "queries": 1209,
+        "query_hash": "a95699aaa8d7f928b563035b8dc2f5565f9dc72a5e4736f752a672b63460a735",
+        "rootless_withheld": 3381,
+        "rows": 13242
+      },
+      "2": {
+        "components": 3882,
+        "fit": 52968,
+        "fit_hash": "2e96d30bf2cc09b6a7ca889b0d41198a9079f7fd628a9a411dfd1bdf105377d9",
+        "fit_roots": 4837,
+        "queries": 1210,
+        "query_hash": "a9b52ae88dd0525511a393b9a441f53fd0f6b7692c6a676b879b4067f4d85854",
+        "rootless_withheld": 3511,
+        "rows": 13242
+      },
+      "3": {
+        "components": 3874,
+        "fit": 52968,
+        "fit_hash": "0bdf831b5329d448eed8d8f18811d9976485955881de79012ef191923f22d74e",
+        "fit_roots": 4838,
+        "queries": 1209,
+        "query_hash": "e2d7a3dbaeef87a1e8e63ae50eaac87f20e2996600416080e1538bc94644dcc6",
+        "rootless_withheld": 3382,
+        "rows": 13242
+      },
+      "4": {
+        "components": 3870,
+        "fit": 52968,
+        "fit_hash": "0c08f76ed126663858649e824282c886212e895e7834d47a946a3443d5a60ea8",
+        "fit_roots": 4838,
+        "queries": 1209,
+        "query_hash": "574fa817c96251ea6c372e31124beca593daeec59921023096334389c975fa39",
+        "rootless_withheld": 3319,
+        "rows": 13242
+      }
+    },
+    "crossing_components": 0,
+    "crossing_edges": 0,
+    "structurally_feasible": true
+  },
+  "teacher_outputs": false,
+  "views": [
+    "ratio",
+    "plain"
+  ]
+}
