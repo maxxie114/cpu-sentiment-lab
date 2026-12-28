@@ -1,0 +1,62 @@
+{
+  "verified": true,
+  "rows": 8047,
+  "unique_sst": 6047,
+  "unique_imdb": 1000,
+  "model": "jev-1.14.0",
+  "confusion_matrices": {
+    "sst": {
+      "rows": "gold negative, positive",
+      "columns": "predicted negative, positive",
+      "matrix": [
+        [
+          2762,
+          111
+        ],
+        [
+          189,
+          2985
+        ]
+      ],
+      "errors": 0
+    },
+    "imdb_full": {
+      "rows": "gold negative, positive",
+      "columns": "predicted negative, positive",
+      "matrix": [
+        [
+          478,
+          22
+        ],
+        [
+          15,
+          485
+        ]
+      ],
+      "errors": 0
+    },
+    "imdb_prefix": {
+      "rows": "gold negative, positive",
+      "columns": "predicted negative, positive",
+      "matrix": [
+        [
+          431,
+          69
+        ],
+        [
+          55,
+          445
+        ]
+      ],
+      "errors": 0
+    }
+  },
+  "requests": 8047,
+  "input_tokens": 3146393,
+  "estimated_usd": 0.132148506,
+  "label_order": [
+    "negative",
+    "positive"
+  ],
+  "verification": "Independent scalar choices and cached-logit argmax; no API or model inference rerun"
+}
