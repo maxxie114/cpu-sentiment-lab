@@ -16,6 +16,19 @@ Each treatment has 12,094 decisions: 6,047 roots evaluated at two independently 
 
 Aligned transfers the correctly paired cross-fitted lexical teacher probabilities; rotated uses the matched shuffled target control; uniform uses gold labels with uniform label smoothing. These students start from random neural weights and reuse pretrained WordPiece segmentation, not pretrained neural weights. See the original adapter for the exact target mixing rule.
 
+## Classical baseline on the same held-out folds
+
+The [earlier grouped lexical run](../training_grouped_lexical_v1/results/README.md)
+used exactly the same fit and query hashes in all five blocks. Its plain
+logistic classifier scored **82.5203% (4,990/6,047)**; its ratio-weighted
+classifier scored **82.2887% (4,976/6,047)**. These each make one prediction
+per root; the Transformer results above average two starts on those same roots.
+
+The aligned Transformer average of 80.8500% is therefore **1.6702 percentage
+points below the plain classical baseline**. Improvement over the uniform
+Transformer control does not mean it beat the classical baseline. The separate
+IMDb-trained classical model's 91.972% is a different dataset and training setup.
+
 ## Paired treatment comparisons
 
 Intervals resample complete structural components (5,213 groups, largest 436 roots), with 20,000 draws and the original fixed seed.

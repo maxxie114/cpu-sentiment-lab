@@ -1,0 +1,9 @@
+{
+  "arms": 30,
+  "decisions": 750000,
+  "unique_reviews": 25000,
+  "prediction_hashes_checked": true,
+  "independent_scalar_counts_and_losses": true,
+  "loss_tolerance": 1e-12,
+  "no_inference_rerun": true
+}
