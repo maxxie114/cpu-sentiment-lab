@@ -1,0 +1,121 @@
+{
+  "architecture": {
+    "dropout": 0.12,
+    "heads": 4,
+    "layers": 2,
+    "lexical": 32,
+    "max_len": 64,
+    "vocab_size": 30522,
+    "width": 64
+  },
+  "batch": 128,
+  "bootstrap_seed": 20270115,
+  "clean_rows": "11af44db9dd2bdbb6d590150aae9ce55d985ea10611cd8289f4b23d8d8a14703",
+  "created_utc": "2026-12-28T02:27:39Z",
+  "draws": 20000,
+  "groups_sha256": "be25bbc51451df3ca8481102863dd9e247ff237a565effe17b1e4af44f6b1c1a",
+  "held_sha256": "ae78896c13c4b5934a7752b9c881aa27cbde77f87a01b00ba504ec4b2c3fb241",
+  "kind": "separate_archival_evaluation",
+  "models": {
+    "0-601-aligned": "83a170eb426c7299a39732a7567a553c0b6df43a9e11b4d60b27b57933616621",
+    "0-601-rotated": "74cfa0c0ce5d90c0e6e33035c8813dfc9b1a3064cc4acc9da5aa0ba3c0368e64",
+    "0-601-uniform": "da2286e79925b03328e4d4cd727c337ba95e8478e3412b73beb94d643195d86d",
+    "0-607-aligned": "9ef727f1b4634ad52c5e718dcd1ccb78ddcac51a68d2d69665140e36b8cee63e",
+    "0-607-rotated": "51de6b2325072bf5fcb67e9e94bd098ef04ce853aa34ce4f74b7d1c4e94f124d",
+    "0-607-uniform": "f035ae08444e358ac765c0e67e451ad9a116aed4bb9b4312f0641b3c7d899cdd",
+    "1-601-aligned": "08784c321e41585b613680cf327c9a338d8fe271500bc4fcb0fbde3f27c870a2",
+    "1-601-rotated": "92b4766415b9d6deb6f434695e7ad3d60732637da9bf477b6f9ae6eed4309e02",
+    "1-601-uniform": "51f503629b597c7d5e7f1af7b5afe474f235634c913dad4463f74f3d2fda65ec",
+    "1-607-aligned": "e765444fe2c208345078d6c72eeab863802786ba7ffc7590ae0fd08d5a6206f7",
+    "1-607-rotated": "3187944cb8703af0a76af131e33988d13865c0f39b8ad5d8b168b990baf3a5bb",
+    "1-607-uniform": "7a442547135f7b47edd77029f5849ba422157cdadae52a7e6f91c83034c32414",
+    "2-601-aligned": "41203389b19e6d7a11a0b16d2598e59a5bdbc51b0496b68d7eb9cbe082061214",
+    "2-601-rotated": "e12bcec8400ac899ae224a082832dec0ca4b6dec3e34e3314a08c4ce1b0ae487",
+    "2-601-uniform": "2b48a3a21f81b87104d85c129ac839e09819d907fd5a9c9b9fb6d0161347e57f",
+    "2-607-aligned": "a5277c7f1bf4da91485dd75176fde17db5b6255281ad75261048a6f64b4caa95",
+    "2-607-rotated": "2a02ad7ab701497e7ee822e070b54ace87dc230d089163b103dc2d4b2dc19464",
+    "2-607-uniform": "53b681896069abca0e5a957710ed438864a7301ea7b784435cd7a141c075d309",
+    "3-601-aligned": "2ae41c61e79e7f2d63e4f722cb5b2e994da6b672bc1037e5b11d713ca6a33fb9",
+    "3-601-rotated": "9e984e9917c7303b05ddb757e2d899b44f956a3a8daa71e2655149e14b86c6ff",
+    "3-601-uniform": "ebddae91c4971a860cb9653face5ac243d7fe6010a7e169a752eb75dc1011699",
+    "3-607-aligned": "decd897f83955a4450eaec27e52e359d370248674e088832f3ddfd0b0c053a66",
+    "3-607-rotated": "3828a96237782a0e76447f233e0a6ddbcf9292557c61ae407f824fdf46b1519a",
+    "3-607-uniform": "bb9d08e102f6874251d10d7b27a1ce2e5572f054b9d3995f2dc67d5a63f510d6",
+    "4-601-aligned": "c46d3caeb4e873ddb372e5821f2531422d5084761b26b719cb0ecba549daf2b3",
+    "4-601-rotated": "aee546e1254f8c6317fed29907a4fdfa97877c1497b0015a26140238f8365e9a",
+    "4-601-uniform": "9586554d622dc5152f33fd30affc0b2962235e71fc6c0422ac748c3a6532a97f",
+    "4-607-aligned": "1958f93f0f26d0bf8e609110a5f909daa151e042a61c537f9695d7afcbde11d2",
+    "4-607-rotated": "0fb8b9ea9e3bbcbbc562e4ddc45a8286d19b1174a67f7ffd9d0b8b58788862b9",
+    "4-607-uniform": "5b451f120633f641f31dd21be34c012c2df29f362306b4c85db39aab4c534a2f"
+  },
+  "platform": "Linux-5.15.148-tegra-aarch64-with-glibc2.35",
+  "python": "3.9.25",
+  "root_order": "c5473689f10fd75dfc6d1ed75a473366aceba4e8eb0194b7f5bacbd8d507c939",
+  "sources": {
+    "experiments/final_archive_evaluation_v1/evaluate_archive.py": "90e517a6c13b48eb0b0d9e210d5c56dd47ce1999e93d0521ebcf8d32ac5b6ef2",
+    "experiments/training_grouped_student_adapter_v1/analysis.py": "73552310eb9d3cb4c0291bafaf896e40c5002c9f045c17c1f49a4b6610e30eac",
+    "experiments/training_grouped_student_adapter_v1/contracts.py": "e66a7108e58ea0e55ffd6d94110e0fcc699c33337fe81f17f83d4ef397b5c881",
+    "experiments/training_grouped_student_adapter_v1/guard.py": "6e5020eca5317bf35e495833fab2872b985d90e9748db1719503890263177562",
+    "experiments/training_grouped_student_adapter_v1/independent.py": "8a0d23b39e18ce29a6a426d6643820cf9a8f555666c489bfb0e6e78b5f84ab12",
+    "experiments/training_grouped_student_archive_v1/model_definition.py": "959cf1bfa07aee838c969ef48afe4b2590fdaf53a086b0f726f4ff57b661db82"
+  },
+  "split": {
+    "assignment": "905760384e52d209b34e33024d5f70e416de27bfccfa4b2d2a04c9b47676b101",
+    "blocks": {
+      "0": {
+        "components": 3610,
+        "fit": 52968,
+        "fit_hash": "25bcc8cbdc07c2c626100318b9e6ec2a7a81f2d74deaa56a41dd4fd900d923bf",
+        "fit_roots": 4837,
+        "queries": 1210,
+        "query_hash": "b7318a91d1c8fed754747315a1ac6faac518cd42f4ad11a1291ba2fa917d6778",
+        "rootless_withheld": 4482,
+        "rows": 13242
+      },
+      "1": {
+        "components": 3866,
+        "fit": 52968,
+        "fit_hash": "d12a322015f4e53e0f585a34c2182788c6671a49c9ede5092d01fe8eea2d7bd1",
+        "fit_roots": 4838,
+        "queries": 1209,
+        "query_hash": "a95699aaa8d7f928b563035b8dc2f5565f9dc72a5e4736f752a672b63460a735",
+        "rootless_withheld": 3381,
+        "rows": 13242
+      },
+      "2": {
+        "components": 3882,
+        "fit": 52968,
+        "fit_hash": "2e96d30bf2cc09b6a7ca889b0d41198a9079f7fd628a9a411dfd1bdf105377d9",
+        "fit_roots": 4837,
+        "queries": 1210,
+        "query_hash": "a9b52ae88dd0525511a393b9a441f53fd0f6b7692c6a676b879b4067f4d85854",
+        "rootless_withheld": 3511,
+        "rows": 13242
+      },
+      "3": {
+        "components": 3874,
+        "fit": 52968,
+        "fit_hash": "0bdf831b5329d448eed8d8f18811d9976485955881de79012ef191923f22d74e",
+        "fit_roots": 4838,
+        "queries": 1209,
+        "query_hash": "e2d7a3dbaeef87a1e8e63ae50eaac87f20e2996600416080e1538bc94644dcc6",
+        "rootless_withheld": 3382,
+        "rows": 13242
+      },
+      "4": {
+        "components": 3870,
+        "fit": 52968,
+        "fit_hash": "0c08f76ed126663858649e824282c886212e895e7834d47a946a3443d5a60ea8",
+        "fit_roots": 4838,
+        "queries": 1209,
+        "query_hash": "574fa817c96251ea6c372e31124beca593daeec59921023096334389c975fa39",
+        "rootless_withheld": 3319,
+        "rows": 13242
+      }
+    },
+    "crossing_components": 0,
+    "crossing_edges": 0,
+    "structurally_feasible": true
+  },
+  "threads": 2
+}

@@ -4,7 +4,7 @@
 
 The report contains approximately **55,750 words** (excluding link targets and Markdown markup), 62 main sections, a 74-milestone timestamped Git chronology, 97 supplementary source tables and a 180-document source register. Markdown has no fixed page size; at 400–500 words per page this is roughly 112–139 pages before table pagination. No padding or generated experimental results were added.
 
-Hyperagent drafted the main history from retained records; Codex checked repository evidence, expanded the publication timeline and original result tables, corrected delivery details, and published this edition. The project remains stopped. The final 30 checkpoints have no evaluation score.
+Hyperagent drafted the main history from retained records; Codex checked repository evidence, expanded the publication timeline and original result tables, corrected delivery details, and published this edition. Training remains stopped. The book records the final 30 checkpoints as unevaluated at its cutoff. A subsequently authorized [final archival evaluation](../../experiments/final_archive_evaluation_v1/README.md) now provides all 30 scores; the historical book is preserved unchanged.
 
 ## Read in parts
 
