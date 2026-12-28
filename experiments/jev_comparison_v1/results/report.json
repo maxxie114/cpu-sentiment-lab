@@ -1,0 +1,62 @@
+{
+  "estimated_usd": 0.132148506,
+  "freeze_sha256": "757be907ca4f67ad80b19e4551acb8da08b156147d07c579dfd495d6fc254a2f",
+  "input_tokens": 3146393,
+  "jev": {
+    "imdb_full": {
+      "accuracy_errors_as_wrong": 0.963,
+      "correct": 963,
+      "errors": 0,
+      "n": 1000,
+      "successful": 1000
+    },
+    "imdb_prefix": {
+      "accuracy_errors_as_wrong": 0.876,
+      "correct": 876,
+      "errors": 0,
+      "n": 1000,
+      "successful": 1000
+    },
+    "sst": {
+      "accuracy_errors_as_wrong": 0.950388622457417,
+      "correct": 5747,
+      "errors": 0,
+      "n": 6047,
+      "successful": 6047
+    }
+  },
+  "requests": 8047,
+  "response_sha256": "1f9515378b572b5b08a26fba5c8ee5354c447d86635c5a06ab95b145d1e292e1",
+  "saved_transformers": {
+    "imdb_aligned": {
+      "accuracy": 0.6775,
+      "correct": 6775,
+      "n": 10000
+    },
+    "imdb_rotated": {
+      "accuracy": 0.6713,
+      "correct": 6713,
+      "n": 10000
+    },
+    "imdb_uniform": {
+      "accuracy": 0.666,
+      "correct": 6660,
+      "n": 10000
+    },
+    "sst_aligned": {
+      "accuracy": 0.8085000826856292,
+      "correct": 9778,
+      "n": 12094
+    },
+    "sst_rotated": {
+      "accuracy": 0.7959318670415082,
+      "correct": 9626,
+      "n": 12094
+    },
+    "sst_uniform": {
+      "accuracy": 0.8002315197618654,
+      "correct": 9678,
+      "n": 12094
+    }
+  }
+}
