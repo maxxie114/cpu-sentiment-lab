@@ -1,0 +1,12 @@
+{
+  "scope": "Post-launch synthetic mechanical check only; no benchmark examples; not an experiment score",
+  "real_training_changed": false,
+  "seed": 99001,
+  "observations": [
+    {"step": 0, "loss": 0.6738677024841309, "accuracy": 0.5},
+    {"step": 20, "loss": 0.030100926756858826, "accuracy": 1.0},
+    {"step": 50, "loss": 0.0002584616595413536, "accuracy": 1.0},
+    {"step": 100, "loss": 0.000055245629482669756, "accuracy": 1.0}
+  ],
+  "passed": true
+}
