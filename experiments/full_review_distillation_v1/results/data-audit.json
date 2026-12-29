@@ -1,0 +1,100 @@
+{
+  "dev": 3078,
+  "exclusions": {
+    "dev_excluded_exact": 20,
+    "fit_excluded_exact": 201,
+    "fit_excluded_near": 7,
+    "pool_excluded_exact": 1115,
+    "pool_excluded_near": 15
+  },
+  "gold_fit": 21694,
+  "max_tokens": 3316,
+  "mean_tokens": 296.58656744792376,
+  "near_dedup": "approximate bottom-64 5-word shingles, 8 candidate buckets, Jaccard >=0.90",
+  "original_split": {
+    "conflicting_groups": 0,
+    "dev": 3098,
+    "dev_class_counts": [
+      1518,
+      1580
+    ],
+    "dev_row_indices_sha256": "edd66bd1f7e93defdc2cc4f094d1c5d730c6d4dc58c9833ed29c8049aeeb1149",
+    "duplicate_groups": 94,
+    "n": 25000,
+    "train": 21902,
+    "train_class_counts": [
+      10982,
+      10920
+    ],
+    "train_row_indices_sha256": "5b089e194dd68912aa1e8fe35bc544b6feac0e463fb6898d21adf6254b9fd57e",
+    "unique_groups": 24902
+  },
+  "pool": 48870,
+  "pool_positive_fraction": 0.5054839369756496,
+  "pool_requested": 50000,
+  "pool_soft_target_mean": 0.5001497809108668,
+  "pool_used": 48870,
+  "source_sha256": "ad6532598bb355ea6301e29390acfbebb3930baf9d96a167ea78b4e2d9773033",
+  "split": {
+    "dev": [
+      70564,
+      73642
+    ],
+    "gold": [
+      0,
+      21694
+    ],
+    "pool": [
+      21694,
+      70564
+    ]
+  },
+  "teacher_files": {
+    "model.json": "b58a349c8ce7d00a1bd1db1a438ca2a35e5ec15e05e2fedcb725d66ada0eef02",
+    "vocab.json": "6fb7158d1376e9d26fd37de6e6297df818af053d9b52536a9e2436b6501b334c",
+    "weights.npz": "617f096428624a61ac392829d70f47fadece51569827ca0150bffc8a16fc2c8b"
+  },
+  "teacher_filtered_dev": {
+    "accuracy": 0.9301494476933073,
+    "confusion": [
+      [
+        1382,
+        118
+      ],
+      [
+        97,
+        1481
+      ]
+    ],
+    "correct": 2863,
+    "loss": 0.1968620749602533,
+    "n": 3078,
+    "wilson_95": [
+      0.9205979232883886,
+      0.9386285859520603
+    ]
+  },
+  "teacher_original_dev": {
+    "accuracy": 0.9299548095545513,
+    "confusion": [
+      [
+        1398,
+        120
+      ],
+      [
+        97,
+        1483
+      ]
+    ],
+    "correct": 2881,
+    "loss": 0.19760253682231393,
+    "n": 3098,
+    "wilson_95": [
+      0.9204246826800448,
+      0.9384199469103249
+    ]
+  },
+  "test_labels_loaded": false,
+  "token_count": 21841228,
+  "total": 73642
+}

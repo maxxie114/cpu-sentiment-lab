@@ -1,0 +1,89 @@
+{
+  "scope": "2048 gold training reviews only; same-input optimization diagnostic, not held-out accuracy",
+  "results": {
+    "1.0": [
+      {
+        "epoch": 1,
+        "training_fit": {
+          "n": 2048,
+          "correct": 1052,
+          "accuracy": 0.513671875,
+          "loss": 0.6929034282648454
+        },
+        "online_loss": 0.7052572706597857
+      },
+      {
+        "epoch": 2,
+        "training_fit": {
+          "n": 2048,
+          "correct": 1024,
+          "accuracy": 0.5,
+          "loss": 0.6935049060660773
+        },
+        "online_loss": 0.6973182788060512
+      },
+      {
+        "epoch": 3,
+        "training_fit": {
+          "n": 2048,
+          "correct": 1024,
+          "accuracy": 0.5,
+          "loss": 0.6931833731205664
+        },
+        "online_loss": 0.6953910674783401
+      },
+      {
+        "epoch": 4,
+        "training_fit": {
+          "n": 2048,
+          "correct": 1024,
+          "accuracy": 0.5,
+          "loss": 0.6963187547263809
+        },
+        "online_loss": 0.6961504489008803
+      }
+    ],
+    "0.05": [
+      {
+        "epoch": 1,
+        "training_fit": {
+          "n": 2048,
+          "correct": 1024,
+          "accuracy": 0.5,
+          "loss": 0.6931349083106866
+        },
+        "online_loss": 0.7056599511706736
+      },
+      {
+        "epoch": 2,
+        "training_fit": {
+          "n": 2048,
+          "correct": 1024,
+          "accuracy": 0.5,
+          "loss": 0.6935393626253958
+        },
+        "online_loss": 0.697386312414892
+      },
+      {
+        "epoch": 3,
+        "training_fit": {
+          "n": 2048,
+          "correct": 1024,
+          "accuracy": 0.5,
+          "loss": 0.6897506734476575
+        },
+        "online_loss": 0.6940442380437162
+      },
+      {
+        "epoch": 4,
+        "training_fit": {
+          "n": 2048,
+          "correct": 1908,
+          "accuracy": 0.931640625,
+          "loss": 0.2104168986745015
+        },
+        "online_loss": 0.5888635442606756
+      }
+    ]
+  }
+}

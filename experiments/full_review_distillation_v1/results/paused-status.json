@@ -1,0 +1,6 @@
+{
+  "status": "paused_optimization_failure",
+  "reason": "Both arms stayed at chance after four epochs; inspect training-only diagnostics before a new amended run.",
+  "final_test_run": false,
+  "checkpoints_preserved": true
+}

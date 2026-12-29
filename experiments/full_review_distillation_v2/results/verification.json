@@ -1,0 +1,7 @@
+{
+  "verified": true,
+  "models": 3,
+  "decisions": 75000,
+  "independent_scalar_count_and_loss": true,
+  "no_inference_rerun": true
+}

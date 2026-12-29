@@ -1,0 +1,157 @@
+{
+  "all_review_tokens_retained": true,
+  "comparisons": {
+    "distilled_minus_classical_teacher": {
+      "delta": -0.03828,
+      "draws": 2000,
+      "group_bootstrap_95": [
+        -0.04197446548876052,
+        -0.03449083016910239
+      ],
+      "groups": 24799
+    },
+    "distilled_minus_gold_replay": {
+      "delta": 0.01536,
+      "draws": 2000,
+      "group_bootstrap_95": [
+        0.011392516875401496,
+        0.01932483986513774
+      ],
+      "groups": 24799
+    }
+  },
+  "known_original_train_overlap": 123,
+  "no_exact_original_train_overlap": {
+    "classical_teacher": {
+      "accuracy": 0.919363267274993,
+      "confusion": [
+        [
+          11384,
+          1021
+        ],
+        [
+          985,
+          11487
+        ]
+      ],
+      "correct": 22871,
+      "loss": 0.2090386257355385,
+      "n": 24877,
+      "wilson_95": [
+        0.9159146521051326,
+        0.9226823831334182
+      ]
+    },
+    "distilled": {
+      "accuracy": 0.8818185472524822,
+      "confusion": [
+        [
+          10943,
+          1462
+        ],
+        [
+          1478,
+          10994
+        ]
+      ],
+      "correct": 21937,
+      "loss": 0.2910126233637191,
+      "n": 24877,
+      "wilson_95": [
+        0.8777478366468064,
+        0.8857713523504017
+      ]
+    },
+    "gold_replay": {
+      "accuracy": 0.8663826024038268,
+      "confusion": [
+        [
+          10321,
+          2084
+        ],
+        [
+          1240,
+          11232
+        ]
+      ],
+      "correct": 21553,
+      "loss": 0.32287554669087676,
+      "n": 24877,
+      "wilson_95": [
+        0.8620978986147182,
+        0.8705541673025375
+      ]
+    }
+  },
+  "nomination_sha256": "70c36f5505edcef6ca9f2601e3404351536d0467e292648887d828f779da18c6",
+  "official_test": {
+    "classical_teacher": {
+      "accuracy": 0.91972,
+      "confusion": [
+        [
+          11478,
+          1022
+        ],
+        [
+          985,
+          11515
+        ]
+      ],
+      "correct": 22993,
+      "loss": 0.20842155587232342,
+      "n": 25000,
+      "wilson_95": [
+        0.916286802819398,
+        0.9230242252907785
+      ]
+    },
+    "distilled": {
+      "accuracy": 0.88144,
+      "confusion": [
+        [
+          11017,
+          1483
+        ],
+        [
+          1481,
+          11019
+        ]
+      ],
+      "correct": 22036,
+      "loss": 0.2914828999613508,
+      "n": 25000,
+      "wilson_95": [
+        0.8773739776427458,
+        0.8853888131757659
+      ]
+    },
+    "gold_replay": {
+      "accuracy": 0.86608,
+      "confusion": [
+        [
+          10393,
+          2107
+        ],
+        [
+          1241,
+          11259
+        ]
+      ],
+      "correct": 21652,
+      "loss": 0.3234525609699274,
+      "n": 25000,
+      "wilson_95": [
+        0.8618020008524192,
+        0.8702455097989041
+      ]
+    }
+  },
+  "predictions": {
+    "classical_teacher.npy": "f6a504ce34b7db631625f62416c042a08256a59298a9ff07f50e2a8ff1e3177b",
+    "distilled.npy": "4664a12a55e23725875d994ae08d21ab52ba6fabbe3909073bdc67ba979fd41b",
+    "gold_replay.npy": "6603900e83594042d95bd20dc62d4061fc00d4a2e921b1e96fdc533aa2411dae"
+  },
+  "sample_count": 25000,
+  "teacher_preexisting_overlap_disclosed": true,
+  "test_reused_in_project": true
+}

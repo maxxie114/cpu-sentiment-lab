@@ -1,0 +1,7 @@
+{
+  "scope": "Initialization magnitudes on first eight GOLD TRAIN inputs; no predictions",
+  "word_projection_rms": 0.023970678448677063,
+  "position_rms": 0.7071067690849304,
+  "position_to_word_ratio": 29.498821679115032,
+  "ratio_at_position_scale_0_05": 1.4749410839557517
+}
