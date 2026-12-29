@@ -1,0 +1,62 @@
+{
+  "control/imdb": {
+    "correct": 2868,
+    "n": 3078
+  },
+  "control/sst": {
+    "correct": 701,
+    "n": 872
+  },
+  "control/patterns": {
+    "correct": 1380,
+    "n": 2000
+  },
+  "patterns/imdb": {
+    "correct": 2868,
+    "n": 3078
+  },
+  "patterns/sst": {
+    "correct": 700,
+    "n": 872
+  },
+  "patterns/patterns": {
+    "correct": 1403,
+    "n": 2000
+  },
+  "experts/imdb": {
+    "correct": 2867,
+    "n": 3078
+  },
+  "experts/sst": {
+    "correct": 703,
+    "n": 872
+  },
+  "experts/patterns": {
+    "correct": 1380,
+    "n": 2000
+  },
+  "combined/imdb": {
+    "correct": 2868,
+    "n": 3078
+  },
+  "combined/sst": {
+    "correct": 702,
+    "n": 872
+  },
+  "combined/patterns": {
+    "correct": 1403,
+    "n": 2000
+  },
+  "compressed/imdb": {
+    "correct": 2868,
+    "n": 3078
+  },
+  "compressed/sst": {
+    "correct": 701,
+    "n": 872
+  },
+  "compressed/patterns": {
+    "correct": 1404,
+    "n": 2000
+  }
+}

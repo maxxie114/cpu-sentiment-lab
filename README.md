@@ -16,6 +16,8 @@
 
 **Validation-only follow-ups:** [Checkpoint averaging](experiments/phrase_checkpoint_stability_v1/README.md) and [phrase-dropout robustness](experiments/phrase_robustness_v1/README.md) failed their stronger gates. No additional test-set evaluations or model promotions.
 
+**Common patterns and experts:** [Five-arm local study](experiments/common_pattern_experts_v1/README.md): authored-pattern accuracy rose from 68.70% to 70.20%, but none passed both real-data validation gates. No official-test reopening or promotion. All weights retained.
+
 **Detailed research history:** [Read the chronological report](docs/research/CHRONOLOGICAL_RESEARCH_INDEX.md) · [Complete Markdown book](docs/research/CHRONOLOGICAL_RESEARCH_REPORT.md). Methods, results, failed experiments, corrections, costs and a timestamped 74-milestone timeline.
 
 A reproducible NLP portfolio project exploring how small Transformers learn sentiment on a CPU. It compares training from scratch, pretrained fine-tuning, reward-based fine-tuning, and knowledge distillation against a TF-IDF baseline, with published checkpoints, matched controls, and complete experiment logs.

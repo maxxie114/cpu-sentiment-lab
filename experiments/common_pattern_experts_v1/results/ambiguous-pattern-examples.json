@@ -1,0 +1,110 @@
+[
+  [
+    {
+      "family": "irrelevant_context",
+      "label": 0,
+      "neutral_sentences": 0,
+      "split": "train",
+      "text": "The title used the word engaging. That was only the title: the actual experience was unpleasant.",
+      "weak_label": true
+    },
+    {
+      "family": "irrelevant_context",
+      "label": 1,
+      "neutral_sentences": 0,
+      "split": "train",
+      "text": "The title used the word unpleasant. That was only the title: the actual experience was engaging.",
+      "weak_label": true
+    }
+  ],
+  [
+    {
+      "family": "irrelevant_context",
+      "label": 1,
+      "neutral_sentences": 0,
+      "split": "train",
+      "text": "The title used the word frustrating. That was only the title: the actual book was delightful.",
+      "weak_label": true
+    },
+    {
+      "family": "irrelevant_context",
+      "label": 0,
+      "neutral_sentences": 0,
+      "split": "train",
+      "text": "The title used the word delightful. That was only the title: the actual book was frustrating.",
+      "weak_label": true
+    }
+  ],
+  [
+    {
+      "family": "irrelevant_context",
+      "label": 1,
+      "neutral_sentences": 0,
+      "split": "train",
+      "text": "The title used the word forgettable. That was only the title: the actual book was delightful.",
+      "weak_label": true
+    },
+    {
+      "family": "irrelevant_context",
+      "label": 0,
+      "neutral_sentences": 0,
+      "split": "train",
+      "text": "The title used the word delightful. That was only the title: the actual book was forgettable.",
+      "weak_label": true
+    }
+  ],
+  [
+    {
+      "family": "irrelevant_context",
+      "label": 1,
+      "neutral_sentences": 0,
+      "split": "train",
+      "text": "The title used the word forgettable. That was only the title: the actual production was engaging.",
+      "weak_label": true
+    },
+    {
+      "family": "irrelevant_context",
+      "label": 0,
+      "neutral_sentences": 0,
+      "split": "train",
+      "text": "The title used the word engaging. That was only the title: the actual production was forgettable.",
+      "weak_label": true
+    }
+  ],
+  [
+    {
+      "family": "irrelevant_context",
+      "label": 0,
+      "neutral_sentences": 0,
+      "split": "train",
+      "text": "The title used the word engaging. That was only the title: the actual performance was forgettable.",
+      "weak_label": true
+    },
+    {
+      "family": "irrelevant_context",
+      "label": 1,
+      "neutral_sentences": 0,
+      "split": "train",
+      "text": "The title used the word forgettable. That was only the title: the actual performance was engaging.",
+      "weak_label": true
+    }
+  ],
+  [
+    {
+      "family": "irrelevant_context",
+      "label": 0,
+      "neutral_sentences": 0,
+      "split": "train",
+      "text": "The title used the word satisfying. That was only the title: the actual show was unpleasant.",
+      "weak_label": true
+    },
+    {
+      "family": "irrelevant_context",
+      "label": 1,
+      "neutral_sentences": 0,
+      "split": "train",
+      "text": "The title used the word unpleasant. That was only the title: the actual show was satisfying.",
+      "weak_label": true
+    }
+  ]
+]

@@ -1,0 +1,380 @@
+{
+  "candidates": [
+    {
+      "compressed_teacher": null,
+      "experts": 1,
+      "file": "/home/maxxie114/hijenny/local-archives/hyperagent-cpu-sentiment/common-pattern-experts-v1-run3/control-averaged.safetensors",
+      "name": "control",
+      "passes_gate": false,
+      "pattern_diagnostic": {
+        "accuracy": 0.69,
+        "correct": 1380,
+        "n": 2000,
+        "slices": {
+          "family": {
+            "contrast": {
+              "correct": 286,
+              "n": 400
+            },
+            "direct": {
+              "correct": 371,
+              "n": 400
+            },
+            "expectation": {
+              "correct": 227,
+              "n": 400
+            },
+            "irrelevant_context": {
+              "correct": 264,
+              "n": 400
+            },
+            "negation": {
+              "correct": 232,
+              "n": 400
+            }
+          },
+          "neutral_sentences": {
+            "0": {
+              "correct": 466,
+              "n": 676
+            },
+            "12": {
+              "correct": 475,
+              "n": 666
+            },
+            "2": {
+              "correct": 439,
+              "n": 658
+            }
+          }
+        }
+      },
+      "patterns": false,
+      "seconds": 187.0970961805433,
+      "validation": {
+        "imdb": {
+          "accuracy": 0.9317738791423001,
+          "agreement": 0.9938271604938271,
+          "correct": 2868,
+          "loss": 0.19482718611429567,
+          "margin_mse": 0.013928249767921057,
+          "n": 3078
+        },
+        "mean_accuracy": 0.8678364808555538,
+        "mean_loss": 0.31583494797788386,
+        "mean_mse": 0.016368729762804155,
+        "minimum_agreement": 0.9793577981651376,
+        "sst": {
+          "accuracy": 0.8038990825688074,
+          "agreement": 0.9793577981651376,
+          "correct": 701,
+          "loss": 0.43684270984147205,
+          "margin_mse": 0.018809209757687254,
+          "n": 872
+        }
+      },
+      "weights_sha256": "470a362166604ce783c438de7a5bc3161134d4e3589f2b050cbac36819918800"
+    },
+    {
+      "compressed_teacher": null,
+      "experts": 1,
+      "file": "/home/maxxie114/hijenny/local-archives/hyperagent-cpu-sentiment/common-pattern-experts-v1-run3/patterns-averaged.safetensors",
+      "name": "patterns",
+      "passes_gate": false,
+      "pattern_diagnostic": {
+        "accuracy": 0.7015,
+        "correct": 1403,
+        "n": 2000,
+        "slices": {
+          "family": {
+            "contrast": {
+              "correct": 288,
+              "n": 400
+            },
+            "direct": {
+              "correct": 372,
+              "n": 400
+            },
+            "expectation": {
+              "correct": 234,
+              "n": 400
+            },
+            "irrelevant_context": {
+              "correct": 270,
+              "n": 400
+            },
+            "negation": {
+              "correct": 239,
+              "n": 400
+            }
+          },
+          "neutral_sentences": {
+            "0": {
+              "correct": 470,
+              "n": 676
+            },
+            "12": {
+              "correct": 489,
+              "n": 666
+            },
+            "2": {
+              "correct": 444,
+              "n": 658
+            }
+          }
+        }
+      },
+      "patterns": true,
+      "seconds": 232.37774656526744,
+      "validation": {
+        "imdb": {
+          "accuracy": 0.9317738791423001,
+          "agreement": 0.9938271604938271,
+          "correct": 2868,
+          "loss": 0.19483954167381573,
+          "margin_mse": 0.014238979342511964,
+          "n": 3078
+        },
+        "mean_accuracy": 0.8672630863601409,
+        "mean_loss": 0.3159663923423123,
+        "mean_mse": 0.016641050103115767,
+        "minimum_agreement": 0.9827981651376146,
+        "sst": {
+          "accuracy": 0.8027522935779816,
+          "agreement": 0.9827981651376146,
+          "correct": 700,
+          "loss": 0.4370932430108088,
+          "margin_mse": 0.019043120863719572,
+          "n": 872
+        }
+      },
+      "weights_sha256": "dbc127b0ffe5a0bf47afbc1225f1a1e837f83cca53c404900d9007a3f4366849"
+    },
+    {
+      "compressed_teacher": null,
+      "experts": 2,
+      "file": "/home/maxxie114/hijenny/local-archives/hyperagent-cpu-sentiment/common-pattern-experts-v1-run3/experts-averaged.safetensors",
+      "name": "experts",
+      "passes_gate": false,
+      "pattern_diagnostic": {
+        "accuracy": 0.69,
+        "correct": 1380,
+        "n": 2000,
+        "slices": {
+          "family": {
+            "contrast": {
+              "correct": 286,
+              "n": 400
+            },
+            "direct": {
+              "correct": 371,
+              "n": 400
+            },
+            "expectation": {
+              "correct": 227,
+              "n": 400
+            },
+            "irrelevant_context": {
+              "correct": 264,
+              "n": 400
+            },
+            "negation": {
+              "correct": 232,
+              "n": 400
+            }
+          },
+          "neutral_sentences": {
+            "0": {
+              "correct": 466,
+              "n": 676
+            },
+            "12": {
+              "correct": 475,
+              "n": 666
+            },
+            "2": {
+              "correct": 439,
+              "n": 658
+            }
+          }
+        }
+      },
+      "patterns": false,
+      "seconds": 201.47843829542398,
+      "validation": {
+        "imdb": {
+          "accuracy": 0.9314489928525016,
+          "agreement": 0.9941520467836257,
+          "correct": 2867,
+          "loss": 0.19467651313414447,
+          "margin_mse": 0.014071867802349394,
+          "n": 3078
+        },
+        "mean_accuracy": 0.8688208267014801,
+        "mean_loss": 0.31528861949606707,
+        "mean_mse": 0.01687169390173622,
+        "minimum_agreement": 0.981651376146789,
+        "sst": {
+          "accuracy": 0.8061926605504587,
+          "agreement": 0.981651376146789,
+          "correct": 703,
+          "loss": 0.43590072585798967,
+          "margin_mse": 0.019671520001123047,
+          "n": 872
+        }
+      },
+      "weights_sha256": "81f11e7ca0d0e79b87e979ad9777356652925386b953d824145b90bb3c912e01"
+    },
+    {
+      "compressed_teacher": null,
+      "experts": 2,
+      "file": "/home/maxxie114/hijenny/local-archives/hyperagent-cpu-sentiment/common-pattern-experts-v1-run3/combined-averaged.safetensors",
+      "name": "combined",
+      "passes_gate": false,
+      "pattern_diagnostic": {
+        "accuracy": 0.7015,
+        "correct": 1403,
+        "n": 2000,
+        "slices": {
+          "family": {
+            "contrast": {
+              "correct": 287,
+              "n": 400
+            },
+            "direct": {
+              "correct": 372,
+              "n": 400
+            },
+            "expectation": {
+              "correct": 233,
+              "n": 400
+            },
+            "irrelevant_context": {
+              "correct": 271,
+              "n": 400
+            },
+            "negation": {
+              "correct": 240,
+              "n": 400
+            }
+          },
+          "neutral_sentences": {
+            "0": {
+              "correct": 472,
+              "n": 676
+            },
+            "12": {
+              "correct": 489,
+              "n": 666
+            },
+            "2": {
+              "correct": 442,
+              "n": 658
+            }
+          }
+        }
+      },
+      "patterns": true,
+      "seconds": 236.35162593610585,
+      "validation": {
+        "imdb": {
+          "accuracy": 0.9317738791423001,
+          "agreement": 0.9944769330734243,
+          "correct": 2868,
+          "loss": 0.1947154217523047,
+          "margin_mse": 0.014361477406592717,
+          "n": 3078
+        },
+        "mean_accuracy": 0.8684098753509666,
+        "mean_loss": 0.31555919068733534,
+        "mean_mse": 0.01711320484324334,
+        "minimum_agreement": 0.9805045871559633,
+        "sst": {
+          "accuracy": 0.805045871559633,
+          "agreement": 0.9805045871559633,
+          "correct": 702,
+          "loss": 0.43640295962236597,
+          "margin_mse": 0.019864932279893964,
+          "n": 872
+        }
+      },
+      "weights_sha256": "14473ceaa0253afe06b18157eaec386851a466388c27f94a5dbb5212b1cd31b0"
+    },
+    {
+      "compressed_teacher": "combined",
+      "experts": 1,
+      "file": "/home/maxxie114/hijenny/local-archives/hyperagent-cpu-sentiment/common-pattern-experts-v1-run3/compressed-averaged.safetensors",
+      "name": "compressed",
+      "passes_gate": false,
+      "pattern_diagnostic": {
+        "accuracy": 0.702,
+        "correct": 1404,
+        "n": 2000,
+        "slices": {
+          "family": {
+            "contrast": {
+              "correct": 287,
+              "n": 400
+            },
+            "direct": {
+              "correct": 372,
+              "n": 400
+            },
+            "expectation": {
+              "correct": 235,
+              "n": 400
+            },
+            "irrelevant_context": {
+              "correct": 271,
+              "n": 400
+            },
+            "negation": {
+              "correct": 239,
+              "n": 400
+            }
+          },
+          "neutral_sentences": {
+            "0": {
+              "correct": 471,
+              "n": 676
+            },
+            "12": {
+              "correct": 490,
+              "n": 666
+            },
+            "2": {
+              "correct": 443,
+              "n": 658
+            }
+          }
+        }
+      },
+      "patterns": true,
+      "seconds": 243.01973779313266,
+      "validation": {
+        "imdb": {
+          "accuracy": 0.9317738791423001,
+          "agreement": 0.9944769330734243,
+          "correct": 2868,
+          "loss": 0.1947079251098696,
+          "margin_mse": 0.01427842902809837,
+          "n": 3078
+        },
+        "mean_accuracy": 0.8678364808555538,
+        "mean_loss": 0.3158223071797096,
+        "mean_mse": 0.016804357439916633,
+        "minimum_agreement": 0.981651376146789,
+        "sst": {
+          "accuracy": 0.8038990825688074,
+          "agreement": 0.981651376146789,
+          "correct": 701,
+          "loss": 0.4369366892495496,
+          "margin_mse": 0.019330285851734897,
+          "n": 872
+        }
+      },
+      "weights_sha256": "fd2d46b45d624f366c7e079fc19004a1c7fd82761c29f16c08717634cc85d8c4"
+    }
+  ],
+  "test_accessed": false
+}

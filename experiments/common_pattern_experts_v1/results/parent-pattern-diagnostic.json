@@ -1,0 +1,43 @@
+{
+  "accuracy": 0.687,
+  "correct": 1374,
+  "n": 2000,
+  "slices": {
+    "family": {
+      "contrast": {
+        "correct": 284,
+        "n": 400
+      },
+      "direct": {
+        "correct": 371,
+        "n": 400
+      },
+      "expectation": {
+        "correct": 225,
+        "n": 400
+      },
+      "irrelevant_context": {
+        "correct": 261,
+        "n": 400
+      },
+      "negation": {
+        "correct": 233,
+        "n": 400
+      }
+    },
+    "neutral_sentences": {
+      "0": {
+        "correct": 465,
+        "n": 676
+      },
+      "12": {
+        "correct": 470,
+        "n": 666
+      },
+      "2": {
+        "correct": 439,
+        "n": 658
+      }
+    }
+  }
+}
