@@ -1,0 +1,39 @@
+{
+  "device": "cuda",
+  "torch": "2.5.0a0+872d972e41.nv24.08",
+  "cuda_build": "12.6",
+  "gpu": "Orin",
+  "parameters": 2296129,
+  "arch": {
+    "vocab_size": 30522,
+    "embedding": 64,
+    "width": 96,
+    "heads": 4,
+    "chunk_layers": 2,
+    "dropout": 0.1,
+    "chunk_size": 128,
+    "position_scale": 0.05
+  },
+  "chosen_chunk_budget": 64,
+  "measurements": [
+    {
+      "chunks": 16,
+      "seconds": 0.042586938167611756,
+      "content_tokens_per_second": 47338.45838049023,
+      "peak_allocated_bytes": 70299648
+    },
+    {
+      "chunks": 32,
+      "seconds": 0.06033418762187163,
+      "content_tokens_per_second": 66827.78303520851,
+      "peak_allocated_bytes": 88985088
+    },
+    {
+      "chunks": 64,
+      "seconds": 0.06507382355630398,
+      "content_tokens_per_second": 123920.79578699976,
+      "peak_allocated_bytes": 133917184
+    }
+  ],
+  "synthetic_only": true
+}

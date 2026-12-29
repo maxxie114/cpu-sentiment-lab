@@ -1,0 +1,81 @@
+{
+  "arch": {
+    "chunk_layers": 2,
+    "chunk_size": 128,
+    "dropout": 0.1,
+    "embedding": 64,
+    "heads": 4,
+    "position_scale": 0.05,
+    "vocab_size": 30522,
+    "width": 96
+  },
+  "arms": [
+    "gold_replay",
+    "distilled"
+  ],
+  "chunk_budget": 64,
+  "dataset_ready_sha256": "8eaedf8f06ad340227d8f6eaa5d57ba019548974ad6f54616c9b2c396cba8110",
+  "epochs": 6,
+  "full_reviews": true,
+  "hardware_sha256": "51040cee515dce5cd269d672d64a1853b4eb6bf6430b25bc892e09658deb51b2",
+  "learning_rate": 0.0015,
+  "note": "Progressive curriculum; phases confound larger pool with more training, but within-phase control has matched batch slots and optimizer updates.",
+  "plan": {
+    "max_single_review_chunks": 27,
+    "phases": [
+      {
+        "epoch": 1,
+        "pool": 5000,
+        "steps": 1242
+      },
+      {
+        "epoch": 2,
+        "pool": 5000,
+        "steps": 1247
+      },
+      {
+        "epoch": 3,
+        "pool": 20000,
+        "steps": 1946
+      },
+      {
+        "epoch": 4,
+        "pool": 20000,
+        "steps": 1941
+      },
+      {
+        "epoch": 5,
+        "pool": 48870,
+        "steps": 3299
+      },
+      {
+        "epoch": 6,
+        "pool": 48870,
+        "steps": 3294
+      }
+    ],
+    "replay_length_mismatches": 4,
+    "steps": 12969
+  },
+  "plan_sha256": "867669afda2f0ea3b00f8035b6e78e9ddcc4af3c8c4f107fd5c38d2918752ee5",
+  "pseudo_slot_weight": 0.5,
+  "seed": 20261229,
+  "selection": "highest validation accuracy, then lower loss, then earlier epoch",
+  "sources": {
+    "benchmark.py": "80189ed16bfa84f9ae96a2c9ca3383ce5e43ce52dc2e20eceeec9729f3595534",
+    "data.py": "ad6532598bb355ea6301e29390acfbebb3930baf9d96a167ea78b4e2d9773033",
+    "evaluate.py": "807270179fa8b0a058e98a7180a79504be0bb21b202e5023f5ae0cc438b8cf4b",
+    "export_dataset.py": "c347242f908252c7b831640fb53e448264db619ce0091221001a3f2316106b9d",
+    "model.py": "d54a50a9c2bad11768954bf879f0d16f1ab84ec7bbdcdd95cbc5336b2548d22c",
+    "test_model.py": "a58e1d71b1633aa046e7d021c494d74ddc4eb95b3a100d75b7171b7c6156b721",
+    "test_training.py": "43a38846299c03ceeb58bc73fa253f57c3e3dcfea51c5d2c9d2de2e546f41666",
+    "train.py": "616b8739e26326b2e428a93a04ee30dbedf0e22daf1c322336d24e2c0ef1dfa3"
+  },
+  "stages": [
+    5000,
+    20000,
+    48870
+  ],
+  "test_labels_loaded": false,
+  "weight_decay": 0.01
+}

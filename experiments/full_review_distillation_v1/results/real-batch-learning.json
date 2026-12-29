@@ -1,0 +1,157 @@
+{
+  "scope": "16 gold TRAIN reviews only; deliberately overfit diagnostic, not generalization",
+  "results": {
+    "original_bf16": {
+      "curve": [
+        {
+          "step": 0,
+          "loss": 0.6940627098083496,
+          "accuracy": 0.5,
+          "logit_std": 0.040221620351076126
+        },
+        {
+          "step": 25,
+          "loss": 0.528594970703125,
+          "accuracy": 0.75,
+          "logit_std": 1.592181921005249
+        },
+        {
+          "step": 50,
+          "loss": 0.002356448210775852,
+          "accuracy": 1.0,
+          "logit_std": 6.713791370391846
+        },
+        {
+          "step": 100,
+          "loss": 4.7279718273784965e-05,
+          "accuracy": 1.0,
+          "logit_std": 10.289414405822754
+        },
+        {
+          "step": 200,
+          "loss": 2.8476468287408352e-05,
+          "accuracy": 1.0,
+          "logit_std": 10.939565658569336
+        }
+      ],
+      "seconds": 14.627413537353277,
+      "position_scale": 1.0,
+      "lr": 0.0015,
+      "amp": true
+    },
+    "original_fp32": {
+      "curve": [
+        {
+          "step": 0,
+          "loss": 0.6939325332641602,
+          "accuracy": 0.5,
+          "logit_std": 0.03951789066195488
+        },
+        {
+          "step": 25,
+          "loss": 0.499756395816803,
+          "accuracy": 0.8125,
+          "logit_std": 2.356088876724243
+        },
+        {
+          "step": 50,
+          "loss": 0.0005284718936309218,
+          "accuracy": 1.0,
+          "logit_std": 8.13219165802002
+        },
+        {
+          "step": 100,
+          "loss": 0.00010828304220922291,
+          "accuracy": 0.9375,
+          "logit_std": 9.325139045715332
+        },
+        {
+          "step": 200,
+          "loss": 4.842913767788559e-05,
+          "accuracy": 1.0,
+          "logit_std": 10.244027137756348
+        }
+      ],
+      "seconds": 15.947163050994277,
+      "position_scale": 1.0,
+      "lr": 0.0015,
+      "amp": false
+    },
+    "small_positions_bf16": {
+      "curve": [
+        {
+          "step": 0,
+          "loss": 0.7135583162307739,
+          "accuracy": 0.5,
+          "logit_std": 0.022837568074464798
+        },
+        {
+          "step": 25,
+          "loss": 0.0025733597576618195,
+          "accuracy": 1.0,
+          "logit_std": 6.689465045928955
+        },
+        {
+          "step": 50,
+          "loss": 9.820169361773878e-05,
+          "accuracy": 1.0,
+          "logit_std": 10.301192283630371
+        },
+        {
+          "step": 100,
+          "loss": 3.430354263400659e-05,
+          "accuracy": 1.0,
+          "logit_std": 10.923516273498535
+        },
+        {
+          "step": 200,
+          "loss": 2.013613448070828e-05,
+          "accuracy": 1.0,
+          "logit_std": 11.289090156555176
+        }
+      ],
+      "seconds": 13.498862916603684,
+      "position_scale": 0.05,
+      "lr": 0.0015,
+      "amp": true
+    },
+    "lower_lr_bf16": {
+      "curve": [
+        {
+          "step": 0,
+          "loss": 0.6940627098083496,
+          "accuracy": 0.5,
+          "logit_std": 0.030743882060050964
+        },
+        {
+          "step": 25,
+          "loss": 0.5818397998809814,
+          "accuracy": 0.6875,
+          "logit_std": 0.780634880065918
+        },
+        {
+          "step": 50,
+          "loss": 0.2995795011520386,
+          "accuracy": 0.875,
+          "logit_std": 2.2201006412506104
+        },
+        {
+          "step": 100,
+          "loss": 0.002108016051352024,
+          "accuracy": 1.0,
+          "logit_std": 6.509800434112549
+        },
+        {
+          "step": 200,
+          "loss": 0.0005335230380296707,
+          "accuracy": 1.0,
+          "logit_std": 7.983913421630859
+        }
+      ],
+      "seconds": 13.314266981557012,
+      "position_scale": 1.0,
+      "lr": 0.0003,
+      "amp": true
+    }
+  }
+}
