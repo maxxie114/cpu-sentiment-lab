@@ -1,0 +1,11 @@
+{
+  "device": "cpu",
+  "working_directory": "/tmp",
+  "input_kind": "authored positive sentence, not a benchmark example",
+  "label": "positive",
+  "logit": 2.8406946659088135,
+  "positive_probability": 0.9448356628417969,
+  "known_phrase_ids": 15,
+  "teacher_needed": false,
+  "exit_code": 0
+}

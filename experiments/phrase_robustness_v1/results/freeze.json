@@ -1,0 +1,39 @@
+{
+  "arch": {
+    "dropout": 0.0,
+    "embedding": 32,
+    "heads": 4,
+    "layers": 2,
+    "queries": 8,
+    "vocab_size": 180002,
+    "width": 64
+  },
+  "aux_sha256": "20f38840b6c351dffe419707744fd4abc5edcb47ad8883f6b2b2102ff52c73b6",
+  "average_steps": [
+    600,
+    900,
+    1200
+  ],
+  "created_utc": "2026-12-29T03:20:54Z",
+  "initial_sha256": "9e18e8e264775b777da22dbcf705dd356d87e3e98fd0c66adefb76b72fc77b1e",
+  "learning_rate": 5e-05,
+  "minimum_correct": {
+    "imdb": 2873,
+    "sst": 702
+  },
+  "parent_freeze_sha256": "b430a4a0eea92c61960008ed355a403091a1cd99634397eb77ed5e1f2114459e",
+  "parent_sources": {
+    "model.py": "4d42ede0064702e16ef7aadfda7bf2ac7a447b3b5a54beb6c2a44865f6e8754c",
+    "tokenizer.py": "20c2459d93d4294b9a2a969604045b4cdec8cb1bd539622bfa1617eb154e3ecc",
+    "train.py": "82adb5045e740f40aa0999f8a5ba4f09802e5997692ff478bfd2199404431c9f"
+  },
+  "plan_sha256": "f1915b02b07430b5c6b0e5c5ce33f23ce541b75337c507d3bd74121199ec0c69",
+  "rates": [
+    0.1,
+    0.25
+  ],
+  "seed": 20270101,
+  "source_sha256": "777847c7a7af116801327a9170fb301464349762272cee3df77924d956c0e951",
+  "steps": 1200,
+  "test_accessed": false
+}

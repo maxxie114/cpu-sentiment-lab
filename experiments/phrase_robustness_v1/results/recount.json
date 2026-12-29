@@ -1,0 +1,18 @@
+{
+  "drop-0.1/imdb": {
+    "correct": 2867,
+    "n": 3078
+  },
+  "drop-0.1/sst": {
+    "correct": 703,
+    "n": 872
+  },
+  "drop-0.25/imdb": {
+    "correct": 2868,
+    "n": 3078
+  },
+  "drop-0.25/sst": {
+    "correct": 703,
+    "n": 872
+  }
+}
