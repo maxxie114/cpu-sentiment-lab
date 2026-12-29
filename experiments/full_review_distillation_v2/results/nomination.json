@@ -1,0 +1,40 @@
+{
+  "models": {
+    "distilled": {
+      "best": {
+        "epoch": 6,
+        "epoch_seconds": 346.34331783652306,
+        "partial_train_loss": 0.2029804536797871,
+        "pool": 48870,
+        "step": 12969,
+        "validation": {
+          "accuracy": 0.8947368421052632,
+          "correct": 2754,
+          "loss": 0.2644096647914234,
+          "n": 3078
+        },
+        "weights_sha256": "508c85d4035f8c98458638aa6e73f91bf9e9e20d8efce30582c60951b0aa73a6"
+      },
+      "file": "runs/distilled/epoch-6.safetensors"
+    },
+    "gold_replay": {
+      "best": {
+        "epoch": 1,
+        "epoch_seconds": 131.11319341138005,
+        "partial_train_loss": 0.4496676029809179,
+        "pool": 5000,
+        "step": 1242,
+        "validation": {
+          "accuracy": 0.8862897985705003,
+          "correct": 2728,
+          "loss": 0.28609944115545366,
+          "n": 3078
+        },
+        "weights_sha256": "e2ed5c4c95906464675504cd2ae7f77759d98e64445d44a50782ca9bee854e25"
+      },
+      "file": "runs/gold_replay/epoch-1.safetensors"
+    }
+  },
+  "selected_before_test": true,
+  "training_freeze_sha256": "c0e2a2b726a9508e6f6f5e1328a83366cb94337b1f4e31e445c23d7183cf82f2"
+}

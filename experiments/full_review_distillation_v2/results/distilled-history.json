@@ -1,0 +1,86 @@
+[
+  {
+    "epoch": 1,
+    "epoch_seconds": 135.62855457514524,
+    "partial_train_loss": 0.4677260271524404,
+    "pool": 5000,
+    "step": 1242,
+    "validation": {
+      "accuracy": 0.878167641325536,
+      "correct": 2703,
+      "loss": 0.305497733750981,
+      "n": 3078
+    },
+    "weights_sha256": "2f095e5505e2d07773e210e48b48a8085152ab846a58e8fe3d3b070ab601205d"
+  },
+  {
+    "epoch": 2,
+    "epoch_seconds": 135.15654729679227,
+    "partial_train_loss": 0.2495579511092085,
+    "pool": 5000,
+    "step": 2489,
+    "validation": {
+      "accuracy": 0.8801169590643275,
+      "correct": 2709,
+      "loss": 0.3026411448315523,
+      "n": 3078
+    },
+    "weights_sha256": "905d38ce76108ef09cdfc8e6b29820c9c89d563abbe9bba3e4e1b6ea7cc4f5d0"
+  },
+  {
+    "epoch": 3,
+    "epoch_seconds": 198.54969842545688,
+    "partial_train_loss": 0.22874947582552374,
+    "pool": 20000,
+    "step": 4435,
+    "validation": {
+      "accuracy": 0.8914879792072774,
+      "correct": 2744,
+      "loss": 0.2724549956751671,
+      "n": 3078
+    },
+    "weights_sha256": "2908aed3243ea53b1ca775b88ee17d336897293794e067d8ed23b62bfd030bba"
+  },
+  {
+    "epoch": 4,
+    "epoch_seconds": 206.3276339713484,
+    "partial_train_loss": 0.18666518028100593,
+    "pool": 20000,
+    "step": 6376,
+    "validation": {
+      "accuracy": 0.8879142300194932,
+      "correct": 2733,
+      "loss": 0.29825884619579857,
+      "n": 3078
+    },
+    "weights_sha256": "7e1836c7b0897c83029c4038518b00151201d18a7a05c8f9c4793070ba8b7c0f"
+  },
+  {
+    "epoch": 5,
+    "epoch_seconds": 342.5655924808234,
+    "partial_train_loss": 0.2294481366629517,
+    "pool": 48870,
+    "step": 9675,
+    "validation": {
+      "accuracy": 0.8901884340480831,
+      "correct": 2740,
+      "loss": 0.26527358544745866,
+      "n": 3078
+    },
+    "weights_sha256": "da56c2d95eda63ef537d504556950237abea44bd943339f5f36ed339cbfac671"
+  },
+  {
+    "epoch": 6,
+    "epoch_seconds": 346.34331783652306,
+    "partial_train_loss": 0.2029804536797871,
+    "pool": 48870,
+    "step": 12969,
+    "validation": {
+      "accuracy": 0.8947368421052632,
+      "correct": 2754,
+      "loss": 0.2644096647914234,
+      "n": 3078
+    },
+    "weights_sha256": "508c85d4035f8c98458638aa6e73f91bf9e9e20d8efce30582c60951b0aa73a6"
+  }
+]

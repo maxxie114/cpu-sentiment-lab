@@ -1,0 +1,86 @@
+[
+  {
+    "epoch": 1,
+    "epoch_seconds": 131.11319341138005,
+    "partial_train_loss": 0.4496676029809179,
+    "pool": 5000,
+    "step": 1242,
+    "validation": {
+      "accuracy": 0.8862897985705003,
+      "correct": 2728,
+      "loss": 0.28609944115545366,
+      "n": 3078
+    },
+    "weights_sha256": "e2ed5c4c95906464675504cd2ae7f77759d98e64445d44a50782ca9bee854e25"
+  },
+  {
+    "epoch": 2,
+    "epoch_seconds": 134.58044569194317,
+    "partial_train_loss": 0.20992172229169387,
+    "pool": 5000,
+    "step": 2489,
+    "validation": {
+      "accuracy": 0.884990253411306,
+      "correct": 2724,
+      "loss": 0.3016154095711928,
+      "n": 3078
+    },
+    "weights_sha256": "141490d11d030914afbe9dacec41c773f8179c5b50432a872dc991dcddd645ac"
+  },
+  {
+    "epoch": 3,
+    "epoch_seconds": 206.17630997672677,
+    "partial_train_loss": 0.10454873156135328,
+    "pool": 20000,
+    "step": 4435,
+    "validation": {
+      "accuracy": 0.8745938921377517,
+      "correct": 2692,
+      "loss": 0.4266096170655901,
+      "n": 3078
+    },
+    "weights_sha256": "34ecd6fbe5f4b2ad15b56715909af92e3e2e76f0fe6164464e40f1524971080c"
+  },
+  {
+    "epoch": 4,
+    "epoch_seconds": 202.45694395713508,
+    "partial_train_loss": 0.04816634351489257,
+    "pool": 20000,
+    "step": 6376,
+    "validation": {
+      "accuracy": 0.878167641325536,
+      "correct": 2703,
+      "loss": 0.6034587370784291,
+      "n": 3078
+    },
+    "weights_sha256": "750c9aa11e325836351ec29d7bba3e45c8e0d2cc14a63d133c71162fddc38915"
+  },
+  {
+    "epoch": 5,
+    "epoch_seconds": 349.6615479439497,
+    "partial_train_loss": 0.017150067666557182,
+    "pool": 48870,
+    "step": 9675,
+    "validation": {
+      "accuracy": 0.8706952566601689,
+      "correct": 2680,
+      "loss": 0.7671387129828863,
+      "n": 3078
+    },
+    "weights_sha256": "15de2c0f22de4e74f3e6ba4f6650abedea03942a33f0a29d48fbe5855b394bc7"
+  },
+  {
+    "epoch": 6,
+    "epoch_seconds": 348.35701353661716,
+    "partial_train_loss": 0.004516934954552922,
+    "pool": 48870,
+    "step": 12969,
+    "validation": {
+      "accuracy": 0.868421052631579,
+      "correct": 2673,
+      "loss": 0.9914430138959653,
+      "n": 3078
+    },
+    "weights_sha256": "7e4e2e728cf1fc1c6365f07a66d65866f3c7b66d1ad087739b01f01686710b95"
+  }
+]
