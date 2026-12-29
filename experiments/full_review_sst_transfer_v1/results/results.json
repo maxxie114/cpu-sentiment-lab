@@ -1,0 +1,59 @@
+{
+  "freeze_sha256": "d43c2208294bb1c90f8220a6eb5c546f36434bcc3ea0e395ef8fa6b0ffc71860",
+  "results": {
+    "sst_official_test_reused": {
+      "exact_dev_overlap": 0,
+      "exact_fit_overlap": 0,
+      "models": {
+        "distilled": {
+          "accuracy": 0.7451949478308622,
+          "correct": 1357,
+          "no_exact_fit_or_dev_overlap": {
+            "accuracy": 0.7451949478308622,
+            "correct": 1357,
+            "n": 1821
+          },
+          "predictions_sha256": "3083408c23487e8652f40a9b3429f7205fc68dc418a40da27dde88d35a6506ab"
+        },
+        "gold_replay": {
+          "accuracy": 0.6518396485447556,
+          "correct": 1187,
+          "no_exact_fit_or_dev_overlap": {
+            "accuracy": 0.6518396485447556,
+            "correct": 1187,
+            "n": 1821
+          },
+          "predictions_sha256": "40368d9b6bf99ebc0fcb61a3383023bc7b2e2cc6790c594366a27d5ae1be1563"
+        }
+      },
+      "n": 1821
+    },
+    "sst_training_roots_comparison": {
+      "exact_dev_overlap": 0,
+      "exact_fit_overlap": 0,
+      "models": {
+        "distilled": {
+          "accuracy": 0.7443360343972217,
+          "correct": 4501,
+          "no_exact_fit_or_dev_overlap": {
+            "accuracy": 0.7443360343972217,
+            "correct": 4501,
+            "n": 6047
+          },
+          "predictions_sha256": "0508716f9834ba17b807cb131705db22cb84ab655a5b4cc7159a762c53747ab5"
+        },
+        "gold_replay": {
+          "accuracy": 0.667438399206218,
+          "correct": 4036,
+          "no_exact_fit_or_dev_overlap": {
+            "accuracy": 0.667438399206218,
+            "correct": 4036,
+            "n": 6047
+          },
+          "predictions_sha256": "fa8dba6cbdd89090725656f1e4494697785be99c498d2c167e66bef8e88ca5c9"
+        }
+      },
+      "n": 6047
+    }
+  }
+}
