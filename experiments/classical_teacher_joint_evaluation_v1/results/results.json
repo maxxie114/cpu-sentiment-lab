@@ -1,0 +1,104 @@
+{
+  "equal_dataset_mean": {
+    "student": 0.8342580010982976,
+    "teacher": 0.8549725755079627
+  },
+  "freeze_sha256": "918289b94f2ad5959e22d96cb545bf06117c621d95095913eb8eb9d8c3926dde",
+  "limitation": "Teacher was trained on IMDb only; joint student additionally received SST training labels. This compares deployed frozen models, not a matched-data architecture trial. Teacher original IMDb train/test overlaps remain as previously disclosed.",
+  "results": {
+    "imdb": {
+      "student": {
+        "accuracy": 0.87884,
+        "confusion": [
+          [
+            11267,
+            1233
+          ],
+          [
+            1796,
+            10704
+          ]
+        ],
+        "correct": 21971,
+        "loss": 0.42252705088281006,
+        "n": 25000,
+        "wilson_95": [
+          0.8747366674650588,
+          0.882826922283486
+        ]
+      },
+      "student_minus_teacher": -0.04088000000000003,
+      "student_only_correct": 726,
+      "teacher": {
+        "accuracy": 0.91972,
+        "confusion": [
+          [
+            11478,
+            1022
+          ],
+          [
+            985,
+            11515
+          ]
+        ],
+        "correct": 22993,
+        "loss": 0.20842155587232342,
+        "n": 25000,
+        "wilson_95": [
+          0.916286802819398,
+          0.9230242252907785
+        ]
+      },
+      "teacher_only_correct": 1748
+    },
+    "sst": {
+      "student": {
+        "accuracy": 0.7896760021965953,
+        "confusion": [
+          [
+            741,
+            171
+          ],
+          [
+            212,
+            697
+          ]
+        ],
+        "correct": 1438,
+        "loss": 0.5600924833437145,
+        "n": 1821,
+        "wilson_95": [
+          0.7703575028667772,
+          0.8077748676359559
+        ]
+      },
+      "student_minus_teacher": -0.000549148819329992,
+      "student_only_correct": 198,
+      "teacher": {
+        "accuracy": 0.7902251510159253,
+        "confusion": [
+          [
+            667,
+            245
+          ],
+          [
+            137,
+            772
+          ]
+        ],
+        "correct": 1439,
+        "loss": 0.45464258131536484,
+        "n": 1821,
+        "wilson_95": [
+          0.7709233831593659,
+          0.8083049728798649
+        ]
+      },
+      "teacher_only_correct": 199
+    }
+  },
+  "student_beats_teacher": false,
+  "student_minus_teacher_mean": -0.020714574409665065,
+  "teacher_reaches_85": true,
+  "test_reused": true
+}

@@ -1,0 +1,55 @@
+{
+  "created_utc": "2026-12-29T02:31:21Z",
+  "imdb_sha256": "b52e26e2f872d282ffac460bf9770b25ac6f102cda0e6ca7158df98c94e8b3da",
+  "rule": "Fixed zero margin; positive iff margin > 0. Equal weight per dataset. No fitting, tuning, or model selection.",
+  "sources": {
+    "experiments/classical_teacher_joint_evaluation_v1/evaluate.py": "f3ce4674ce35f173da771cd9a2264823706665e98e70636d0f886475ba7b0943",
+    "src/cpu_sentiment/research_imdb.py": "5b54164d080d90e469a5f781a56839d44e4fda976f1621d76d13765235a51274"
+  },
+  "sst_files": {
+    "stsa.binary.test": "6a80dc9b9a0db2d3b37f2f809304febad31c90ab67a5b4157b7d9f881c53ef5b",
+    "stsa.fine.test": "0e2ebb450c231f7b3d67fc932066e7bb26ae7bad8c88488f45ed44ef02eb3c73"
+  },
+  "student_nomination_sha256": "886775cb62984a6753ae1ee1d5a2d542615d0e1909c5aaa67722b2585c2ac28f",
+  "student_predictions": {
+    "imdb": "3197351d5eb60e8685884d3bc46fb9cb1105cd6fa71810e977f1c8269cb78c52",
+    "sst": "15f073d0375528b931fafe25186eed7d006be10de3375951fcb62c7ff56e454d"
+  },
+  "teacher": {
+    "candidate": {
+      "C": 8.0,
+      "dev": {
+        "accuracy": 0.9299548095545513,
+        "confusion": [
+          [
+            1398,
+            120
+          ],
+          [
+            97,
+            1483
+          ]
+        ],
+        "correct": 2881,
+        "loss": 0.19760253682231393,
+        "n": 3098,
+        "wilson_95": [
+          0.9204246826800448,
+          0.9384199469103249
+        ]
+      },
+      "feature": "word",
+      "fit_seconds": 2.7045925470010843,
+      "iterations": 7,
+      "mode": "nbneg",
+      "name": "word-nbneg-c8",
+      "origin": "lexical",
+      "view": "nbneg"
+    },
+    "sha256": {
+      "model.json": "b58a349c8ce7d00a1bd1db1a438ca2a35e5ec15e05e2fedcb725d66ada0eef02",
+      "vocab.json": "6fb7158d1376e9d26fd37de6e6297df818af053d9b52536a9e2436b6501b334c",
+      "weights.npz": "617f096428624a61ac392829d70f47fadece51569827ca0150bffc8a16fc2c8b"
+    }
+  }
+}

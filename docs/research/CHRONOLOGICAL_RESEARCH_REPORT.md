@@ -4539,3 +4539,7 @@ The editorial review is not a guarantee that every historical claim can be indep
 **Joint SST/IMDb adaptation:** [Matched SFT vs SFT + DPO](../../experiments/joint_sft_dpo_v1/README.md): selected joint_sft_dpo scores **87.88% IMDb**, **78.97% SST**, equal-dataset mean **83.43%**; 85% target not met.
 
 The frozen pre-training protocol, complete 16-block trajectories, final selection and raw count verification are in the linked report. This continuation uses genuine SST training labels plus IMDb replay, and therefore supersedes the earlier zero-shot SST transfer interpretation for its new weights.
+
+## Follow-up: December 29, 2026 UTC — frozen classical-teacher comparison
+
+The original negation-aware n-gram teacher was scored without retraining on the same official tests as the joint Transformer. Its IMDb result reproduced exactly at 22,993/25,000 (91.9720%). SST scored 1,439/1,821 (79.0225%), just one more correct answer than the student. The teacher’s equal-dataset mean is 85.4973%, compared with the student’s 83.4258%. The student improved on its parent Transformer, but has not beaten the classical teacher. [Protocol, full metrics and verification](../../experiments/classical_teacher_joint_evaluation_v1/README.md).

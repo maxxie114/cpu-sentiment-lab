@@ -80,3 +80,7 @@ New full-review distilled Transformer: **74.5195% (1,357/1,821)** on the reused 
 ## December 29, 2026 UTC: joint SST/IMDb adaptation
 
 **Joint SST/IMDb adaptation:** [Matched SFT vs SFT + DPO](../experiments/joint_sft_dpo_v1/README.md): selected joint_sft_dpo scores **87.88% IMDb**, **78.97% SST**, equal-dataset mean **83.43%**; 85% target not met.
+
+## December 29, 2026 UTC: classical teacher comparison
+
+Frozen classical teacher: **91.9720% IMDb / 79.0225% SST / 85.4973% equal-dataset mean**. Joint Transformer: **87.8840% / 78.9676% / 83.4258%**. The teacher exceeds 85%; the student has not beaten it. [Verified comparison](../experiments/classical_teacher_joint_evaluation_v1/README.md).

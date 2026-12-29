@@ -1,0 +1,16 @@
+{
+  "imdb": {
+    "independently_recounted": true,
+    "n": 25000,
+    "sha256": "59bd87a9bccf6750385b9bf972b742141a27760304ebeab8342dd148f8adcf7c",
+    "student_correct": 21971,
+    "teacher_correct": 22993
+  },
+  "sst": {
+    "independently_recounted": true,
+    "n": 1821,
+    "sha256": "fd83e225c0acc967f93d6acfda5d4b66c17b7549a0058e2a768d74a94ba8d180",
+    "student_correct": 1438,
+    "teacher_correct": 1439
+  }
+}

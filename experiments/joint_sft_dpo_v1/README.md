@@ -67,3 +67,7 @@ python experiments/joint_sft_dpo_v1/run.py \
   --imdb-test /path/to/test-00000-of-00001.parquet --device cuda
 python experiments/joint_sft_dpo_v1/report.py --work /path/to/new-output
 ```
+
+## Frozen classical-teacher comparison
+
+The teacher scores **91.9720% IMDb and 79.0225% SST**, averaging **85.4973%**, versus this student’s **83.4258%**. SST differs by only one correct answer; most of the gap is on IMDb. [Full evaluation and verification](../classical_teacher_joint_evaluation_v1/README.md).

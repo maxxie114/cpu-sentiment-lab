@@ -10,6 +10,8 @@
 
 **Joint SST/IMDb adaptation:** [Matched SFT vs SFT + DPO](experiments/joint_sft_dpo_v1/README.md): selected joint_sft_dpo scores **87.88% IMDb**, **78.97% SST**, equal-dataset mean **83.43%**; 85% target not met.
 
+**Classical-teacher comparison:** [Frozen teacher vs joint Transformer](experiments/classical_teacher_joint_evaluation_v1/README.md): teacher **91.97% IMDb / 79.02% SST**, average **85.50%**, versus student **83.43%**. The student has not beaten the teacher.
+
 **Detailed research history:** [Read the chronological report](docs/research/CHRONOLOGICAL_RESEARCH_INDEX.md) · [Complete Markdown book](docs/research/CHRONOLOGICAL_RESEARCH_REPORT.md). Methods, results, failed experiments, corrections, costs and a timestamped 74-milestone timeline.
 
 A reproducible NLP portfolio project exploring how small Transformers learn sentiment on a CPU. It compares training from scratch, pretrained fine-tuning, reward-based fine-tuning, and knowledge distillation against a TF-IDF baseline, with published checkpoints, matched controls, and complete experiment logs.
