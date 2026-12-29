@@ -1,5 +1,7 @@
 # Final research archive — December 27, 2026
 
+> Historical document. See [the December 29 final conclusion](FINAL_RESULTS.md) for the accepted dual-dataset model and subsequent local experiments. Original results below are preserved.
+
 Research was stopped at the owner's request. No further training or evaluation was performed for this archive.
 
 ## Latest completed run
