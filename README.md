@@ -6,6 +6,8 @@
 
 **Full-review distillation:** [Jetson experiment and weights](experiments/full_review_distillation_v2/README.md): distilled 88.14%, matched gold replay 86.61% on the reused IMDb official test; all review tokens retained.
 
+**SST transfer of the new IMDb-trained model:** [Evaluation and evidence](experiments/full_review_sst_transfer_v1/README.md): distilled **74.52%** vs matched control **65.18%** on the reused official SST test; below the earlier SST model’s 82.76%.
+
 **Detailed research history:** [Read the chronological report](docs/research/CHRONOLOGICAL_RESEARCH_INDEX.md) · [Complete Markdown book](docs/research/CHRONOLOGICAL_RESEARCH_REPORT.md). Methods, results, failed experiments, corrections, costs and a timestamped 74-milestone timeline.
 
 A reproducible NLP portfolio project exploring how small Transformers learn sentiment on a CPU. It compares training from scratch, pretrained fine-tuning, reward-based fine-tuning, and knowledge distillation against a TF-IDF baseline, with published checkpoints, matched controls, and complete experiment logs.

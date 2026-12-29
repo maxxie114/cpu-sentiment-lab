@@ -72,3 +72,7 @@ No rows were removed for duplication; original membership was preserved. This do
 The selected model labeled the direct-praise probe and the ultimately positive negation probe negative. It also labeled the neutral schedule sentence negative with a high score. Neutral and mixed probes have no defensible binary gold label; high softmax scores are not evidence of reliable confidence. An ID-only held-out error sample is in `metrics.json`.
 
 Machine-readable records: `experiments.json`, `frozen.json`, `metrics.json`, `duplicate-audit.json`, and `status.json`.
+
+## December 29, 2026 UTC: frozen IMDb-to-SST transfer
+
+New full-review distilled Transformer: **74.5195% (1,357/1,821)** on the reused official SST binary test; matched gold-replay control **65.1840% (1,187/1,821)**. On the separate 6,047 SST training-root comparison corpus: **74.4336%** vs **66.7438%**. No retraining or SST checkpoint selection. [Protocol, results, and weight links](../experiments/full_review_sst_transfer_v1/README.md).

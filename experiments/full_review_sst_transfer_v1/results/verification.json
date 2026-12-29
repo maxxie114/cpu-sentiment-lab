@@ -1,0 +1,22 @@
+{
+  "sst_official_test_reused/distilled": {
+    "correct": 1357,
+    "n": 1821,
+    "verified": true
+  },
+  "sst_official_test_reused/gold_replay": {
+    "correct": 1187,
+    "n": 1821,
+    "verified": true
+  },
+  "sst_training_roots_comparison/distilled": {
+    "correct": 4501,
+    "n": 6047,
+    "verified": true
+  },
+  "sst_training_roots_comparison/gold_replay": {
+    "correct": 4036,
+    "n": 6047,
+    "verified": true
+  }
+}

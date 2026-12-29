@@ -1,0 +1,72 @@
+{
+  "arch": {
+    "chunk_layers": 2,
+    "chunk_size": 128,
+    "dropout": 0.1,
+    "embedding": 64,
+    "heads": 4,
+    "position_scale": 0.05,
+    "vocab_size": 30522,
+    "width": 96
+  },
+  "cases_sha256": "2eace1cbf726cdd8b155063fae6844ae91e3c0ffc06310ee398e20ffe820a444",
+  "chunk_budget": 64,
+  "created_utc": "2026-12-29T01:17:10.454338+00:00",
+  "datasets": {
+    "sst_official_test_reused": {
+      "n": 1821,
+      "ordered_rows_sha256": "83c8c7b0bcc79cf19a968a5b91ad9656bbe1f0fb057c36c84f539d2c1621460f"
+    },
+    "sst_training_roots_comparison": {
+      "n": 6047,
+      "ordered_rows_sha256": "2654582b935aad151a55a9417b062e8a6fdc29245f04a9ef3768624ae0efdc71"
+    }
+  },
+  "device": "cuda",
+  "evaluator_sha256": "289e95394582fcbe127361fa71cac37e623c562f645284c6716825afac8d2254",
+  "model_source_sha256": "d54a50a9c2bad11768954bf879f0d16f1ab84ec7bbdcdd95cbc5336b2548d22c",
+  "nomination": {
+    "models": {
+      "distilled": {
+        "best": {
+          "epoch": 6,
+          "epoch_seconds": 346.34331783652306,
+          "partial_train_loss": 0.2029804536797871,
+          "pool": 48870,
+          "step": 12969,
+          "validation": {
+            "accuracy": 0.8947368421052632,
+            "correct": 2754,
+            "loss": 0.2644096647914234,
+            "n": 3078
+          },
+          "weights_sha256": "508c85d4035f8c98458638aa6e73f91bf9e9e20d8efce30582c60951b0aa73a6"
+        },
+        "file": "runs/distilled/epoch-6.safetensors"
+      },
+      "gold_replay": {
+        "best": {
+          "epoch": 1,
+          "epoch_seconds": 131.11319341138005,
+          "partial_train_loss": 0.4496676029809179,
+          "pool": 5000,
+          "step": 1242,
+          "validation": {
+            "accuracy": 0.8862897985705003,
+            "correct": 2728,
+            "loss": 0.28609944115545366,
+            "n": 3078
+          },
+          "weights_sha256": "e2ed5c4c95906464675504cd2ae7f77759d98e64445d44a50782ca9bee854e25"
+        },
+        "file": "runs/gold_replay/epoch-1.safetensors"
+      }
+    },
+    "selected_before_test": true,
+    "training_freeze_sha256": "c0e2a2b726a9508e6f6f5e1328a83366cb94337b1f4e31e445c23d7183cf82f2"
+  },
+  "precision": "float32",
+  "threshold": "logit > 0; ties negative",
+  "truncation": false,
+  "vocab_sha256": "07eced375cec144d27c900241f3e339478dec958f92fddbc551f295c992038a3"
+}

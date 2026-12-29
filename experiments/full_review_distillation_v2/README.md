@@ -60,3 +60,7 @@ This is one seed and a fixed progressive curriculum. The teacher and earlier pro
 ## Amendment history
 
 The original v1 run stalled near chance and was stopped without official test scoring. This v2 changes only positional amplitude to 0.05, selected through a training-only diagnostic. The original dataset and exact minibatch/update plans are unchanged. Both versions and the diagnostic results are preserved. [Stalled v1](../full_review_distillation_v1/README.md).
+
+## SST transfer follow-up
+
+The frozen distilled checkpoint scored **74.52% (1,357/1,821)** on the reused official SST test; control **65.18%**. [Full transfer results and evidence](../full_review_sst_transfer_v1/README.md). These are separate from the IMDb scores above.
