@@ -1,0 +1,152 @@
+{
+  "imitation/500/imdb": {
+    "correct": 2865,
+    "n": 3078,
+    "sha256": "08ecc81d62da5febb4cd12a7466129de25da4933c40d2aaff35e31fa4b888927"
+  },
+  "imitation/500/sst": {
+    "correct": 695,
+    "n": 872,
+    "sha256": "b941ab84392bd2c91018e8966230d1b5af917e9ce425e45e1c671681643b0fab"
+  },
+  "imitation/1000/imdb": {
+    "correct": 2862,
+    "n": 3078,
+    "sha256": "cf006ff96d598dfab6a801edadc42be608516b1beaa49df09c0efc5e9dd75650"
+  },
+  "imitation/1000/sst": {
+    "correct": 694,
+    "n": 872,
+    "sha256": "3771c47e8aab620e553ce4c494c089fb5464610f5000b190e18ceff51115a104"
+  },
+  "imitation/1500/imdb": {
+    "correct": 2864,
+    "n": 3078,
+    "sha256": "3b7e7f7df70b752aceefa5e41c23bbb163335927f5ba1fe733e6e0d6fc261f30"
+  },
+  "imitation/1500/sst": {
+    "correct": 695,
+    "n": 872,
+    "sha256": "87f2312b07aaf2881fd78a6d4c88181e82b2d2d539c1075b981590683f5a075e"
+  },
+  "imitation/2000/imdb": {
+    "correct": 2865,
+    "n": 3078,
+    "sha256": "30c58f898342481127bbee548ec5454519b5bec99fc09db2b82462ce95e26c32"
+  },
+  "imitation/2000/sst": {
+    "correct": 698,
+    "n": 872,
+    "sha256": "9ce801335b7a35f31332dd6243a99e427df87ff5c08ee806ee2b507642b51de7"
+  },
+  "imitation/2500/imdb": {
+    "correct": 2867,
+    "n": 3078,
+    "sha256": "0eb7740adac9179b411c93d29361fbb56885be80571c9a9c4e19b1242ee846bf"
+  },
+  "imitation/2500/sst": {
+    "correct": 697,
+    "n": 872,
+    "sha256": "e47eac56a591d122a2156b3db78f3ce15adf50370cba17df0cb18be2a64796d0"
+  },
+  "imitation/3000/imdb": {
+    "correct": 2866,
+    "n": 3078,
+    "sha256": "8b01d51d41cd862d34cb02a21493246026e4a9b0f5b41faa22b0b88e0dc360f6"
+  },
+  "imitation/3000/sst": {
+    "correct": 694,
+    "n": 872,
+    "sha256": "d89337b36558322c8fc3b8f878c1d3b7a7046ef589e0385effa85ed49c543fde"
+  },
+  "imitation/3500/imdb": {
+    "correct": 2868,
+    "n": 3078,
+    "sha256": "b8af5776a6f002af4d3adcbf349f81314490d4cedc3907e00d365100dd3bc245"
+  },
+  "imitation/3500/sst": {
+    "correct": 693,
+    "n": 872,
+    "sha256": "fdc8cf330ca64b96d2d2a9fa3848d2880da4feb026ae70c57f1fea1c2a10e6ea"
+  },
+  "imitation/4000/imdb": {
+    "correct": 2870,
+    "n": 3078,
+    "sha256": "2c2e298a0bbbb8defed6ff90de6b37852cd25c081cd63ca5ba95c63e1118e2cd"
+  },
+  "imitation/4000/sst": {
+    "correct": 692,
+    "n": 872,
+    "sha256": "e127295ede6b4d5d676ac99b750017ec49b03605fcb49c9ee1aee2e351881cf7"
+  },
+  "refine-0.25/500/imdb": {
+    "correct": 2864,
+    "n": 3078,
+    "sha256": "8e1980c8e72415c16f3f6562990456c2fbbb7641af6dbe4e2916db51d882cdac"
+  },
+  "refine-0.25/500/sst": {
+    "correct": 704,
+    "n": 872,
+    "sha256": "e4013c484fe6a844e40e62fafe6940466e25f20b3904bfda02fede4be1c842b2"
+  },
+  "refine-0.25/1000/imdb": {
+    "correct": 2869,
+    "n": 3078,
+    "sha256": "581219c81252eb3628807b3bfe803e4b60849a878e88a43abd4cef25196c1f8b"
+  },
+  "refine-0.25/1000/sst": {
+    "correct": 706,
+    "n": 872,
+    "sha256": "671bec096a16445b286b6e58d75f151b42f1c5c63cca2ae97d704f34a317dfd2"
+  },
+  "refine-0.25/1500/imdb": {
+    "correct": 2866,
+    "n": 3078,
+    "sha256": "5a111512d8a42b6231084427e35f7ab8825c6c1cf782953dd9e38838ef16e8ac"
+  },
+  "refine-0.25/1500/sst": {
+    "correct": 706,
+    "n": 872,
+    "sha256": "a116916205d7a91c18b49003ddda27dd5f1d3c321f8ab731aa23d9527c04a032"
+  },
+  "refine-1.0/500/imdb": {
+    "correct": 2868,
+    "n": 3078,
+    "sha256": "84a29df8f7e31a392cfe0ca9f656c5dbff907c0562bb87a7174e9ca703f582f2"
+  },
+  "refine-1.0/500/sst": {
+    "correct": 700,
+    "n": 872,
+    "sha256": "7426d59d19ba28baaded7e71137b4d71a57441c02a4d988fbcbbad7e8be8a7c9"
+  },
+  "refine-1.0/1000/imdb": {
+    "correct": 2871,
+    "n": 3078,
+    "sha256": "88a41b8dd460dc1a56538f09ad88e8402d88f567d74b0d6797bca8f24564f62a"
+  },
+  "refine-1.0/1000/sst": {
+    "correct": 701,
+    "n": 872,
+    "sha256": "93a7b335ba0e79537bba245f00dacb5603abc0a5b306994803065fa2d8123dc2"
+  },
+  "refine-1.0/1500/imdb": {
+    "correct": 2867,
+    "n": 3078,
+    "sha256": "c7c5a9d7068e9a116b15adfb10babd3db60181adb5e8dd3f2b8abe9aa915652b"
+  },
+  "refine-1.0/1500/sst": {
+    "correct": 702,
+    "n": 872,
+    "sha256": "9ae573c7dc684a74b86da5ce4fa1a890f7285432fb46e92820680c9168f787e4"
+  },
+  "test/imdb": {
+    "correct": 22990,
+    "n": 25000,
+    "sha256": "244456a1b37bb39cd7f03aa37134933fa42659e33d7024f32a627e4eb8b5b1a6"
+  },
+  "test/sst": {
+    "correct": 1455,
+    "n": 1821,
+    "sha256": "ded0229e16992e1d6d68db2b528b9abee7885d2c3425d5f64eb2bff9523c75b4"
+  }
+}

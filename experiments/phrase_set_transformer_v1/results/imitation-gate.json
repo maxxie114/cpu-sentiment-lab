@@ -1,0 +1,45 @@
+{
+  "passed": true,
+  "selected": {
+    "arm": "imitation",
+    "aux_file": "/home/maxxie114/hijenny/local-archives/hyperagent-cpu-sentiment/phrase-set-transformer-v1/checkpoints/imitation-4000-aux.safetensors",
+    "file": "/home/maxxie114/hijenny/local-archives/hyperagent-cpu-sentiment/phrase-set-transformer-v1/checkpoints/imitation-4000.safetensors",
+    "seconds": 709.197590013966,
+    "step": 4000,
+    "validation": {
+      "imdb": {
+        "accuracy": 0.9324236517218973,
+        "agreement": 0.9951267056530214,
+        "correct": 2870,
+        "loss": 0.1957805349645068,
+        "margin_mse": 0.015040479980619711,
+        "n": 3078
+      },
+      "mean_accuracy": 0.8630008166866368,
+      "mean_loss": 0.32048654457357595,
+      "mean_mse": 0.015701751634090908,
+      "minimum_agreement": 0.9873853211009175,
+      "sst": {
+        "accuracy": 0.7935779816513762,
+        "agreement": 0.9873853211009175,
+        "correct": 692,
+        "loss": 0.4451925541826451,
+        "margin_mse": 0.016363023287562107,
+        "n": 872
+      }
+    },
+    "weights_sha256": "f3e945c3f2555d1da75b48d741bd90afcc5452c8e41a08faf901535b8c127611"
+  },
+  "teacher_validation": {
+    "imdb": {
+      "accuracy": 0.9301494476933073,
+      "correct": 2863,
+      "n": 3078
+    },
+    "sst": {
+      "accuracy": 0.7947247706422018,
+      "correct": 693,
+      "n": 872
+    }
+  }
+}

@@ -84,3 +84,7 @@ New full-review distilled Transformer: **74.5195% (1,357/1,821)** on the reused 
 ## December 29, 2026 UTC: classical teacher comparison
 
 Frozen classical teacher: **91.9720% IMDb / 79.0225% SST / 85.4973% equal-dataset mean**. Joint Transformer: **87.8840% / 78.9676% / 83.4258%**. The teacher exceeds 85%; the student has not beaten it. [Verified comparison](../experiments/classical_teacher_joint_evaluation_v1/README.md).
+
+## December 29, 2026 UTC: phrase Transformer
+
+**Phrase Transformer:** [Full results](../experiments/phrase_set_transformer_v1/README.md): 91.96% IMDb, 79.90% SST; does not beat both teacher thresholds.

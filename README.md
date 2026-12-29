@@ -12,6 +12,8 @@
 
 **Classical-teacher comparison:** [Frozen teacher vs joint Transformer](experiments/classical_teacher_joint_evaluation_v1/README.md): teacher **91.97% IMDb / 79.02% SST**, average **85.50%**, versus student **83.43%**. The student has not beaten the teacher.
 
+**Phrase Transformer:** [Full results](experiments/phrase_set_transformer_v1/README.md): 91.96% IMDb, 79.90% SST; does not beat both teacher thresholds.
+
 **Detailed research history:** [Read the chronological report](docs/research/CHRONOLOGICAL_RESEARCH_INDEX.md) · [Complete Markdown book](docs/research/CHRONOLOGICAL_RESEARCH_REPORT.md). Methods, results, failed experiments, corrections, costs and a timestamped 74-milestone timeline.
 
 A reproducible NLP portfolio project exploring how small Transformers learn sentiment on a CPU. It compares training from scratch, pretrained fine-tuning, reward-based fine-tuning, and knowledge distillation against a TF-IDF baseline, with published checkpoints, matched controls, and complete experiment logs.

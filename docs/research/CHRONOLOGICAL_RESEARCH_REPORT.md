@@ -4543,3 +4543,9 @@ The frozen pre-training protocol, complete 16-block trajectories, final selectio
 ## Follow-up: December 29, 2026 UTC — frozen classical-teacher comparison
 
 The original negation-aware n-gram teacher was scored without retraining on the same official tests as the joint Transformer. Its IMDb result reproduced exactly at 22,993/25,000 (91.9720%). SST scored 1,439/1,821 (79.0225%), just one more correct answer than the student. The teacher’s equal-dataset mean is 85.4973%, compared with the student’s 83.4258%. The student improved on its parent Transformer, but has not beaten the classical teacher. [Protocol, full metrics and verification](../../experiments/classical_teacher_joint_evaluation_v1/README.md).
+
+## Follow-up: December 29, 2026 UTC — standalone phrase Transformer
+
+**Phrase Transformer:** [Full results](../../experiments/phrase_set_transformer_v1/README.md): 91.96% IMDb, 79.90% SST; does not beat both teacher thresholds.
+
+The strict objective is improvement on both IMDb and SST over the classical teacher. The linked report retains the complete imitation and supervised-refinement histories, stopping decisions and verification. It is a phrase-token Set Transformer with training-only teacher explanations and no classical model at inference.

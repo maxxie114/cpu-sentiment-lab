@@ -1,0 +1,57 @@
+{
+  "arch": {
+    "dropout": 0.0,
+    "embedding": 32,
+    "heads": 4,
+    "layers": 2,
+    "queries": 8,
+    "vocab_size": 180002,
+    "width": 64
+  },
+  "config": {
+    "aux_batch": 512,
+    "aux_weight": 0.02,
+    "distill_steps": 4000,
+    "dropout": 0.0,
+    "embedding": 32,
+    "eval_every": 500,
+    "heads": 4,
+    "layers": 2,
+    "learning_rate": 0.0008,
+    "logical_batch": {
+      "imdb_gold": 16,
+      "imdb_pool": 16,
+      "sst_phrases": 16,
+      "sst_roots": 16
+    },
+    "queries": 8,
+    "refine_learning_rate": 0.0001,
+    "refine_steps": 1500,
+    "refine_weights": [
+      0.25,
+      1.0
+    ],
+    "seed": 20261231,
+    "token_budget": 16384,
+    "wall_hours": 2,
+    "warm_batch": 2048,
+    "warm_lr": 0.02,
+    "warm_steps": 2000,
+    "width": 64
+  },
+  "created_utc": "2026-12-29T02:50:44Z",
+  "data_ready_sha256": "4af9047468a4e125aed05ab20824da26dfe913cc506f4f6690cdb6ddb385c8a7",
+  "seed": 20261231,
+  "sources": {
+    "PLAN.md": "a8cde5d803224699ee62cc24e022e5f9e3e005b212bbf0b88969b0c91eb487bf",
+    "config.json": "762c7f5feab0145977702adf114ee523aa00eadf384d51fab8008f843a0fdd77",
+    "finalize.py": "25b7f6a6afa1f05a5ea1cdbf1a75225a39fa4a709f27e9782b15d0036299b79d",
+    "model.py": "4d42ede0064702e16ef7aadfda7bf2ac7a447b3b5a54beb6c2a44865f6e8754c",
+    "predict.py": "3bc4b158c4878998c71350d9d4ee7ea9f93ad7f21a8b8fbe84d79e3bbe524987",
+    "prepare.py": "1875c69919ebccebd4939c97a030b81c9f22700f87ff946a7c53fc13ca930db4",
+    "test_model.py": "969ac55abe1b0ef2cdbfb2bb8390bb66141054bbda21d510de69184d5eed0a72",
+    "tokenizer.py": "20c2459d93d4294b9a2a969604045b4cdec8cb1bd539622bfa1617eb154e3ecc",
+    "train.py": "82adb5045e740f40aa0999f8a5ba4f09802e5997692ff478bfd2199404431c9f"
+  },
+  "test_labels_loaded": false
+}

@@ -1,0 +1,26 @@
+{
+  "strong_late/imdb": {
+    "n": 3078,
+    "correct": 2869
+  },
+  "strong_late/sst": {
+    "n": 872,
+    "correct": 701
+  },
+  "strong_all/imdb": {
+    "n": 3078,
+    "correct": 2869
+  },
+  "strong_all/sst": {
+    "n": 872,
+    "correct": 701
+  },
+  "all_refinement/imdb": {
+    "n": 3078,
+    "correct": 2866
+  },
+  "all_refinement/sst": {
+    "n": 872,
+    "correct": 702
+  }
+}

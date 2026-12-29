@@ -1,0 +1,98 @@
+{
+  "arch": {
+    "dropout": 0.0,
+    "embedding": 32,
+    "heads": 4,
+    "layers": 2,
+    "queries": 8,
+    "vocab_size": 180002,
+    "width": 64
+  },
+  "created_utc": "2026-12-29T03:16:00Z",
+  "files": {
+    "0.25/1000": {
+      "file": "/home/maxxie114/hijenny/local-archives/hyperagent-cpu-sentiment/phrase-set-transformer-v1/checkpoints/refine-0.25-1000.safetensors",
+      "sha256": "07fe531d1929be51c1c2be6c7bd3a15aa0f8a14a682146bc6783499b0fc85a02"
+    },
+    "0.25/1500": {
+      "file": "/home/maxxie114/hijenny/local-archives/hyperagent-cpu-sentiment/phrase-set-transformer-v1/checkpoints/refine-0.25-1500.safetensors",
+      "sha256": "6a2e81fada75536b259b0ce45bd8acf97e0ba35e583a00792d5d9db5ae3c6c3d"
+    },
+    "0.25/500": {
+      "file": "/home/maxxie114/hijenny/local-archives/hyperagent-cpu-sentiment/phrase-set-transformer-v1/checkpoints/refine-0.25-500.safetensors",
+      "sha256": "e36f5f5ddd2eb9ef0021d4962cbf7329ec395f2df2969cc0d9612e411472a292"
+    },
+    "1.0/1000": {
+      "file": "/home/maxxie114/hijenny/local-archives/hyperagent-cpu-sentiment/phrase-set-transformer-v1/checkpoints/refine-1.0-1000.safetensors",
+      "sha256": "9e18e8e264775b777da22dbcf705dd356d87e3e98fd0c66adefb76b72fc77b1e"
+    },
+    "1.0/1500": {
+      "file": "/home/maxxie114/hijenny/local-archives/hyperagent-cpu-sentiment/phrase-set-transformer-v1/checkpoints/refine-1.0-1500.safetensors",
+      "sha256": "c53a246a1e8e09e888efd6bc876cba8311705a65cdeee67b3505b556350a9edd"
+    },
+    "1.0/500": {
+      "file": "/home/maxxie114/hijenny/local-archives/hyperagent-cpu-sentiment/phrase-set-transformer-v1/checkpoints/refine-1.0-500.safetensors",
+      "sha256": "363c08484312fc25eed2c11f211c2b38d59b8bcc9e2f6cd7a75cdd9b7cbb120b"
+    }
+  },
+  "minimum_correct": {
+    "imdb": 2873,
+    "sst": 702
+  },
+  "official_tests_accessed": false,
+  "parent_freeze_sha256": "b430a4a0eea92c61960008ed355a403091a1cd99634397eb77ed5e1f2114459e",
+  "plan_sha256": "615809b380c5b81ad9bd4507e09e23f7b47cdadb01c8bfce5351df63851a6a92",
+  "recipes": {
+    "all_refinement": [
+      [
+        "0.25",
+        500
+      ],
+      [
+        "0.25",
+        1000
+      ],
+      [
+        "0.25",
+        1500
+      ],
+      [
+        "1.0",
+        500
+      ],
+      [
+        "1.0",
+        1000
+      ],
+      [
+        "1.0",
+        1500
+      ]
+    ],
+    "strong_all": [
+      [
+        "1.0",
+        500
+      ],
+      [
+        "1.0",
+        1000
+      ],
+      [
+        "1.0",
+        1500
+      ]
+    ],
+    "strong_late": [
+      [
+        "1.0",
+        1000
+      ],
+      [
+        "1.0",
+        1500
+      ]
+    ]
+  },
+  "source_sha256": "3a080c9e440ee51506ba836e9871f6cca8f0152eb93b8e45137f3a9a7976b057"
+}
