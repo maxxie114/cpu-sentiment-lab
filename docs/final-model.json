@@ -1,0 +1,26 @@
+{
+  "status": "concluded_at_owner_request",
+  "concluded_utc_date": "2026-12-29",
+  "accepted_model": "phrase_set_transformer_v1/refine-1.0-1000",
+  "weights_sha256": "9e18e8e264775b777da22dbcf705dd356d87e3e98fd0c66adefb76b72fc77b1e",
+  "parameter_count": 5887937,
+  "teacher_required_at_inference": false,
+  "new_training_or_test_evaluation_for_closeout": false,
+  "release_tag": "final-2026-12-29",
+  "imdb": {
+    "correct": 22990,
+    "n": 25000,
+    "accuracy": 0.9196
+  },
+  "sst": {
+    "correct": 1455,
+    "n": 1821,
+    "accuracy": 0.7990115321252059
+  },
+  "teacher": {
+    "imdb_correct": 22993,
+    "sst_correct": 1439
+  },
+  "strict_both_dataset_teacher_win": false,
+  "acceptance": "Owner accepted practically comparable measured performance; no claim of a global optimum or statistical equivalence."
+}

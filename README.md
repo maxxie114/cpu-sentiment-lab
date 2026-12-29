@@ -1,5 +1,9 @@
 # Sentiment Transformer Experiment
 
+**Experiment concluded.** The accepted standalone Transformer scores **91.960% IMDb / 79.901% SST**, practically matching the classical teacher (91.972% / 79.023%). The owner accepted this result; the stricter both-dataset win was not achieved. No further training is scheduled.
+
+[**Final results and last iterations**](docs/FINAL_RESULTS.md) · [**Download final model**](https://github.com/maxxie114/sentiment-transformer-experiment/releases/tag/final-2026-12-29) · [Final model identity](docs/final-model.json)
+
 **Original Hyperagent research archived December 27, 2026; local Jetson follow-ups are recorded below.** [Final code and checkpoint inventory](docs/ARCHIVE.md) · [30 archived Transformer weights](https://github.com/maxxie114/sentiment-transformer-experiment/releases/tag/archive-2026-12-27) · [Final 30-model evaluation](experiments/final_archive_evaluation_v1/README.md). Hyperagent training remains stopped; v0.5.0 remains the recommended SST checkpoint.
 
 **IMDb transfer follow-up:** [All 30 SST models evaluated](experiments/imdb_archive_transfer_v1/README.md): aligned mean 69.13%, supervised mean 67.68%, using the native first-64-token window. These are distinct from the IMDb-trained full-review baseline.
@@ -20,7 +24,7 @@
 
 **Detailed research history:** [Read the chronological report](docs/research/CHRONOLOGICAL_RESEARCH_INDEX.md) · [Complete Markdown book](docs/research/CHRONOLOGICAL_RESEARCH_REPORT.md). Methods, results, failed experiments, corrections, costs and a timestamped 74-milestone timeline.
 
-A reproducible NLP portfolio project exploring how small Transformers learn sentiment on a CPU. It compares training from scratch, pretrained fine-tuning, reward-based fine-tuning, and knowledge distillation against a TF-IDF baseline, with published checkpoints, matched controls, and complete experiment logs.
+A reproducible, CPU-first NLP portfolio project exploring how small Transformers learn sentiment, with later local Jetson GPU follow-ups. It compares training from scratch, pretrained fine-tuning, reward-based fine-tuning, and knowledge distillation against a TF-IDF baseline, with published checkpoints, matched controls, and complete experiment logs.
 
 The offline chat CLI classifies English movie-review sentences as positive or negative; it is a sentiment classifier, not a generative assistant.
 

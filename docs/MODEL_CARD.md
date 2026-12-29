@@ -1,5 +1,7 @@
 # Model card: two CPU Transformer classifiers
 
+> Historical document. See [the December 29 final conclusion](FINAL_RESULTS.md) for the accepted dual-dataset model and subsequent local experiments. Original results below are preserved.
+
 **Intended use:** reproducible, small-model research and an offline demo for English film-review sentiment. Input is one string, output is a forced binary label and an uncalibrated winning softmax score. No intermediate neutral class and no text generation. Not appropriate for decisions about people, moderation, high-stakes routing, confidence-based automation, production SLAs, or multilingual interpretation.
 
 **Training provenance:** The scratch model learns the vocabulary, positional embeddings and all encoder/classifier weights from the SST training split in this environment. The BERT classifier starts from [Google's general-language `bert_uncased_L-2_H-128_A-2`](https://huggingface.co/google/bert_uncased_L-2_H-128_A-2) at revision `30b0a37ccaaa32f332884b96992754e246e48c5f`; the pretrained BERT encoder and pooler were loaded and the binary classifier initialized locally. Its original language pretraining is upstream work and is not part of the CPU experiment. This source is not a sentiment checkpoint. The experiment logs record missing and unused upstream keys. Both BERT encoder and classifier weights were updated here. Exact pinned source hashes are in `reports/pretrained-sha256.txt`.
