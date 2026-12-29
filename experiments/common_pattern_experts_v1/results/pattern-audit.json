@@ -1,0 +1,25 @@
+{
+  "ambiguous_rows": {
+    "heldout": 0,
+    "train": 12
+  },
+  "ambiguous_token_classes": 6,
+  "generated": {
+    "heldout": 2000,
+    "train": 10000
+  },
+  "hashes": {
+    "heldout": "9ceecaa91dda05acc79ffbf356a0f902ad50ad4a25f767fc621aaed0b888aab8",
+    "train": "b82807ad6e0b8da1662eab5214c67b2f881ddacd8bd9c5f179febf73202562ba"
+  },
+  "removed": {
+    "heldout": 0,
+    "train": 57
+  },
+  "retained": {
+    "heldout": 2000,
+    "train": 9943
+  },
+  "test_data_used": false,
+  "weak_labels": true
+}

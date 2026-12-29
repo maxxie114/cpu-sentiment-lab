@@ -46,10 +46,13 @@ def main():
         f"Removed {audit['ambiguous_token_classes']} contradictory token-equivalence classes "
         f"({audit['ambiguous_rows']['train']} train and {audit['ambiguous_rows']['heldout']} diagnostic rows), plus duplicates. "
         'Both sides were excluded rather than assigning arbitrary labels to identical '
-        'model inputs. This label-aware synthetic filtering can make the retained '
-        'diagnostic easier; its scores are not independent evidence of real-world '
+        'model inputs. Train and diagnostic exclusions are reported separately; '
+        'synthetic scores are not independent evidence of real-world '
         'generalization. The fixed tokenizer loses order beyond trigrams and drops '
         'unknown phrases. Experts cannot recover information discarded at tokenization.', '',
+        '`test_data_used: false` in the generator audit refers to the official '
+        'IMDb/SST tests. Synthetic labels were available during the token-ambiguity '
+        'audit; these are authored diagnostics, not a secret or independent test set.', '',
         'Templates and lexicons are authored, combinatorial and weakly labelled. '
         'They are not thousands of independent human judgments. Explicit final '
         'evaluations can create lexical shortcuts. Held-out templates share semantic '
@@ -78,8 +81,19 @@ def main():
         v = row['validation']; d = row['pattern_diagnostic']
         lines.append(f"| {row['name']} | {v['imdb']['correct']} | {v['sst']['correct']} | {d['accuracy']:.2%} ({d['correct']}/{d['n']}) | {row['passes_gate']} |")
     lines += ['', 'Synthetic family and neutral-context-length slices are preserved in '
-        '`results/results.json`. All five candidates were fixed before their development '
-        'scores were observed; there was no within-arm endpoint selection.', '']
+        '`results/results.json`. Candidate recipes and averaging were fixed before '
+        'training. The compression teacher was chosen by the prespecified development '
+        'rule; there was no within-arm endpoint selection.', '']
+    lines += ['## Pattern-family and length diagnostics', '',
+        '| Slice | Parent | Control | Patterns | Experts | Combined | Compressed |',
+        '|---|---:|---:|---:|---:|---:|---:|']
+    for kind in ('family','neutral_sentences'):
+        for key, metric in baseline['slices'][kind].items():
+            values = [metric] + [row['pattern_diagnostic']['slices'][kind][key] for row in rows]
+            label = key if kind == 'family' else key+' neutral sentences'
+            lines.append('| '+label+' | '+' | '.join(f"{m['correct']/m['n']:.2%}" for m in values)+' |')
+    lines += ['', 'Longer synthetic inputs are produced by neutral context padding; '
+        'they are not substitutes for naturally written long reviews.', '']
     routing = read(w/'routing-audit.json')
     lines += ['## Did the heads specialize?', '',
         'The following post-training development diagnostic did not select or change '
@@ -90,7 +104,12 @@ def main():
     for name, domains in routing['results'].items():
         for domain, m in domains.items():
             lines.append(f"| {name} / {domain} | {m['expert_correct'][0]} | {m['expert_correct'][1]} | {m['mixture_correct']} | {m['mean_gate'][0]:.3f} / {m['mean_gate'][1]:.3f} |")
-    lines += ['', '## Official-test status', '']
+    lines += ['', 'Routing favored the intended heads, but their predictions agreed '
+        'on 99.3–99.9% of examples across these slices. They developed little '
+        'complementary behavior. This small shared-backbone trial does not rule out '
+        'independently trained experts. The 12 contradictory training rows demonstrate '
+        'some lost distinctions, but do not establish that tokenization explains '
+        'most remaining errors.', '', '## Official-test status', '']
     if (w/'test-results.json').exists():
         test = read(w/'test-results.json'); nominee = read(w/'nomination.json')['selected']
         lines += [f"Only validation-nominated **{nominee['name']}** was official-test scored.", '',
@@ -108,7 +127,10 @@ def main():
             'These follow-ups have not established an improvement on both real datasets.']
     lines += ['', '## Artifacts and limitations', '',
         'All 15 endpoint checkpoints and five averaged candidates are retained. '
-        'The study uses one seed, reused development data and inherited teacher '
+        'Arms match initialization, real-data replay and update counts, not total '
+        'compute or parameter count. The specialist auxiliary losses are part of '
+        'the intervention, so this does not isolate architecture from every loss '
+        'change. The study uses one seed, reused development data and inherited teacher '
         'vocabulary/supervision. Synthetic gains alone are insufficient to promote '
         'a model. Existing released checkpoints remain available.', '',
         '[Frozen plan](PLAN.md) · [Full metrics](results/results.json) · '
@@ -130,8 +152,9 @@ def main():
     shutil.copy2(source/'tokenizer.py',support/'tokenizer.py')
     shutil.copy2(a.parent/'data/vocab.json',support/'vocab.json')
     configs = support/'configs'; configs.mkdir(exist_ok=True)
+    tested_name = read(w/'nomination.json')['selected']['name'] if (w/'test-results.json').exists() else None
     for row in rows:
-        (configs/(row['name']+'.json')).write_text(json.dumps(dict(arch=freeze['arch'],experts=row['experts'],weights_sha256=row['weights_sha256'],teacher_needed=False,dataset_id_needed=False,validation_only=not (w/'test-results.json').exists()),indent=2)+'\n')
+        (configs/(row['name']+'.json')).write_text(json.dumps(dict(arch=freeze['arch'],experts=row['experts'],weights_sha256=row['weights_sha256'],teacher_needed=False,dataset_id_needed=False,official_test_scored=row['name']==tested_name),indent=2)+'\n')
     (support/'README.md').write_text('Copy the desired `<arm>-averaged.safetensors` here as `model.safetensors` and its `configs/<arm>.json` as `model.json`. Then run `python predict.py --text "Your review"`. Requires PyTorch and safetensors. These archived candidates are research artifacts, not all qualified models. No classical teacher is needed.\n')
     prior = w/'preflight-records'; prior.mkdir(exist_ok=True)
     for name in ('common-pattern-experts-v1','common-pattern-experts-v1-run2'):
@@ -142,10 +165,12 @@ def main():
             if (old/filename).exists(): shutil.copy2(old/filename,target/filename)
         if (old/'source-before-formatting-fix').exists():
             shutil.copytree(old/'source-before-formatting-fix',target/'source-before-formatting-fix',dirs_exist_ok=True)
+        logname = 'common-pattern-experts.log' if name == 'common-pattern-experts-v1' else 'common-pattern-experts-run2.log'
+        if (w.parent/logname).exists(): shutil.copy2(w.parent/logname,target/'run.log')
     archive = w/'common-pattern-experts-v1.zip'
     with zipfile.ZipFile(archive,'w',zipfile.ZIP_DEFLATED) as z:
         for path in sorted(w.rglob('*')):
-            if path.suffix in ('.json','.jsonl','.npz','.safetensors','.py','.md'):
+            if path.suffix in ('.json','.jsonl','.npz','.safetensors','.py','.md','.log'):
                 z.write(path,path.relative_to(w))
         z.write(out/'recount.json','recount.json')
     print(json.dumps(dict(archive=str(archive),sha256=digest(archive),status=complete['status'])))

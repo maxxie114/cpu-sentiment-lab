@@ -4557,3 +4557,22 @@ Three prespecified neural weight averages failed the stronger validation gate (I
 ## December 29, 2026 UTC: phrase-dropout robustness follow-up
 
 Two separately frozen 1,200-update continuations used 10% and 25% phrase-ID dropout. Each candidate averaged updates 600/900/1,200. Development counts were respectively **2,867 IMDb / 703 SST** and **2,868 IMDb / 703 SST**; both failed the required IMDb count of 2,873 (SST gate: 702). **No further official-test evaluation occurred.** Both candidates and all six checkpoints are retained. The teacher is training-only and is not part of inference. This adaptive follow-up does not change the preceding official scores or establish an improvement. [Protocol, validation metrics and recount](../../experiments/phrase_robustness_v1/README.md).
+
+## December 29, 2026 UTC: common patterns, routed heads, and compression
+
+A bounded five-arm Jetson study completed in 18.5 minutes (excluding interrupted preflights and packaging). All arms started from the same standalone phrase Transformer, used 1,000 updates and one weight average of updates 500/750/1,000. The control used real-data replay; patterns added 9,943 retained rule-labelled examples; experts added two input-routed heads on a shared backbone; combined used both; compression imitated the validation-selected combined model with one head. This did not merge independently pretrained backbones.
+
+| Candidate | IMDb dev correct / 3,078 | SST dev correct / 872 | Authored-pattern diagnostic / 2,000 |
+|---|---:|---:|---:|
+| Starting model | 2,871 | 701 | 68.70% |
+| control | 2868 | 701 | 69.00% |
+| patterns | 2868 | 700 | 70.15% |
+| experts | 2867 | 703 | 69.00% |
+| combined | 2868 | 702 | 70.15% |
+| compressed | 2868 | 701 | 70.20% |
+
+No candidate passed the required 2,873 IMDb and 702 SST counts. **No official-test evaluation occurred and no model was promoted.** The existing 91.960% IMDb / 79.901% SST test record remains unchanged.
+
+The pattern diagnostic improved to 70.20%, but that did not transfer to both real datasets. Routing favored the intended heads (mean SST-head weight about 0.817 on SST; IMDb-head weight about 0.92 on IMDb), yet heads agreed on 99.3–99.9% of predictions across the measured slices. They provided little complementary behavior. This lightweight trial does not rule out independently trained experts. Six contradictory phrase-token classes exposed lost distinctions, but only 12 training rows were affected; this alone does not establish the main cause of the remaining errors. Two technical preflights were retained: contradictory labels caused an initial stop, and dangling synthetic punctuation was corrected before candidate selection in a second attempt.
+
+[Full protocol, diagnostics, independent recount and weights](../../experiments/common_pattern_experts_v1/README.md).
