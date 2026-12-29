@@ -1,0 +1,17 @@
+{
+  "seed": 20261230,
+  "arms": ["joint_sft", "joint_sft_dpo"],
+  "epochs": 8,
+  "updates_per_epoch": 500,
+  "learning_rate": 0.0003,
+  "weight_decay": 0.01,
+  "warmup_fraction": 0.05,
+  "chunk_budget": 64,
+  "batch_counts": {"sst_roots": 16, "sst_phrases": 16, "imdb_gold": 8, "imdb_pseudo": 8},
+  "imdb_pseudo_limit": 8192,
+  "dpo_beta": 0.5,
+  "dpo_weight": 0.25,
+  "wall_hours": 2,
+  "selection": "highest equal-dataset mean validation accuracy, then highest minimum dataset accuracy, then lowest mean validation loss, then earlier epoch, then joint_sft",
+  "target_mean_test_accuracy": 0.85
+}
