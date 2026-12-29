@@ -1,6 +1,6 @@
 # Sentiment Transformer Experiment
 
-**Research archived December 27, 2026; final evaluation completed.** [Final code and checkpoint inventory](docs/ARCHIVE.md) · [30 archived Transformer weights](https://github.com/maxxie114/sentiment-transformer-experiment/releases/tag/archive-2026-12-27) · [Final 30-model evaluation](experiments/final_archive_evaluation_v1/README.md). Training remains stopped; v0.5.0 remains the recommended SST checkpoint.
+**Original Hyperagent research archived December 27, 2026; local Jetson follow-ups are recorded below.** [Final code and checkpoint inventory](docs/ARCHIVE.md) · [30 archived Transformer weights](https://github.com/maxxie114/sentiment-transformer-experiment/releases/tag/archive-2026-12-27) · [Final 30-model evaluation](experiments/final_archive_evaluation_v1/README.md). Hyperagent training remains stopped; v0.5.0 remains the recommended SST checkpoint.
 
 **IMDb transfer follow-up:** [All 30 SST models evaluated](experiments/imdb_archive_transfer_v1/README.md): aligned mean 69.13%, supervised mean 67.68%, using the native first-64-token window. These are distinct from the IMDb-trained full-review baseline.
 
@@ -11,6 +11,10 @@
 **Joint SST/IMDb adaptation:** [Matched SFT vs SFT + DPO](experiments/joint_sft_dpo_v1/README.md): selected joint_sft_dpo scores **87.88% IMDb**, **78.97% SST**, equal-dataset mean **83.43%**; 85% target not met.
 
 **Classical-teacher comparison:** [Frozen teacher vs joint Transformer](experiments/classical_teacher_joint_evaluation_v1/README.md): teacher **91.97% IMDb / 79.02% SST**, average **85.50%**, versus student **83.43%**. The student has not beaten the teacher.
+
+**Phrase Transformer:** [Full results](experiments/phrase_set_transformer_v1/README.md): 91.96% IMDb, 79.90% SST; does not beat both teacher thresholds.
+
+**Validation-only follow-ups:** [Checkpoint averaging](experiments/phrase_checkpoint_stability_v1/README.md) and [phrase-dropout robustness](experiments/phrase_robustness_v1/README.md) failed their stronger gates. No additional test-set evaluations or model promotions.
 
 **Detailed research history:** [Read the chronological report](docs/research/CHRONOLOGICAL_RESEARCH_INDEX.md) · [Complete Markdown book](docs/research/CHRONOLOGICAL_RESEARCH_REPORT.md). Methods, results, failed experiments, corrections, costs and a timestamped 74-milestone timeline.
 

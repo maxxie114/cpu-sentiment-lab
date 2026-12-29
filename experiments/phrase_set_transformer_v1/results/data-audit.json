@@ -1,0 +1,117 @@
+{
+  "all_phrase_ids_retained": true,
+  "groups": {
+    "imdb_dev": [
+      138513,
+      141591
+    ],
+    "imdb_gold": [
+      67077,
+      88771
+    ],
+    "imdb_pool": [
+      88771,
+      137641
+    ],
+    "sst_dev": [
+      137641,
+      138513
+    ],
+    "sst_phrases": [
+      6909,
+      67077
+    ],
+    "sst_roots": [
+      0,
+      6909
+    ]
+  },
+  "source_sha256": "1875c69919ebccebd4939c97a030b81c9f22700f87ff946a7c53fc13ca930db4",
+  "sst_audit": {
+    "conflict_groups": 5,
+    "conflict_rows": 10,
+    "dev_overlap_keys": 2,
+    "dev_overlap_phrase_rows": 2,
+    "dev_overlap_root_rows": 3,
+    "duplicate_rows_removed": 7177,
+    "expanded": {
+      "n": 67077,
+      "negative": 29689,
+      "positive": 37388
+    },
+    "matched_roots": {
+      "n": 6909,
+      "negative": 3304,
+      "positive": 3605
+    },
+    "raw_glue_train": {
+      "n": 67349,
+      "negative": 29780,
+      "positive": 37569
+    },
+    "raw_roots": {
+      "n": 6920,
+      "negative": 3310,
+      "positive": 3610
+    },
+    "root_key_matches_in_raw_glue": 6805,
+    "root_rows_removed_for_control": 11,
+    "source_revision": "8d51e7e4887a4caaa95b3fbebbf53c0490b58bbb",
+    "source_sha256": "c7921283b75a42e685f50edecb96798607ea0fcbfd0739ee8975f22c12d55f09",
+    "source_url": "https://huggingface.co/datasets/stanfordnlp/sst2/resolve/8d51e7e4887a4caaa95b3fbebbf53c0490b58bbb/data/train-00000-of-00001.parquet"
+  },
+  "teacher": {
+    "candidate": {
+      "C": 8.0,
+      "dev": {
+        "accuracy": 0.9299548095545513,
+        "confusion": [
+          [
+            1398,
+            120
+          ],
+          [
+            97,
+            1483
+          ]
+        ],
+        "correct": 2881,
+        "loss": 0.19760253682231393,
+        "n": 3098,
+        "wilson_95": [
+          0.9204246826800448,
+          0.9384199469103249
+        ]
+      },
+      "feature": "word",
+      "fit_seconds": 2.7045925470010843,
+      "iterations": 7,
+      "mode": "nbneg",
+      "name": "word-nbneg-c8",
+      "origin": "lexical",
+      "view": "nbneg"
+    },
+    "sha256": {
+      "model.json": "b58a349c8ce7d00a1bd1db1a438ca2a35e5ec15e05e2fedcb725d66ada0eef02",
+      "vocab.json": "6fb7158d1376e9d26fd37de6e6297df818af053d9b52536a9e2436b6501b334c",
+      "weights.npz": "617f096428624a61ac392829d70f47fadece51569827ca0150bffc8a16fc2c8b"
+    }
+  },
+  "teacher_arrays_are_training_targets_only": true,
+  "teacher_validation": {
+    "imdb": {
+      "accuracy": 0.9301494476933073,
+      "correct": 2863,
+      "n": 3078
+    },
+    "sst": {
+      "accuracy": 0.7947247706422018,
+      "correct": 693,
+      "n": 872
+    }
+  },
+  "test_labels_loaded": false,
+  "tokenizer_sha256": "20c2459d93d4294b9a2a969604045b4cdec8cb1bd539622bfa1617eb154e3ecc",
+  "total_rows": 141591,
+  "vocab_size": 180002
+}

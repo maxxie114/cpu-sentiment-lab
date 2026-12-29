@@ -1,0 +1,242 @@
+[
+  {
+    "arm": "imitation",
+    "aux_file": "/home/maxxie114/hijenny/local-archives/hyperagent-cpu-sentiment/phrase-set-transformer-v1/checkpoints/imitation-500-aux.safetensors",
+    "file": "/home/maxxie114/hijenny/local-archives/hyperagent-cpu-sentiment/phrase-set-transformer-v1/checkpoints/imitation-500.safetensors",
+    "seconds": 89.31914168037474,
+    "step": 500,
+    "validation": {
+      "imdb": {
+        "accuracy": 0.9307992202729045,
+        "agreement": 0.9922027290448343,
+        "correct": 2865,
+        "loss": 0.19457679171740777,
+        "margin_mse": 0.0582612271754028,
+        "n": 3078
+      },
+      "mean_accuracy": 0.8639087844483788,
+      "mean_loss": 0.31957620925384744,
+      "mean_mse": 0.05580596016813872,
+      "minimum_agreement": 0.9678899082568807,
+      "sst": {
+        "accuracy": 0.7970183486238532,
+        "agreement": 0.9678899082568807,
+        "correct": 695,
+        "loss": 0.44457562679028706,
+        "margin_mse": 0.05335069316087464,
+        "n": 872
+      }
+    },
+    "weights_sha256": "f03c28b3d87a661cd5ffedaeeec0e5cf16e28001b7a06020546adf9b29734001"
+  },
+  {
+    "arm": "imitation",
+    "aux_file": "/home/maxxie114/hijenny/local-archives/hyperagent-cpu-sentiment/phrase-set-transformer-v1/checkpoints/imitation-1000-aux.safetensors",
+    "file": "/home/maxxie114/hijenny/local-archives/hyperagent-cpu-sentiment/phrase-set-transformer-v1/checkpoints/imitation-1000.safetensors",
+    "seconds": 178.08610079437494,
+    "step": 1000,
+    "validation": {
+      "imdb": {
+        "accuracy": 0.9298245614035088,
+        "agreement": 0.98862897985705,
+        "correct": 2862,
+        "loss": 0.1976145656584278,
+        "margin_mse": 0.04610748403518262,
+        "n": 3078
+      },
+      "mean_accuracy": 0.8628480605182681,
+      "mean_loss": 0.3228362792470619,
+      "mean_mse": 0.040073472387779877,
+      "minimum_agreement": 0.9713302752293578,
+      "sst": {
+        "accuracy": 0.7958715596330275,
+        "agreement": 0.9713302752293578,
+        "correct": 694,
+        "loss": 0.4480579928356959,
+        "margin_mse": 0.03403946074037714,
+        "n": 872
+      }
+    },
+    "weights_sha256": "b2214fc13ce0945f29a882b60b883eda55c38c3bde916017dc5334b8891983d7"
+  },
+  {
+    "arm": "imitation",
+    "aux_file": "/home/maxxie114/hijenny/local-archives/hyperagent-cpu-sentiment/phrase-set-transformer-v1/checkpoints/imitation-1500-aux.safetensors",
+    "file": "/home/maxxie114/hijenny/local-archives/hyperagent-cpu-sentiment/phrase-set-transformer-v1/checkpoints/imitation-1500.safetensors",
+    "seconds": 267.09722778759897,
+    "step": 1500,
+    "validation": {
+      "imdb": {
+        "accuracy": 0.9304743339831059,
+        "agreement": 0.99317738791423,
+        "correct": 2864,
+        "loss": 0.19583933772345635,
+        "margin_mse": 0.02417357802541216,
+        "n": 3078
+      },
+      "mean_accuracy": 0.8637463413034796,
+      "mean_loss": 0.3196185432311408,
+      "mean_mse": 0.026982798791354214,
+      "minimum_agreement": 0.9793577981651376,
+      "sst": {
+        "accuracy": 0.7970183486238532,
+        "agreement": 0.9793577981651376,
+        "correct": 695,
+        "loss": 0.44339774873882526,
+        "margin_mse": 0.029792019557296264,
+        "n": 872
+      }
+    },
+    "weights_sha256": "0c0f481a3b872ae685ba80309210275ca79abf41691ab14ace3ba128f28b2cc7"
+  },
+  {
+    "arm": "imitation",
+    "aux_file": "/home/maxxie114/hijenny/local-archives/hyperagent-cpu-sentiment/phrase-set-transformer-v1/checkpoints/imitation-2000-aux.safetensors",
+    "file": "/home/maxxie114/hijenny/local-archives/hyperagent-cpu-sentiment/phrase-set-transformer-v1/checkpoints/imitation-2000.safetensors",
+    "seconds": 356.75354047864676,
+    "step": 2000,
+    "validation": {
+      "imdb": {
+        "accuracy": 0.9307992202729045,
+        "agreement": 0.99090318388564,
+        "correct": 2865,
+        "loss": 0.1938249603795623,
+        "margin_mse": 0.04385786656076093,
+        "n": 3078
+      },
+      "mean_accuracy": 0.8656289679346174,
+      "mean_loss": 0.3169651679938961,
+      "mean_mse": 0.037221414661272025,
+      "minimum_agreement": 0.9782110091743119,
+      "sst": {
+        "accuracy": 0.8004587155963303,
+        "agreement": 0.9782110091743119,
+        "correct": 698,
+        "loss": 0.44010537560823,
+        "margin_mse": 0.030584962761783113,
+        "n": 872
+      }
+    },
+    "weights_sha256": "af05067ed06985647ab373287ab3bc829d90f4ed645794c6c92aa47d2dd546d8"
+  },
+  {
+    "arm": "imitation",
+    "aux_file": "/home/maxxie114/hijenny/local-archives/hyperagent-cpu-sentiment/phrase-set-transformer-v1/checkpoints/imitation-2500-aux.safetensors",
+    "file": "/home/maxxie114/hijenny/local-archives/hyperagent-cpu-sentiment/phrase-set-transformer-v1/checkpoints/imitation-2500.safetensors",
+    "seconds": 444.9891534820199,
+    "step": 2500,
+    "validation": {
+      "imdb": {
+        "accuracy": 0.9314489928525016,
+        "agreement": 0.9941520467836257,
+        "correct": 2867,
+        "loss": 0.19428959192500317,
+        "margin_mse": 0.022925947359949937,
+        "n": 3078
+      },
+      "mean_accuracy": 0.8653804597290031,
+      "mean_loss": 0.3176593984294692,
+      "mean_mse": 0.02236098822015225,
+      "minimum_agreement": 0.9793577981651376,
+      "sst": {
+        "accuracy": 0.7993119266055045,
+        "agreement": 0.9793577981651376,
+        "correct": 697,
+        "loss": 0.44102920493393527,
+        "margin_mse": 0.021796029080354558,
+        "n": 872
+      }
+    },
+    "weights_sha256": "0f05e21806999f8d7512d1a46bbd367e7dcba3e892db52837a25d35e1e201019"
+  },
+  {
+    "arm": "imitation",
+    "aux_file": "/home/maxxie114/hijenny/local-archives/hyperagent-cpu-sentiment/phrase-set-transformer-v1/checkpoints/imitation-3000-aux.safetensors",
+    "file": "/home/maxxie114/hijenny/local-archives/hyperagent-cpu-sentiment/phrase-set-transformer-v1/checkpoints/imitation-3000.safetensors",
+    "seconds": 534.3181550949812,
+    "step": 3000,
+    "validation": {
+      "imdb": {
+        "accuracy": 0.9311241065627031,
+        "agreement": 0.9944769330734243,
+        "correct": 2866,
+        "loss": 0.1959041969384164,
+        "margin_mse": 0.014836755362979097,
+        "n": 3078
+      },
+      "mean_accuracy": 0.8634978330978653,
+      "mean_loss": 0.32072221573649246,
+      "mean_mse": 0.01654560672704784,
+      "minimum_agreement": 0.9873853211009175,
+      "sst": {
+        "accuracy": 0.7958715596330275,
+        "agreement": 0.9873853211009175,
+        "correct": 694,
+        "loss": 0.4455402345345685,
+        "margin_mse": 0.018254458091116584,
+        "n": 872
+      }
+    },
+    "weights_sha256": "ca461cfe8792d3e86178b8022185961d846ca6dd774b0e074fcdaeaa07c76b2c"
+  },
+  {
+    "arm": "imitation",
+    "aux_file": "/home/maxxie114/hijenny/local-archives/hyperagent-cpu-sentiment/phrase-set-transformer-v1/checkpoints/imitation-3500-aux.safetensors",
+    "file": "/home/maxxie114/hijenny/local-archives/hyperagent-cpu-sentiment/phrase-set-transformer-v1/checkpoints/imitation-3500.safetensors",
+    "seconds": 619.2743804305792,
+    "step": 3500,
+    "validation": {
+      "imdb": {
+        "accuracy": 0.9317738791423001,
+        "agreement": 0.9944769330734243,
+        "correct": 2868,
+        "loss": 0.196402134477798,
+        "margin_mse": 0.01836657858738811,
+        "n": 3078
+      },
+      "mean_accuracy": 0.863249324892251,
+      "mean_loss": 0.32094938538956186,
+      "mean_mse": 0.01821046277578363,
+      "minimum_agreement": 0.9862385321100917,
+      "sst": {
+        "accuracy": 0.7947247706422018,
+        "agreement": 0.9862385321100917,
+        "correct": 693,
+        "loss": 0.4454966363013257,
+        "margin_mse": 0.018054346964179145,
+        "n": 872
+      }
+    },
+    "weights_sha256": "29651e061dd010647ef8aa75bf07fc80335ea1667b9210de42bd4b2f3326ed6d"
+  },
+  {
+    "arm": "imitation",
+    "aux_file": "/home/maxxie114/hijenny/local-archives/hyperagent-cpu-sentiment/phrase-set-transformer-v1/checkpoints/imitation-4000-aux.safetensors",
+    "file": "/home/maxxie114/hijenny/local-archives/hyperagent-cpu-sentiment/phrase-set-transformer-v1/checkpoints/imitation-4000.safetensors",
+    "seconds": 709.197590013966,
+    "step": 4000,
+    "validation": {
+      "imdb": {
+        "accuracy": 0.9324236517218973,
+        "agreement": 0.9951267056530214,
+        "correct": 2870,
+        "loss": 0.1957805349645068,
+        "margin_mse": 0.015040479980619711,
+        "n": 3078
+      },
+      "mean_accuracy": 0.8630008166866368,
+      "mean_loss": 0.32048654457357595,
+      "mean_mse": 0.015701751634090908,
+      "minimum_agreement": 0.9873853211009175,
+      "sst": {
+        "accuracy": 0.7935779816513762,
+        "agreement": 0.9873853211009175,
+        "correct": 692,
+        "loss": 0.4451925541826451,
+        "margin_mse": 0.016363023287562107,
+        "n": 872
+      }
+    },
+    "weights_sha256": "f3e945c3f2555d1da75b48d741bd90afcc5452c8e41a08faf901535b8c127611"
+  }
+]

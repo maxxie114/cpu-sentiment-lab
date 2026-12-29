@@ -1,0 +1,24 @@
+{
+  "beats_teacher_on_both": false,
+  "equal_dataset_mean": 0.8593057660626029,
+  "imdb": {
+    "accuracy": 0.9196,
+    "beats_teacher": false,
+    "correct": 22990,
+    "loss": 0.20813260926155527,
+    "n": 25000,
+    "teacher_accuracy": 0.91972,
+    "teacher_correct": 22993
+  },
+  "nomination_sha256": "cd9e6108a40b2587243549886faf511f7851930780063f33362885de0c2076b3",
+  "sst": {
+    "accuracy": 0.7990115321252059,
+    "beats_teacher": true,
+    "correct": 1455,
+    "loss": 0.44520091095888953,
+    "n": 1821,
+    "teacher_accuracy": 0.7902251510159253,
+    "teacher_correct": 1439
+  },
+  "test_reused": true
+}

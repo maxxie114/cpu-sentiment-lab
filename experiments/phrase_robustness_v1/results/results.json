@@ -1,0 +1,65 @@
+{
+  "candidates": [
+    {
+      "file": "/home/maxxie114/hijenny/local-archives/hyperagent-cpu-sentiment/phrase-robustness-v1/drop-0.1-averaged.safetensors",
+      "name": "drop-0.1",
+      "passes_gate": false,
+      "rate": 0.1,
+      "seconds": 360.2654956933111,
+      "validation": {
+        "imdb": {
+          "accuracy": 0.9314489928525016,
+          "agreement": 0.9928525016244314,
+          "correct": 2867,
+          "loss": 0.19329898645853164,
+          "margin_mse": 0.01771737022285586,
+          "n": 3078
+        },
+        "mean_accuracy": 0.8688208267014801,
+        "mean_loss": 0.3116189649914024,
+        "mean_mse": 0.022335451975741036,
+        "minimum_agreement": 0.9770642201834863,
+        "sst": {
+          "accuracy": 0.8061926605504587,
+          "agreement": 0.9770642201834863,
+          "correct": 703,
+          "loss": 0.42993894352427314,
+          "margin_mse": 0.026953533728626217,
+          "n": 872
+        }
+      },
+      "weights_sha256": "117346a12030f550a374e074700acb3f0d253b929b5b3c3682b7243cd075e7b2"
+    },
+    {
+      "file": "/home/maxxie114/hijenny/local-archives/hyperagent-cpu-sentiment/phrase-robustness-v1/drop-0.25-averaged.safetensors",
+      "name": "drop-0.25",
+      "passes_gate": false,
+      "rate": 0.25,
+      "seconds": 342.6364919114858,
+      "validation": {
+        "imdb": {
+          "accuracy": 0.9317738791423001,
+          "agreement": 0.9938271604938271,
+          "correct": 2868,
+          "loss": 0.1921897409939394,
+          "margin_mse": 0.025331876418080664,
+          "n": 3078
+        },
+        "mean_accuracy": 0.8689832698463794,
+        "mean_loss": 0.3098502095266517,
+        "mean_mse": 0.029035843100120626,
+        "minimum_agreement": 0.9770642201834863,
+        "sst": {
+          "accuracy": 0.8061926605504587,
+          "agreement": 0.9770642201834863,
+          "correct": 703,
+          "loss": 0.42751067805936405,
+          "margin_mse": 0.03273980978216059,
+          "n": 872
+        }
+      },
+      "weights_sha256": "261e6d5459f9d0afbdd8030037a97e2dce077ca05b44bc2059e5c96b58f3e872"
+    }
+  ],
+  "test_accessed": false
+}

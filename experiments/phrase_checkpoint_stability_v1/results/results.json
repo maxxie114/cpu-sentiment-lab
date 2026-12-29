@@ -1,0 +1,89 @@
+{
+  "candidates": [
+    {
+      "file": "/home/maxxie114/hijenny/local-archives/hyperagent-cpu-sentiment/phrase-checkpoint-stability-v1/strong_late.safetensors",
+      "name": "strong_late",
+      "passes_gate": false,
+      "validation": {
+        "imdb": {
+          "accuracy": 0.9320987654320988,
+          "agreement": 0.9948018193632229,
+          "correct": 2869,
+          "loss": 0.1947963276214043,
+          "margin_mse": 0.01436342820111303,
+          "n": 3078
+        },
+        "mean_accuracy": 0.8679989240004531,
+        "mean_loss": 0.3160123690946296,
+        "mean_mse": 0.01662773316160627,
+        "minimum_agreement": 0.981651376146789,
+        "sst": {
+          "accuracy": 0.8038990825688074,
+          "agreement": 0.981651376146789,
+          "correct": 701,
+          "loss": 0.43722841056785494,
+          "margin_mse": 0.018892038122099507,
+          "n": 872
+        }
+      },
+      "weights_sha256": "58a5940739548707c03cb1ee547c30491b5282e32b7c5b0e2c28a7317211814c"
+    },
+    {
+      "file": "/home/maxxie114/hijenny/local-archives/hyperagent-cpu-sentiment/phrase-checkpoint-stability-v1/strong_all.safetensors",
+      "name": "strong_all",
+      "passes_gate": false,
+      "validation": {
+        "imdb": {
+          "accuracy": 0.9320987654320988,
+          "agreement": 0.9941520467836257,
+          "correct": 2869,
+          "loss": 0.19483572756016027,
+          "margin_mse": 0.014432769656155088,
+          "n": 3078
+        },
+        "mean_accuracy": 0.8679989240004531,
+        "mean_loss": 0.31630984982358523,
+        "mean_mse": 0.01668028929141633,
+        "minimum_agreement": 0.981651376146789,
+        "sst": {
+          "accuracy": 0.8038990825688074,
+          "agreement": 0.981651376146789,
+          "correct": 701,
+          "loss": 0.43778397208701025,
+          "margin_mse": 0.01892780892667757,
+          "n": 872
+        }
+      },
+      "weights_sha256": "50b0d5301f3674686c9d19871f48348cb000c42afb8d284f37a584783cc9e794"
+    },
+    {
+      "file": "/home/maxxie114/hijenny/local-archives/hyperagent-cpu-sentiment/phrase-checkpoint-stability-v1/all_refinement.safetensors",
+      "name": "all_refinement",
+      "passes_gate": false,
+      "validation": {
+        "imdb": {
+          "accuracy": 0.9311241065627031,
+          "agreement": 0.9938271604938271,
+          "correct": 2866,
+          "loss": 0.19391668586194877,
+          "margin_mse": 0.016255632854952334,
+          "n": 3078
+        },
+        "mean_accuracy": 0.868084989061168,
+        "mean_loss": 0.31322813400060834,
+        "mean_mse": 0.02084625740377725,
+        "minimum_agreement": 0.9782110091743119,
+        "sst": {
+          "accuracy": 0.805045871559633,
+          "agreement": 0.9782110091743119,
+          "correct": 702,
+          "loss": 0.43253958213926796,
+          "margin_mse": 0.02543688195260217,
+          "n": 872
+        }
+      },
+      "weights_sha256": "b1dc7078a7a0c8029e245a92da5656db53e36ab0c4a973981fd69de6587d3fb4"
+    }
+  ],
+  "official_tests_accessed": false
+}

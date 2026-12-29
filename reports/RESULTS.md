@@ -84,3 +84,15 @@ New full-review distilled Transformer: **74.5195% (1,357/1,821)** on the reused 
 ## December 29, 2026 UTC: classical teacher comparison
 
 Frozen classical teacher: **91.9720% IMDb / 79.0225% SST / 85.4973% equal-dataset mean**. Joint Transformer: **87.8840% / 78.9676% / 83.4258%**. The teacher exceeds 85%; the student has not beaten it. [Verified comparison](../experiments/classical_teacher_joint_evaluation_v1/README.md).
+
+## December 29, 2026 UTC: phrase Transformer
+
+**Phrase Transformer:** [Full results](../experiments/phrase_set_transformer_v1/README.md): 91.96% IMDb, 79.90% SST; does not beat both teacher thresholds.
+
+## December 29, 2026 UTC: checkpoint-stability follow-up
+
+Three prespecified neural weight averages failed the stronger validation gate (IMDb at least 2,873/3,078 and SST at least 702/872). The two strong-teacher averages each scored 2,869 IMDb / 701 SST; the six-checkpoint average scored 2,866 / 702. **No official-test evaluation occurred.** This does not change the preceding near-miss result. [Full validation-only record](../experiments/phrase_checkpoint_stability_v1/README.md).
+
+## December 29, 2026 UTC: phrase-dropout robustness follow-up
+
+Two separately frozen 1,200-update continuations used 10% and 25% phrase-ID dropout. Each candidate averaged updates 600/900/1,200. Development counts were respectively **2,867 IMDb / 703 SST** and **2,868 IMDb / 703 SST**; both failed the required IMDb count of 2,873 (SST gate: 702). **No further official-test evaluation occurred.** Both candidates and all six checkpoints are retained. The teacher is training-only and is not part of inference. This adaptive follow-up does not change the preceding official scores or establish an improvement. [Protocol, validation metrics and recount](../experiments/phrase_robustness_v1/README.md).

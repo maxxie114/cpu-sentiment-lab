@@ -1,0 +1,16 @@
+# Phrase-dropout robustness: a separately bounded adaptive continuation
+
+The phrase Transformer missed the strict IMDb target by 3 test decisions while improving SST by 16. That experiment remains a failure under the user's BOTH-dataset requirement. A separate three-recipe weight-average screen failed stronger validation gates; none of those averages was official-test scored.
+
+Training-only diagnostics show the teacher already fits 21,628/21,694 IMDb training labels (99.696%). More ordinary CE therefore has limited corrective signal. This continuation tests whether random deletion of redundant phrase evidence reduces dependence on fragile lexical cues. It is a hypothesis, not a guarantee. Removing phrase IDs can sometimes alter sentiment evidence, so two conservative, fixed rates are compared under teacher-preservation and validation controls.
+
+Start both arms from the same frozen `refine-1.0-1000` phrase Transformer, SHA-256 `9e18e8e264775b777da22dbcf705dd356d87e3e98fd0c66adefb76b72fc77b1e`. Its known official test result is disclosed. No test examples or errors are used for training, masking, coefficient fitting or selection. Keep all original sources and results.
+
+- Two rates only: independent phrase-ID deletion p=0.10 and p=0.25 during training. Never delete all IDs from an example. No masking at inference; all known phrases are used.
+- 1,200 updates per arm, same 64-example schedule as the phrase study, equal IMDb/SST loss weight, fixed seed 20270101. AdamW LR 0.00005, weight decay .001, no LR search. Gradient clip 1, BF16 training, float32 validation, 64 maximum logical examples and 16,384 padded phrase slots per microbatch.
+- Loss: 0.5*(BCE(full, gold-or-pseudo)+BCE(masked, gold-or-pseudo)) + 0.5*MSE(full, clipped teacher margin) + 0.1*MSE(masked, stop_gradient(full)). Gold labels are used where present, otherwise sigmoid of the original teacher margin. The existing training-only phrase-explanation auxiliary MSE remains at weight .02 with 512 vocabulary entries per step.
+- Save checkpoints at steps 600, 900, 1200. The SINGLE candidate for each arm is their equal float64-accumulated, float32-cast neural weight average. There is no endpoint search within an arm, no inference ensemble and no classical predictor in the final forward pass. This is simple weight averaging under AdamW, not a reproduction of SGD SWA.
+- Score exactly those two candidates on development. An eligible candidate must get >=2,873/3,078 IMDb and >=702/872 SST correct: >=10 and >=9 improvements over the teacher. If neither passes, stop without any official test. If both pass, rank by the smaller per-dataset accuracy improvement, then mean accuracy, then mean log loss, then lower masking rate.
+- Only one eligible candidate may be frozen and official-test evaluated. Success remains STRICTLY >22,993/25,000 IMDb and >1,439/1,821 SST. An average gain cannot compensate for regression. No test-selected checkpoints, calibration, thresholds, or extra rates.
+
+Local Jetson only; no paid APIs, extra training data or teacher inference services. Maximum 45 minutes for this continuation. This is one-seed adaptive research after reused benchmark results, not fresh confirmation. Old releases remain intact; no model is promoted as beating the teacher unless both official thresholds pass.
