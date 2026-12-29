@@ -1,0 +1,202 @@
+[
+  {
+    "arm": "joint_sft_dpo",
+    "epoch": 1,
+    "file": "/home/maxxie114/hijenny/local-archives/hyperagent-cpu-sentiment/joint-sft-dpo-v1/joint_sft_dpo/epoch-1.safetensors",
+    "seconds": 100.174450378865,
+    "step": 500,
+    "validation": {
+      "imdb": {
+        "accuracy": 0.8966861598440545,
+        "correct": 2760,
+        "loss": 0.4001164107375203,
+        "n": 3078
+      },
+      "mean_accuracy": 0.82793023588533,
+      "mean_loss": 0.47261379030707873,
+      "minimum_accuracy": 0.7591743119266054,
+      "sst": {
+        "accuracy": 0.7591743119266054,
+        "correct": 662,
+        "loss": 0.5451111698766371,
+        "n": 872
+      }
+    },
+    "weights_sha256": "999cb033ff74d1163600195e94224d9df546728aece3b5df24aff9ed9763e2b6"
+  },
+  {
+    "arm": "joint_sft_dpo",
+    "epoch": 2,
+    "file": "/home/maxxie114/hijenny/local-archives/hyperagent-cpu-sentiment/joint-sft-dpo-v1/joint_sft_dpo/epoch-2.safetensors",
+    "seconds": 198.39979095570743,
+    "step": 1000,
+    "validation": {
+      "imdb": {
+        "accuracy": 0.8918128654970761,
+        "correct": 2745,
+        "loss": 0.3792128453452005,
+        "n": 3078
+      },
+      "mean_accuracy": 0.8409752400879875,
+      "mean_loss": 0.47222546218472833,
+      "minimum_accuracy": 0.7901376146788991,
+      "sst": {
+        "accuracy": 0.7901376146788991,
+        "correct": 689,
+        "loss": 0.5652380790242562,
+        "n": 872
+      }
+    },
+    "weights_sha256": "34d17a522e686e4c66d487d4ebe6009b66f6cdd89707db1384571ec088b63e0c"
+  },
+  {
+    "arm": "joint_sft_dpo",
+    "epoch": 3,
+    "file": "/home/maxxie114/hijenny/local-archives/hyperagent-cpu-sentiment/joint-sft-dpo-v1/joint_sft_dpo/epoch-3.safetensors",
+    "seconds": 298.60467141494155,
+    "step": 1500,
+    "validation": {
+      "imdb": {
+        "accuracy": 0.8937621832358674,
+        "correct": 2751,
+        "loss": 0.4288972797506476,
+        "n": 3078
+      },
+      "mean_accuracy": 0.846537054920686,
+      "mean_loss": 0.49797983045715827,
+      "minimum_accuracy": 0.7993119266055045,
+      "sst": {
+        "accuracy": 0.7993119266055045,
+        "correct": 697,
+        "loss": 0.5670623811636689,
+        "n": 872
+      }
+    },
+    "weights_sha256": "b37e7c15f356b6499f1dad68ca34f14bc88a180c770610ff79f79be617336059"
+  },
+  {
+    "arm": "joint_sft_dpo",
+    "epoch": 4,
+    "file": "/home/maxxie114/hijenny/local-archives/hyperagent-cpu-sentiment/joint-sft-dpo-v1/joint_sft_dpo/epoch-4.safetensors",
+    "seconds": 398.13479805737734,
+    "step": 2000,
+    "validation": {
+      "imdb": {
+        "accuracy": 0.8953866146848602,
+        "correct": 2756,
+        "loss": 0.3876910449427492,
+        "n": 3078
+      },
+      "mean_accuracy": 0.8530832155993109,
+      "mean_loss": 0.48853146925540425,
+      "minimum_accuracy": 0.8107798165137615,
+      "sst": {
+        "accuracy": 0.8107798165137615,
+        "correct": 707,
+        "loss": 0.5893718935680593,
+        "n": 872
+      }
+    },
+    "weights_sha256": "9853bd0629d6598913e16b000e734e27d357a1f2148e0b75dd6716f87e712580"
+  },
+  {
+    "arm": "joint_sft_dpo",
+    "epoch": 5,
+    "file": "/home/maxxie114/hijenny/local-archives/hyperagent-cpu-sentiment/joint-sft-dpo-v1/joint_sft_dpo/epoch-5.safetensors",
+    "seconds": 497.31552759744227,
+    "step": 2500,
+    "validation": {
+      "imdb": {
+        "accuracy": 0.8914879792072774,
+        "correct": 2744,
+        "loss": 0.41575683601231694,
+        "n": 3078
+      },
+      "mean_accuracy": 0.8505605033651066,
+      "mean_loss": 0.5258824803878187,
+      "minimum_accuracy": 0.8096330275229358,
+      "sst": {
+        "accuracy": 0.8096330275229358,
+        "correct": 706,
+        "loss": 0.6360081247633205,
+        "n": 872
+      }
+    },
+    "weights_sha256": "c6a10bacf94efa79d4fc2ef6d6b4bca648214a819267b7ec27c7be41258df598"
+  },
+  {
+    "arm": "joint_sft_dpo",
+    "epoch": 6,
+    "file": "/home/maxxie114/hijenny/local-archives/hyperagent-cpu-sentiment/joint-sft-dpo-v1/joint_sft_dpo/epoch-6.safetensors",
+    "seconds": 595.2747605033219,
+    "step": 3000,
+    "validation": {
+      "imdb": {
+        "accuracy": 0.8911630929174789,
+        "correct": 2743,
+        "loss": 0.4294273921319621,
+        "n": 3078
+      },
+      "mean_accuracy": 0.8486778767339688,
+      "mean_loss": 0.5435845728400526,
+      "minimum_accuracy": 0.8061926605504587,
+      "sst": {
+        "accuracy": 0.8061926605504587,
+        "correct": 703,
+        "loss": 0.6577417535481431,
+        "n": 872
+      }
+    },
+    "weights_sha256": "6146f188e0885346843379b42db7425a99f399d2d79ab580b608fbad23fb7813"
+  },
+  {
+    "arm": "joint_sft_dpo",
+    "epoch": 7,
+    "file": "/home/maxxie114/hijenny/local-archives/hyperagent-cpu-sentiment/joint-sft-dpo-v1/joint_sft_dpo/epoch-7.safetensors",
+    "seconds": 694.2996124643832,
+    "step": 3500,
+    "validation": {
+      "imdb": {
+        "accuracy": 0.8914879792072774,
+        "correct": 2744,
+        "loss": 0.44670918337630794,
+        "n": 3078
+      },
+      "mean_accuracy": 0.8494137143742809,
+      "mean_loss": 0.5563512836263975,
+      "minimum_accuracy": 0.8073394495412844,
+      "sst": {
+        "accuracy": 0.8073394495412844,
+        "correct": 704,
+        "loss": 0.6659933838764872,
+        "n": 872
+      }
+    },
+    "weights_sha256": "f9e3fd863611f907d339ac498d943bd7af5c01c8df1e21807650d88058cc4429"
+  },
+  {
+    "arm": "joint_sft_dpo",
+    "epoch": 8,
+    "file": "/home/maxxie114/hijenny/local-archives/hyperagent-cpu-sentiment/joint-sft-dpo-v1/joint_sft_dpo/epoch-8.safetensors",
+    "seconds": 790.2929508052766,
+    "step": 4000,
+    "validation": {
+      "imdb": {
+        "accuracy": 0.8911630929174789,
+        "correct": 2743,
+        "loss": 0.451336892571039,
+        "n": 3078
+      },
+      "mean_accuracy": 0.8486778767339688,
+      "mean_loss": 0.5756622953242148,
+      "minimum_accuracy": 0.8061926605504587,
+      "sst": {
+        "accuracy": 0.8061926605504587,
+        "correct": 703,
+        "loss": 0.6999876980773905,
+        "n": 872
+      }
+    },
+    "weights_sha256": "22bd9c881b092a63e4066091b1cb58d93a2e697fe4e135944b2a70470130eb35"
+  }
+]

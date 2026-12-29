@@ -1,0 +1,29 @@
+{
+  "freeze_sha256": "c6c8dd947e28e62160e70dd45d63adcb84ce38e172dbffc57b40609fef797dff",
+  "selected": {
+    "arm": "joint_sft_dpo",
+    "epoch": 4,
+    "file": "/home/maxxie114/hijenny/local-archives/hyperagent-cpu-sentiment/joint-sft-dpo-v1/joint_sft_dpo/epoch-4.safetensors",
+    "seconds": 398.13479805737734,
+    "step": 2000,
+    "validation": {
+      "imdb": {
+        "accuracy": 0.8953866146848602,
+        "correct": 2756,
+        "loss": 0.3876910449427492,
+        "n": 3078
+      },
+      "mean_accuracy": 0.8530832155993109,
+      "mean_loss": 0.48853146925540425,
+      "minimum_accuracy": 0.8107798165137615,
+      "sst": {
+        "accuracy": 0.8107798165137615,
+        "correct": 707,
+        "loss": 0.5893718935680593,
+        "n": 872
+      }
+    },
+    "weights_sha256": "9853bd0629d6598913e16b000e734e27d357a1f2148e0b75dd6716f87e712580"
+  },
+  "selected_before_test": true
+}

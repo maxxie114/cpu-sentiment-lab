@@ -1,0 +1,202 @@
+[
+  {
+    "arm": "joint_sft",
+    "epoch": 1,
+    "file": "/home/maxxie114/hijenny/local-archives/hyperagent-cpu-sentiment/joint-sft-dpo-v1/joint_sft/epoch-1.safetensors",
+    "seconds": 99.73281471803784,
+    "step": 500,
+    "validation": {
+      "imdb": {
+        "accuracy": 0.898635477582846,
+        "correct": 2766,
+        "loss": 0.27488229953370014,
+        "n": 3078
+      },
+      "mean_accuracy": 0.8306250782409643,
+      "mean_loss": 0.38568170812099534,
+      "minimum_accuracy": 0.7626146788990825,
+      "sst": {
+        "accuracy": 0.7626146788990825,
+        "correct": 665,
+        "loss": 0.49648111670829054,
+        "n": 872
+      }
+    },
+    "weights_sha256": "7439e5f231e7137c517ed98c43b4d6a6d86d0e028086c15c0a0e28ed98ad2fc8"
+  },
+  {
+    "arm": "joint_sft",
+    "epoch": 2,
+    "file": "/home/maxxie114/hijenny/local-archives/hyperagent-cpu-sentiment/joint-sft-dpo-v1/joint_sft/epoch-2.safetensors",
+    "seconds": 195.78976621851325,
+    "step": 1000,
+    "validation": {
+      "imdb": {
+        "accuracy": 0.8911630929174789,
+        "correct": 2743,
+        "loss": 0.27020591360089774,
+        "n": 3078
+      },
+      "mean_accuracy": 0.840650353798189,
+      "mean_loss": 0.37544309572755413,
+      "minimum_accuracy": 0.7901376146788991,
+      "sst": {
+        "accuracy": 0.7901376146788991,
+        "correct": 689,
+        "loss": 0.4806802778542105,
+        "n": 872
+      }
+    },
+    "weights_sha256": "04e12367fd6daa26fd747538c1b9ec33766d2b2ad993ba83c2741529055748a4"
+  },
+  {
+    "arm": "joint_sft",
+    "epoch": 3,
+    "file": "/home/maxxie114/hijenny/local-archives/hyperagent-cpu-sentiment/joint-sft-dpo-v1/joint_sft/epoch-3.safetensors",
+    "seconds": 293.33360423892736,
+    "step": 1500,
+    "validation": {
+      "imdb": {
+        "accuracy": 0.896361273554256,
+        "correct": 2759,
+        "loss": 0.288452183584862,
+        "n": 3078
+      },
+      "mean_accuracy": 0.8495567835661189,
+      "mean_loss": 0.3824342451211342,
+      "minimum_accuracy": 0.8027522935779816,
+      "sst": {
+        "accuracy": 0.8027522935779816,
+        "correct": 700,
+        "loss": 0.4764163066574065,
+        "n": 872
+      }
+    },
+    "weights_sha256": "5c7e8224182d5a117a5d619623f21d8c68f9739f387d4051e28ce248c5d3fde0"
+  },
+  {
+    "arm": "joint_sft",
+    "epoch": 4,
+    "file": "/home/maxxie114/hijenny/local-archives/hyperagent-cpu-sentiment/joint-sft-dpo-v1/joint_sft/epoch-4.safetensors",
+    "seconds": 391.342283166945,
+    "step": 2000,
+    "validation": {
+      "imdb": {
+        "accuracy": 0.8927875243664717,
+        "correct": 2748,
+        "loss": 0.2737035857606891,
+        "n": 3078
+      },
+      "mean_accuracy": 0.8506368814492908,
+      "mean_loss": 0.3733824629058445,
+      "minimum_accuracy": 0.8084862385321101,
+      "sst": {
+        "accuracy": 0.8084862385321101,
+        "correct": 705,
+        "loss": 0.47306134005099987,
+        "n": 872
+      }
+    },
+    "weights_sha256": "6cde92df0199f7e3b774af4e4cfc6db70d0e592bb776c92c8fd7414d4c07c3ce"
+  },
+  {
+    "arm": "joint_sft",
+    "epoch": 5,
+    "file": "/home/maxxie114/hijenny/local-archives/hyperagent-cpu-sentiment/joint-sft-dpo-v1/joint_sft/epoch-5.safetensors",
+    "seconds": 488.781074564904,
+    "step": 2500,
+    "validation": {
+      "imdb": {
+        "accuracy": 0.8875893437296946,
+        "correct": 2732,
+        "loss": 0.28955884748189836,
+        "n": 3078
+      },
+      "mean_accuracy": 0.8480377911309023,
+      "mean_loss": 0.39611899357265845,
+      "minimum_accuracy": 0.8084862385321101,
+      "sst": {
+        "accuracy": 0.8084862385321101,
+        "correct": 705,
+        "loss": 0.5026791396634186,
+        "n": 872
+      }
+    },
+    "weights_sha256": "d59760a4087cec66ae2e20811de29c4da845d52601efaab255bd32fd6586d384"
+  },
+  {
+    "arm": "joint_sft",
+    "epoch": 6,
+    "file": "/home/maxxie114/hijenny/local-archives/hyperagent-cpu-sentiment/joint-sft-dpo-v1/joint_sft/epoch-6.safetensors",
+    "seconds": 585.3279058784246,
+    "step": 3000,
+    "validation": {
+      "imdb": {
+        "accuracy": 0.8885640025990903,
+        "correct": 2735,
+        "loss": 0.29274299735820336,
+        "n": 3078
+      },
+      "mean_accuracy": 0.8462315425839488,
+      "mean_loss": 0.4051717896907078,
+      "minimum_accuracy": 0.8038990825688074,
+      "sst": {
+        "accuracy": 0.8038990825688074,
+        "correct": 701,
+        "loss": 0.5176005820232121,
+        "n": 872
+      }
+    },
+    "weights_sha256": "46e7851592484009033e9fcad7241f59785f3ee3aea7e9e849e5f900c8a762c2"
+  },
+  {
+    "arm": "joint_sft",
+    "epoch": 7,
+    "file": "/home/maxxie114/hijenny/local-archives/hyperagent-cpu-sentiment/joint-sft-dpo-v1/joint_sft/epoch-7.safetensors",
+    "seconds": 679.7929833494127,
+    "step": 3500,
+    "validation": {
+      "imdb": {
+        "accuracy": 0.8901884340480831,
+        "correct": 2740,
+        "loss": 0.2978474217738587,
+        "n": 3078
+      },
+      "mean_accuracy": 0.8476171528038581,
+      "mean_loss": 0.408525508212149,
+      "minimum_accuracy": 0.805045871559633,
+      "sst": {
+        "accuracy": 0.805045871559633,
+        "correct": 702,
+        "loss": 0.5192035946504393,
+        "n": 872
+      }
+    },
+    "weights_sha256": "a960468cbbbed0e8248302114b11146d59f35029f83359c6d8e2f91576e1cf8b"
+  },
+  {
+    "arm": "joint_sft",
+    "epoch": 8,
+    "file": "/home/maxxie114/hijenny/local-archives/hyperagent-cpu-sentiment/joint-sft-dpo-v1/joint_sft/epoch-8.safetensors",
+    "seconds": 773.1926851011813,
+    "step": 4000,
+    "validation": {
+      "imdb": {
+        "accuracy": 0.889538661468486,
+        "correct": 2738,
+        "loss": 0.3013723385299781,
+        "n": 3078
+      },
+      "mean_accuracy": 0.8449986885324081,
+      "mean_loss": 0.4199890679552509,
+      "minimum_accuracy": 0.8004587155963303,
+      "sst": {
+        "accuracy": 0.8004587155963303,
+        "correct": 698,
+        "loss": 0.5386057973805237,
+        "n": 872
+      }
+    },
+    "weights_sha256": "caac0c1c9b0687b98db44fec3634d19697ddad7d3a121285f2a6471da9e6c0e0"
+  }
+]

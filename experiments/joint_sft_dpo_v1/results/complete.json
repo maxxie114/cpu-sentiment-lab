@@ -1,0 +1,26 @@
+{
+  "results": {
+    "baseline": {
+      "imdb": 0.88144,
+      "mean_accuracy": 0.8133174739154311,
+      "sst": 0.7451949478308622
+    },
+    "imdb": {
+      "accuracy": 0.87884,
+      "correct": 21971,
+      "loss": 0.42252705088281006,
+      "n": 25000
+    },
+    "mean_accuracy": 0.8342580010982976,
+    "nomination_sha256": "886775cb62984a6753ae1ee1d5a2d542615d0e1909c5aaa67722b2585c2ac28f",
+    "sst": {
+      "accuracy": 0.7896760021965953,
+      "correct": 1438,
+      "loss": 0.5600924833437145,
+      "n": 1821
+    },
+    "target_met": false,
+    "test_reused": true
+  },
+  "weights_archive_sha256": "a0bafd8aef51888224405efb48b210661d14a22cbe8c7935d0a9f9c04cd64fd7"
+}

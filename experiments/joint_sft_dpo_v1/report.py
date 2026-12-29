@@ -63,12 +63,13 @@ def main():
       'The plain arm uses supervised/soft-target cross-entropy. The DPO arm adds a 0.25-weighted binary preference objective relative to the frozen parent, beta=0.5, on gold labels only. Preferences are correct-versus-incorrect classes derived from existing labels; this is not human preference data or generative reasoning. It tests whether the optimization objective helps beyond joint data exposure.','',
       '## Complete validation trajectory','',
       'Blocks are 500 optimizer updates, not complete dataset passes. The unchanged parent was also eligible for selection. Both datasets have equal weight in nomination.','',
-      '| Arm | Block | SST dev | IMDb dev | Mean |', '|---|---:|---:|---:|---:|']
+      '| Arm | Block | SST dev | IMDb dev | Mean | Mean log loss |', '|---|---:|---:|---:|---:|---:|']
     base=read(w/'baseline-validation.json')
-    lines.append(f"| parent | 0 | {100*base['sst']['accuracy']:.4f}% | {100*base['imdb']['accuracy']:.4f}% | {100*base['mean_accuracy']:.4f}% |")
+    lines.append(f"| parent | 0 | {100*base['sst']['accuracy']:.4f}% | {100*base['imdb']['accuracy']:.4f}% | {100*base['mean_accuracy']:.4f}% | {base['mean_loss']:.6f} |")
     for q in history:
-        v=q['validation'];lines.append(f"| {q['arm']} | {q['epoch']} | {100*v['sst']['accuracy']:.4f}% | {100*v['imdb']['accuracy']:.4f}% | {100*v['mean_accuracy']:.4f}% |")
+        v=q['validation'];lines.append(f"| {q['arm']} | {q['epoch']} | {100*v['sst']['accuracy']:.4f}% | {100*v['imdb']['accuracy']:.4f}% | {100*v['mean_accuracy']:.4f}% | {v['mean_loss']:.6f} |")
     lines += ['', '## Interpretation and limits','',
+      'Validation log loss is reported alongside accuracy: an objective can improve the number of correct labels while worsening probability quality. No calibration was fitted. Accuracy determined nomination according to the frozen rule; the loss only broke exact accuracy ties.', '',
       'This is one seed and one fixed hyperparameter setting for each arm, not a universal ranking of SFT, DPO, PPO or GRPO. Only the validation-selected endpoint received final test evaluation, so the arm comparison is on validation. Shared benchmark history makes these exploratory reused-test results. Exact-match exclusions do not rule out paraphrases, teacher exposure or all historical overlap. The 6,047-row SST training-root comparison corpus is no longer a valid evaluation endpoint for this continuation because it overlaps its supervised training data.','',
       'The shared architecture makes predictions on sentences and reviews, but two movie-sentiment datasets do not establish broad generalization to unrelated domains. The 85% goal is the arithmetic average of two accuracies, not pooled accuracy and not a claim that each dataset exceeds 85%. No further training was launched after final scoring.','',
       '## Verification and artifacts','',
