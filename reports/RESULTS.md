@@ -76,3 +76,7 @@ Machine-readable records: `experiments.json`, `frozen.json`, `metrics.json`, `du
 ## December 29, 2026 UTC: frozen IMDb-to-SST transfer
 
 New full-review distilled Transformer: **74.5195% (1,357/1,821)** on the reused official SST binary test; matched gold-replay control **65.1840% (1,187/1,821)**. On the separate 6,047 SST training-root comparison corpus: **74.4336%** vs **66.7438%**. No retraining or SST checkpoint selection. [Protocol, results, and weight links](../experiments/full_review_sst_transfer_v1/README.md).
+
+## December 29, 2026 UTC: joint SST/IMDb adaptation
+
+**Joint SST/IMDb adaptation:** [Matched SFT vs SFT + DPO](../experiments/joint_sft_dpo_v1/README.md): selected joint_sft_dpo scores **87.88% IMDb**, **78.97% SST**, equal-dataset mean **83.43%**; 85% target not met.

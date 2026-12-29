@@ -1,0 +1,51 @@
+{
+  "dev_counts": {
+    "imdb": 3078,
+    "sst": 872
+  },
+  "group_counts": {
+    "imdb_gold": 21694,
+    "imdb_pseudo": 8192,
+    "sst_phrases": 60168,
+    "sst_roots": 6909
+  },
+  "imdb_replay_exclusions": {
+    "imdb_gold": 0,
+    "imdb_pseudo": 0
+  },
+  "parent_historical_exposure_not_erased": true,
+  "sst_merge": {
+    "conflict_groups": 5,
+    "conflict_rows": 10,
+    "dev_overlap_keys": 2,
+    "dev_overlap_phrase_rows": 2,
+    "dev_overlap_root_rows": 3,
+    "duplicate_rows_removed": 7177,
+    "expanded": {
+      "n": 67077,
+      "negative": 29689,
+      "positive": 37388
+    },
+    "matched_roots": {
+      "n": 6909,
+      "negative": 3304,
+      "positive": 3605
+    },
+    "raw_glue_train": {
+      "n": 67349,
+      "negative": 29780,
+      "positive": 37569
+    },
+    "raw_roots": {
+      "n": 6920,
+      "negative": 3310,
+      "positive": 3610
+    },
+    "root_key_matches_in_raw_glue": 6805,
+    "root_rows_removed_for_control": 11,
+    "source_revision": "8d51e7e4887a4caaa95b3fbebbf53c0490b58bbb",
+    "source_sha256": "c7921283b75a42e685f50edecb96798607ea0fcbfd0739ee8975f22c12d55f09",
+    "source_url": "https://huggingface.co/datasets/stanfordnlp/sst2/resolve/8d51e7e4887a4caaa95b3fbebbf53c0490b58bbb/data/train-00000-of-00001.parquet"
+  },
+  "test_labels_used_for_training": false
+}

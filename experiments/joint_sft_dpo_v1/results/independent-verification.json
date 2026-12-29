@@ -1,0 +1,16 @@
+{
+  "imdb": {
+    "n": 25000,
+    "correct": 21971,
+    "corrected_parent_errors": 494,
+    "new_errors_vs_parent": 559,
+    "logits_sha256": "3197351d5eb60e8685884d3bc46fb9cb1105cd6fa71810e977f1c8269cb78c52"
+  },
+  "sst": {
+    "n": 1821,
+    "correct": 1438,
+    "corrected_parent_errors": 152,
+    "new_errors_vs_parent": 71,
+    "logits_sha256": "15f073d0375528b931fafe25186eed7d006be10de3375951fcb62c7ff56e454d"
+  }
+}

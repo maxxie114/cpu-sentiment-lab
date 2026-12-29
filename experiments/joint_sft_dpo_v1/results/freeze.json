@@ -1,0 +1,57 @@
+{
+  "arch": {
+    "chunk_layers": 2,
+    "chunk_size": 128,
+    "dropout": 0.1,
+    "embedding": 64,
+    "heads": 4,
+    "position_scale": 0.05,
+    "vocab_size": 30522,
+    "width": 96
+  },
+  "config": {
+    "arms": [
+      "joint_sft",
+      "joint_sft_dpo"
+    ],
+    "batch_counts": {
+      "imdb_gold": 8,
+      "imdb_pseudo": 8,
+      "sst_phrases": 16,
+      "sst_roots": 16
+    },
+    "chunk_budget": 64,
+    "dpo_beta": 0.5,
+    "dpo_weight": 0.25,
+    "epochs": 8,
+    "imdb_pseudo_limit": 8192,
+    "learning_rate": 0.0003,
+    "seed": 20261230,
+    "selection": "highest equal-dataset mean validation accuracy, then highest minimum dataset accuracy, then lowest mean validation loss, then earlier epoch, then joint_sft",
+    "target_mean_test_accuracy": 0.85,
+    "updates_per_epoch": 500,
+    "wall_hours": 2,
+    "warmup_fraction": 0.05,
+    "weight_decay": 0.01
+  },
+  "created_utc": "2026-12-29T01:49:02Z",
+  "data_audit_sha256": "dd01b16a03eed0c4149f46610b5d1688ee70c90757f65b0080a8e5288013a1c6",
+  "data_files": {
+    "train-labels.npy": "a068b7f7e8f8ce306faea6031212704007dc357f8da8962ef6c5a8cce2dc07e6",
+    "train-offsets.npy": "14a8edbd97dfe5c70b9f8ef69d82d52160356d197dfa05f1bef19726acaee493",
+    "train-targets.npy": "8752986bdb741f95c9358ff399e896ac0da35d675999e2d6db6fb0539d472053",
+    "train-tokens.npy": "f8234f44ca162c3c70a2fa1cbfe2a5aa26c56af6df71eaa868306305d0282696"
+  },
+  "old_dataset_sha256": "8eaedf8f06ad340227d8f6eaa5d57ba019548974ad6f54616c9b2c396cba8110",
+  "parent_sha256": "508c85d4035f8c98458638aa6e73f91bf9e9e20d8efce30582c60951b0aa73a6",
+  "plan_sha256": "de7ce267421b860a79e5d3b46a9d9464996f240e0c2158588fc4a5a258cf6a20",
+  "sources": {
+    "experiments/full_review_distillation_v2/model.py": "d54a50a9c2bad11768954bf879f0d16f1ab84ec7bbdcdd95cbc5336b2548d22c",
+    "experiments/full_review_distillation_v2/train.py": "616b8739e26326b2e428a93a04ee30dbedf0e22daf1c322336d24e2c0ef1dfa3",
+    "experiments/joint_sft_dpo_v1/PROTOCOL.md": "19a0a5c86185ccb892417aa997b9188c94d499436fc4bce0967c4f93c2402c5e",
+    "experiments/joint_sft_dpo_v1/config.json": "bc7fc027da7adb71660b42bb7f3e4a39424c95ba0e054ac4a4271b5f5cd28495",
+    "experiments/joint_sft_dpo_v1/run.py": "3cd030791de2828ce216e703a33d07761ae6ab8d6f098e4d61a08211f4c3733d",
+    "src/cpu_sentiment/scratch_data.py": "61c93cb947cea7406f62abeae81939a148bd87d5af90a8b0d62912bf7bb6e858"
+  },
+  "vocab_sha256": "07eced375cec144d27c900241f3e339478dec958f92fddbc551f295c992038a3"
+}

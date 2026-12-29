@@ -8,6 +8,8 @@
 
 **SST transfer of the new IMDb-trained model:** [Evaluation and evidence](experiments/full_review_sst_transfer_v1/README.md): distilled **74.52%** vs matched control **65.18%** on the reused official SST test; below the earlier SST model’s 82.76%.
 
+**Joint SST/IMDb adaptation:** [Matched SFT vs SFT + DPO](experiments/joint_sft_dpo_v1/README.md): selected joint_sft_dpo scores **87.88% IMDb**, **78.97% SST**, equal-dataset mean **83.43%**; 85% target not met.
+
 **Detailed research history:** [Read the chronological report](docs/research/CHRONOLOGICAL_RESEARCH_INDEX.md) · [Complete Markdown book](docs/research/CHRONOLOGICAL_RESEARCH_REPORT.md). Methods, results, failed experiments, corrections, costs and a timestamped 74-milestone timeline.
 
 A reproducible NLP portfolio project exploring how small Transformers learn sentiment on a CPU. It compares training from scratch, pretrained fine-tuning, reward-based fine-tuning, and knowledge distillation against a TF-IDF baseline, with published checkpoints, matched controls, and complete experiment logs.

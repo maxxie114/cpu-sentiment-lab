@@ -4533,3 +4533,9 @@ The published [final archive](https://github.com/maxxie114/sentiment-transformer
 - Preserved the original documentation separately. This report does not overwrite model cards, locks, corrections, scores or earlier recommendations.
 
 The editorial review is not a guarantee that every historical claim can be independently reproduced without the original environment and permitted inputs. Its purpose is to make those distinctions inspectable, not to erase them.
+
+## Follow-up: December 29, 2026 UTC — joint sentence/review SFT and DPO
+
+**Joint SST/IMDb adaptation:** [Matched SFT vs SFT + DPO](../../experiments/joint_sft_dpo_v1/README.md): selected joint_sft_dpo scores **87.88% IMDb**, **78.97% SST**, equal-dataset mean **83.43%**; 85% target not met.
+
+The frozen pre-training protocol, complete 16-block trajectories, final selection and raw count verification are in the linked report. This continuation uses genuine SST training labels plus IMDb replay, and therefore supersedes the earlier zero-shot SST transfer interpretation for its new weights.
