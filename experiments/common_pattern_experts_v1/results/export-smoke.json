@@ -1,0 +1,13 @@
+{
+  "device": "cpu",
+  "working_directory": "temporary directory outside repository",
+  "models": [
+    "control",
+    "combined"
+  ],
+  "standalone_inference_passed": true,
+  "teacher_needed": false,
+  "dataset_id_needed": false,
+  "archive_crc_passed": true,
+  "archive_weight_files": 20
+}
